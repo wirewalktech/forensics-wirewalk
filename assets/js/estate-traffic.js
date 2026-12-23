@@ -26,7 +26,7 @@
       ediscovery: "services", engagement: "services", "evidence-handling": "resources",
       limits: "resources", matters: "services", method: "resources", rates: "rates",
       roles: "resources", scope: "services", security: "resources", "specimen-report": "resources",
-      standby: "services", versions: "resources"
+      standby: "services", versions: "resources", writing: "writing", learn: "learning"
     },
     research: { hpc: "services", "research-ai": "services", pricing: "rates" }
   };

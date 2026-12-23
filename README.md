@@ -53,10 +53,17 @@ main and active claims immediately before updating; never force-push.
 
 ## Measurement boundary
 
-The existing `estate-traffic.js` and enquiry `src-fields.js` are unchanged.
-The current fixed Forensics map has no `writing` or `learn` group. New editorial
-page loads are therefore unmeasured by that counter. Enabling a new label
-requires explicit owner approval and coordinated shared Worker allowlist/privacy
-review. Do not send artificial event POSTs during validation. Public GET totals
-are page loads, not people, sessions or confirmed human visits. Do not publish
+The owner approved two fixed editorial groups on 2026-12-23:
+`/writing/` and its public descendants map to `forensics.page-writing`;
+`/learn/` and its public descendants map to `forensics.page-learning`.
+The existing home/services/resources/rates groups and enquiry `src-fields.js`
+are unchanged. The shared counter's existing name rule accepts both labels;
+no Worker, schema or privacy-policy change is required.
+
+The counter sends only a fixed event name and stores UTC date/name/count.
+Preserve its noindex, Do Not Track and Global Privacy Control exclusions.
+Further labels require explicit owner approval and coordinated shared Worker
+allowlist/privacy review. Do not send artificial event POSTs during validation.
+Public GET totals are page loads, not people, sessions or confirmed human
+visits; new groups have no historical coverage before activation. Do not publish
 private audience or enquiry data in the site repository.
