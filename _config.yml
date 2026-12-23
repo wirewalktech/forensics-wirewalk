@@ -34,6 +34,11 @@ defaults:
 plugins:
   - jekyll-sitemap
 
+# Pages also enables README-to-index conversion. Keep lab README files as
+# downloads so they cannot inherit the separate practice-document template.
+readme_index:
+  enabled: false
+
 exclude:
   - README.md
   - Gemfile
