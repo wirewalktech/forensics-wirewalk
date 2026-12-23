@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Volume, snapshot and backup scope differ</title><desc id="desc">System volume: Boot-related operating-system scope; Data volume: User-data scope must be identified; APFS snapshot: A retained view of one particular volume; Time Machine backup: Separate destination, exclusions and history</desc>
+<rect width="1200" height="500" fill="#f6f6f3"/>
+<path d="M40 36h45" stroke="#a14a2c" stroke-width="5"/>
+<text x="40" y="86" fill="#14161a" font-family="Arial,sans-serif" font-size="32" font-weight="600">Volume, snapshot and backup scope differ</text>
+<rect x="40" y="126" width="550" height="140" rx="4" fill="#fdfdfc" stroke="#b4b7b0"/>
+<text x="62" y="164" font-family="Arial,sans-serif" font-size="23" font-weight="600" fill="#2a4a66">System volume</text>
+<text x="62" y="205" font-family="Arial,sans-serif" font-size="19" fill="#5a6068">Boot-related operating-system scope</text>
+<text x="62" y="242" font-family="monospace" font-size="12" fill="#5a6068">RECORD 01</text>
+<rect x="610" y="126" width="550" height="140" rx="4" fill="#fdfdfc" stroke="#b4b7b0"/>
+<text x="632" y="164" font-family="Arial,sans-serif" font-size="23" font-weight="600" fill="#2a4a66">Data volume</text>
+<text x="632" y="205" font-family="Arial,sans-serif" font-size="19" fill="#5a6068">User-data scope must be identified</text>
+<text x="632" y="242" font-family="monospace" font-size="12" fill="#5a6068">RECORD 02</text>
+<rect x="40" y="288" width="550" height="140" rx="4" fill="#fdfdfc" stroke="#b4b7b0"/>
+<text x="62" y="326" font-family="Arial,sans-serif" font-size="23" font-weight="600" fill="#2a4a66">APFS snapshot</text>
+<text x="62" y="367" font-family="Arial,sans-serif" font-size="19" fill="#5a6068">A retained view of one particular volume</text>
+<text x="62" y="404" font-family="monospace" font-size="12" fill="#5a6068">RECORD 03</text>
+<rect x="610" y="288" width="550" height="140" rx="4" fill="#fdfdfc" stroke="#b4b7b0"/>
+<text x="632" y="326" font-family="Arial,sans-serif" font-size="23" font-weight="600" fill="#2a4a66">Time Machine backup</text>
+<text x="632" y="367" font-family="Arial,sans-serif" font-size="19" fill="#5a6068">Separate destination, exclusions and history</text>
+<text x="632" y="404" font-family="monospace" font-size="12" fill="#5a6068">RECORD 04</text>
+<text x="40" y="478" font-family="Arial,sans-serif" font-size="14" fill="#5a6068">WIREWALK FORENSICS · EDUCATIONAL METHOD DIAGRAM</text></svg>

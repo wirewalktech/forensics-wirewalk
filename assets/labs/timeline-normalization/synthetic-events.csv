@@ -1,0 +1,14 @@
+record_id,source,time_role,timestamp_raw,event,clock_note
+E01,app-lab,application_recorded,2026-12-23T08:00:00-05:00,Synthetic job ready,Clock error unmeasured
+E02,proxy-lab,collector_received,2026-12-23T13:00:00Z,Synthetic request received,Clock error unmeasured
+E03,db-lab,application_recorded,2026-12-23T14:00:00+01:00,Synthetic transaction recorded,Clock error unmeasured
+E04,workstation-lab,application_recorded,2026-11-01T01:30:00-04:00,Synthetic earlier offset record,Fixed offset supplied by fixture
+E05,workstation-lab,application_recorded,2026-11-01T01:30:00-05:00,Synthetic later offset record,Fixed offset supplied by fixture
+E06,precision-lab,application_recorded,2026-12-23T13:00:00.123456Z,Synthetic microsecond record,Displayed precision is not measured accuracy
+E07,legacy-lab,application_recorded,2026-12-23T08:00:00,Synthetic offset missing,Timezone not established
+E08,invalid-lab,application_recorded,2026-02-30T12:00:00Z,Synthetic invalid calendar date,Deliberately invalid
+E09,text-lab,application_recorded,yesterday,Synthetic informal timestamp,Deliberately unsupported
+E10,precision-lab,application_recorded,2026-12-23T13:00:00.123456789Z,Synthetic nanosecond record,Do not truncate silently
+E11,missing-lab,application_recorded,,Synthetic missing timestamp,No time available
+E12,clock-lab,application_recorded,2026-12-23T13:00:03Z,Synthetic clock uncertainty record,Clock error unmeasured; no correction authorized
+E13,unknown-offset-lab,application_recorded,2026-12-23T13:00:00-00:00,Synthetic unknown local offset,Outside this lab's accepted profile

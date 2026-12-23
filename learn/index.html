@@ -1,0 +1,25 @@
+---
+layout: publication
+title: "Digital evidence learning paths"
+description: "Follow modular paths from evidence documentation to Windows EVTX, APFS snapshots and a reproducible timestamp lab, with prerequisites and acceptance checks."
+permalink: /learn/
+editorial: true
+doc_id: WW-F-PUB-004
+version: "1.0"
+issued: 2026-12-23
+revised: 2026-12-23
+content_sha256: a94ee05d5cbb119c3a665ef2d56bcf9e442c4510b60f160fe02c3fcf915fce53
+---
+<span class="pub-kicker">Learning paths</span><h1>Build a record someone else can examine.</h1>
+<p class="pub-intro">Each path moves from a question to a documented output. Use synthetic fixtures or an explicitly authorized local lab. Completion means meeting the stated exercise checks; it is not a professional qualification or authorization to examine someone else's data.</p>
+<section class="pub-topic" id="foundations"><h2>1. Evidence foundations</h2><p><b>Level:</b> Beginner. <b>Prerequisites:</b> basic file handling, a blank recording sheet and an approved training question.</p>
+<ol><li>Read <a href="/writing/build-an-evidence-preservation-record/">Build an evidence preservation record before choosing a tool</a>.</li><li>Download the blank worksheet and complete it for an invented source. Mark unknown fields explicitly.</li><li>Identify the source, preserved object, derivative and interpretation as separate records.</li><li>Ask a second reader to reconstruct the scope and handling history from the record alone.</li></ol>
+<p><b>Output:</b> a preservation plan and acceptance review. <b>Advance when:</b> the reader can identify authority, scope, source, transformations, verification and unresolved questions without assumptions.</p></section>
+<section class="pub-topic" id="endpoint"><h2>2. Endpoint records and retention</h2><p><b>Level:</b> Intermediate. <b>Prerequisites:</b> the foundations path and basic administration of the selected platform. A documentation-only reading path needs no system access.</p>
+<div class="pub-grid"><div class="pub-panel"><h3>Windows branch</h3><p>Read the <a href="/writing/preserve-windows-event-logs/">Windows event-log preservation guide</a>. On a separately authorized lab, distinguish channel configuration, the EVTX export and the working copy.</p><p><b>Output:</b> a source/settings record, preserved export and documented checks. <b>Acceptance:</b> explain what the export covers, what verification establishes and what remains unknown. The published commands were documentation-reviewed, not Windows-executed in this run.</p></div>
+<div class="pub-panel"><h3>macOS branch</h3><p>Read the <a href="/writing/apfs-snapshots-time-machine-evidence-limits/">APFS and Time Machine reference</a>. Complete the blank worksheet from an approved lab inventory or simply identify the fields that would be required.</p><p><b>Output:</b> a volume/snapshot/backup scope inventory. <b>Acceptance:</b> distinguish System and Data scope, local retention and acquisition limits without asserting complete history. The GUI procedure was not executed in this run.</p></div></div>
+<p><b>Compare branches:</b> explain why log retention, snapshot retention and backup retention cannot be substituted for one another. Do not collect additional data merely to complete an exercise.</p></section>
+<section class="pub-topic" id="timeline"><h2>3. Reproducible timestamp interpretation</h2><p><b>Level:</b> Intermediate. <b>Prerequisites:</b> foundations, basic command-line use and Python 3.12 for the tested path. The exercise reads only its supplied synthetic CSV.</p>
+<ol><li>Read <a href="/writing/normalize-timestamps-without-inventing-a-timeline/">Normalize timestamps without inventing a timeline</a>.</li><li>Run the supplied script into a new output directory and compare the normalized and quarantined records with the captured result.</li><li>Explain why equal UTC timestamps remain tied and why missing offsets or unsupported precision must not be silently repaired.</li><li>Run the provided tests and prepare a short limitations note separating normalization from clock correction and causation.</li></ol>
+<p><b>Output:</b> normalized and quarantine CSVs, the manifest and a limitations note. <b>Advance when:</b> every input record is accounted for and another reader can reproduce the transformation. Advanced follow-on work should validate a distinct tool or source against a documented fixture; this path does not yet claim an advanced tool qualification.</p></section>
+<p class="small">Look up a particular platform, tool or artifact in the <a href="/writing/matrix/">reference matrix</a>. New material is added only after source and editorial review.</p>

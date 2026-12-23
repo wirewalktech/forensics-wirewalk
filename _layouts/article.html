@@ -1,0 +1,30 @@
+---
+layout: publication
+content_sha256: 67a62b055ac4aa97cff53d31e101c57f664074b9896e8d4278448e6dcad80ce6
+---
+<article>
+  <header class="pub-article-header">
+    <span class="pub-kicker">{{ page.content_type | escape }} · {{ page.level | escape }}</span>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="lede">{{ page.description | escape }}</p>
+    <div class="pub-byline">
+      <span>By <a rel="author" href="{{ '/writing/editorial-method/' | relative_url }}">{{ page.author | default: site.author | escape }}</a></span>
+      <span>Published <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %B %Y' }}</time></span>
+      <span>Revised <time datetime="{{ page.revised | date: '%Y-%m-%d' }}">{{ page.revised | date: '%-d %B %Y' }}</time></span>
+      <span>Version {{ page.version | escape }} · {{ content | number_of_words | divided_by: 220 | plus: 1 }} min read</span>
+    </div>
+    <div class="pub-tags" aria-label="Article topics">{% for topic in page.topics %}<a href="{{ '/writing/topics/' | relative_url }}#{{ topic | slugify }}">{{ topic | escape }}</a>{% endfor %}</div>
+    <div class="pub-validation"><b>Scope:</b> {{ page.version_scope | escape }}<br><b>Validation:</b> {{ page.execution_status | escape }}<br><b>Prerequisites:</b> {{ page.prerequisites | join: '; ' | escape }}.</div>
+  </header>
+  {% if page.figure %}<figure class="pub-figure"><a href="{{ page.figure | relative_url }}" aria-label="Open full-size method diagram"><img src="{{ page.figure | relative_url }}" alt="{{ page.figure_alt | escape }}" width="1200" height="500"></a><figcaption>{{ page.figure_caption | escape }}</figcaption></figure>{% endif %}
+  <div class="pub-article-body">
+    <div class="pub-prose">{{ content }}</div>
+    <aside class="pub-toc" id="article-toc" aria-label="Article contents" hidden><b>On this page</b><nav></nav></aside>
+  </div>
+  <section class="pub-related" aria-labelledby="next-reading">
+    <h2 id="next-reading">Continue learning</h2>
+    <ul>{% for slug in page.related %}{% for post in site.posts %}{% if post.slug == slug %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>{% endif %}{% endfor %}{% endfor %}</ul>
+    <p><a href="{{ '/learn/' | relative_url }}">Follow a learning path</a> or <a href="{{ '/writing/' | relative_url }}">search all articles</a>.</p>
+    <p class="small">For the practice's separately published scope and handling process, see <a href="{{ '/method/' | relative_url }}">Method</a>, <a href="{{ '/evidence-handling/' | relative_url }}">Evidence handling</a> and <a href="{{ '/engagement/' | relative_url }}">Engagement</a>. Do not send case material through this publication. Reading or downloading a resource creates no engagement.</p>
+  </section>
+</article>

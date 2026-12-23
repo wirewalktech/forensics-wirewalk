@@ -1,0 +1,21 @@
+<section class="pub-panel search-panel" id="publication-search" aria-label="Search and filter articles" data-catalog="{{ '/writing/catalog.json' | relative_url }}" data-view="{{ include.view | default: 'cards' }}" hidden>
+  <label for="publication-query" class="pub-search-label">Search the reference library</label>
+  <input id="publication-query" type="search" maxlength="200" placeholder="Try EVTX, APFS, timestamps or preservation" aria-describedby="search-help publication-results" autocomplete="off">
+  <p class="small" id="search-help">Search titles, descriptions and reference labels. Terms and filters stay in your browser.</p>
+  <div class="pub-controls">
+    <div><label for="filter-topic">Topic</label><select id="filter-topic" data-field="topics"><option value="">All topics</option></select></div>
+    <div><label for="filter-tool">Tool</label><select id="filter-tool" data-field="tools"><option value="">All tools</option></select></div>
+    <div><label for="filter-platform">OS / platform</label><select id="filter-platform" data-field="platforms"><option value="">All platforms</option></select></div>
+    <div><label for="filter-level">Level</label><select id="filter-level" data-field="level"><option value="">All levels</option></select></div>
+    <div><label for="filter-type">Content type</label><select id="filter-type" data-field="content_type"><option value="">All content types</option></select></div>
+    <div><label for="sort-publication">Order</label><select id="sort-publication"><option value="newest">Newest first</option><option value="title">Title A–Z</option></select></div>
+  </div>
+  <details><summary>Artifact and method filters</summary><div class="pub-controls">
+    <div><label for="filter-artifact">Artifact</label><select id="filter-artifact" data-field="artifact_types"><option value="">All artifacts</option></select></div>
+    <div><label for="filter-filesystem">Filesystem</label><select id="filter-filesystem" data-field="filesystems"><option value="">All filesystems</option></select></div>
+    <div><label for="filter-method">Method</label><select id="filter-method" data-field="methods"><option value="">All methods</option></select></div>
+    <div><label for="filter-use">Use case</label><select id="filter-use" data-field="use_cases"><option value="">All use cases</option></select></div>
+  </div></details>
+  <div class="pub-toolbar"><p id="publication-results" class="small" role="status" aria-live="polite">Loading article metadata.</p><button id="clear-publication" type="button">Clear filters</button></div>
+</section>
+<p id="publication-fallback" class="small">Browse the articles below, <a href="{{ '/writing/topics/' | relative_url }}">topic collections</a> or the <a href="{{ '/writing/archive/' | relative_url }}">complete archive</a>. Search becomes available when the local index loads.</p>

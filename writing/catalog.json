@@ -1,0 +1,10 @@
+---
+permalink: /writing/catalog.json
+sitemap: false
+---
+[
+{% for post in site.posts %}{
+"title":{{ post.title | jsonify }},"description":{{ post.description | jsonify }},"url":{{ post.url | relative_url | jsonify }},"slug":{{ post.slug | jsonify }},"date":{{ post.date | date: '%Y-%m-%d' | jsonify }},"revised":{{ post.revised | date: '%Y-%m-%d' | jsonify }},
+"content_type":{{ post.content_type | jsonify }},"format":{{ post.format | jsonify }},"level":{{ post.level | jsonify }},"topics":{{ post.topics | jsonify }},"tools":{{ post.tools | jsonify }},"platforms":{{ post.platforms | jsonify }},"artifact_types":{{ post.artifact_types | jsonify }},"filesystems":{{ post.filesystems | jsonify }},"methods":{{ post.methods | jsonify }},"use_cases":{{ post.use_cases | jsonify }}
+}{% unless forloop.last %},{% endunless %}{% endfor %}
+]

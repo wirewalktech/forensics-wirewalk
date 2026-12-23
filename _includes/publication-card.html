@@ -1,0 +1,4 @@
+<article class="pub-card">
+  <div><h2><a href="{{ include.post.url | relative_url }}">{{ include.post.title | escape }}</a></h2><p>{{ include.post.description | escape }}</p></div>
+  <div class="pub-card-meta"><b>{{ include.post.content_type | escape }}</b><span>{{ include.post.level | escape }} · {{ include.post.platforms | join: ', ' | escape }}</span><time datetime="{{ include.post.date | date_to_xmlschema }}">{{ include.post.date | date: '%-d %b %Y' }}</time></div>
+</article>

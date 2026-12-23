@@ -1,0 +1,7 @@
+input_record,record_id,source,time_role,timestamp_raw,event,clock_note,reason
+7,E07,legacy-lab,application_recorded,2026-12-23T08:00:00,Synthetic offset missing,Timezone not established,missing_utc_offset
+8,E08,invalid-lab,application_recorded,2026-02-30T12:00:00Z,Synthetic invalid calendar date,Deliberately invalid,invalid_calendar_or_time
+9,E09,text-lab,application_recorded,yesterday,Synthetic informal timestamp,Deliberately unsupported,unsupported_timestamp_format
+10,E10,precision-lab,application_recorded,2026-12-23T13:00:00.123456789Z,Synthetic nanosecond record,Do not truncate silently,precision_exceeds_microseconds
+11,E11,missing-lab,application_recorded,,Synthetic missing timestamp,No time available,missing_timestamp
+13,E13,unknown-offset-lab,application_recorded,2026-12-23T13:00:00-00:00,Synthetic unknown local offset,Outside this lab's accepted profile,unknown_local_offset_outside_lab_profile

@@ -1,0 +1,21 @@
+---
+layout: publication
+title: "Forensics reference matrix by platform, artifact and method"
+description: "Compare published forensic resources by platform, tool, artifact, filesystem, method, level, format and use case. Filter the matrix without sending search terms."
+permalink: /writing/matrix/
+editorial: true
+search_index: true
+doc_id: WW-F-PUB-003
+version: "1.0"
+issued: 2026-12-23
+revised: 2026-12-23
+content_sha256: 56d8cfa71dbd9a41b746c96c67527fa60941f013d6aa8f67b71419bc002e18ef
+---
+<span class="pub-kicker">Published reference matrix</span><h1>Choose a source, method &amp; scope.</h1>
+<p class="pub-intro">Compare the coverage of actual published articles. Platform labels describe the article's subject; its validation statement identifies where a procedure was executed. A tool name is a reference label, not a licensing claim or endorsement.</p>
+{% include publication-search.html view='matrix' %}
+<div id="publication-list"><table class="pub-matrix" tabindex="0" aria-label="Scrollable published reference matrix"><caption>Published article coverage</caption><thead><tr><th scope="col">Article / level</th><th scope="col">Platform / tool</th><th scope="col">Artifact / filesystem</th><th scope="col">Method / use case</th><th scope="col">Format</th></tr></thead><tbody>
+{% for post in site.posts limit:12 %}<tr><td><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a><p>{{ post.level | escape }}</p></td><td>{{ post.platforms | join: ', ' | escape }} / {{ post.tools | join: ', ' | escape }}</td><td>{{ post.artifact_types | join: ', ' | escape }} / {{ post.filesystems | join: ', ' | escape }}</td><td>{{ post.methods | join: ', ' | escape }} / {{ post.use_cases | join: ', ' | escape }}</td><td>{{ post.format | escape }}</td></tr>{% endfor %}
+</tbody></table></div>
+<nav class="pub-pagination" id="publication-pagination" aria-label="Reference result pages" hidden><button id="publication-prev" type="button">Previous</button><span id="publication-page"></span><button id="publication-next" type="button">Next</button></nav>
+<p class="small">Use <a href="/writing/archive/">the complete archive</a> for all article links or <a href="/writing/catalog.json">download the public metadata index</a>. It contains article metadata, not visitor information.</p>

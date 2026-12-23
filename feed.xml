@@ -1,0 +1,20 @@
+---
+permalink: /feed.xml
+sitemap: false
+---
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Wirewalk Forensics — articles and reference</title>
+  <subtitle>Evidence methods, technical guides and safe reproducible labs.</subtitle>
+  <link href="{{ '/feed.xml' | absolute_url }}" rel="self"/>
+  <link href="{{ '/writing/' | absolute_url }}"/>
+  <id>{{ '/writing/' | absolute_url }}</id>
+  <updated>{% assign latest_revision = site.posts | sort: 'last_modified_at' | last %}{{ latest_revision.last_modified_at | default: site.time | date_to_xmlschema }}</updated>
+  <author><name>Wirewalk Forensics Editorial</name><uri>{{ '/writing/editorial-method/' | absolute_url }}</uri></author>
+  {% for post in site.posts limit:50 %}<entry>
+    <title>{{ post.title | xml_escape }}</title><link href="{{ post.url | absolute_url }}"/><id>{{ post.url | absolute_url }}</id>
+    <published>{{ post.date | date_to_xmlschema }}</published><updated>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</updated>
+    <summary>{{ post.description | xml_escape }}</summary>
+    {% for topic in post.topics %}<category term="{{ topic | xml_escape }}"/>{% endfor %}
+  </entry>{% endfor %}
+</feed>

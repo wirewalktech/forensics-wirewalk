@@ -1,0 +1,27 @@
+---
+layout: publication
+title: "Forensics topic collections"
+description: "Browse published references on digital evidence preservation, Windows logs, APFS, backup limits, timestamp interpretation and forensic documentation."
+permalink: /writing/topics/
+editorial: true
+doc_id: WW-F-PUB-002
+version: "1.0"
+issued: 2026-12-23
+revised: 2026-12-23
+content_sha256: 6d86fcfca52cc5655a53b6d2baa413cf4026f96bedcd5f82ca3b31fc0ce818f8
+---
+<span class="pub-kicker">Topic collections</span><h1>Find the question before the tool.</h1>
+<p class="pub-intro">These collections link the resources already published. Start with preservation and evidence quality, then choose a platform or an interpretation problem. For tool, filesystem and artifact combinations, use the <a href="/writing/matrix/">reference matrix</a>.</p>
+<div class="pub-grid">
+  <section class="pub-panel"><h2>Preservation and evidence quality</h2><p>Define the authorized scope, distinguish preserved objects from derivatives, and document the missing context before drawing conclusions.</p><a href="#evidence-preservation">Open the preservation collection</a></section>
+  <section class="pub-panel"><h2>Endpoint and filesystem records</h2><p>Windows log exports and macOS snapshots have different retention and coverage. Read the platform limits before treating either as a complete history.</p><a href="#windows-event-logs">Windows logs</a> · <a href="#filesystems">Filesystem records</a></section>
+  <section class="pub-panel"><h2>Timeline interpretation</h2><p>Preserve raw time values, document offsets and precision, and keep uncertainty visible when records are normalized and sorted.</p><a href="#timestamps">Timestamp collection</a></section>
+  <section class="pub-panel"><h2>Learn through a bounded exercise</h2><p>Work from supplied synthetic fixtures or an approved local lab. Each path names prerequisites, an output and checks for completion.</p><a href="/learn/">Choose a learning path</a></section>
+</div>
+{% capture topic_names %}{% for post in site.posts %}{% for topic in post.topics %}{{ topic }}|||{% endfor %}{% endfor %}{% endcapture %}
+{% assign topics = topic_names | split: '|||' | uniq | sort %}
+{% for topic in topics %}{% assign clean_topic = topic | strip %}{% if clean_topic != '' %}
+<section class="pub-topic" id="{{ clean_topic | slugify }}"><h2>{{ clean_topic | escape }}</h2>
+{% assign matching_count = 0 %}<ul>{% for post in site.posts %}{% if post.topics contains clean_topic %}{% assign matching_count = matching_count | plus: 1 %}{% if matching_count <= 8 %}<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> <span class="small">— {{ post.level | escape }}</span></li>{% endif %}{% endif %}{% endfor %}</ul>
+<p class="small">{{ matching_count }} published {% if matching_count == 1 %}article{% else %}articles{% endif %}. <a href="{{ '/writing/' | relative_url }}#topics={{ clean_topic | url_encode }}">Search this collection</a>.</p>
+</section>{% endif %}{% endfor %}

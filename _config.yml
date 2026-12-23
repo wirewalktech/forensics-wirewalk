@@ -23,8 +23,12 @@ kramdown:
   syntax_highlighter: rouge
 
 defaults:
+  - scope: { path: "writing" }
+    values: { editorial: true }
+  - scope: { path: "learn" }
+    values: { editorial: true }
   - scope: { path: "", type: "posts" }
-    values: { layout: article }
+    values: { layout: article, editorial: true }
 
 # Generates /sitemap.xml at build time. On the GitHub Pages allowlist.
 plugins:
@@ -33,4 +37,7 @@ plugins:
 exclude:
   - README.md
   - Gemfile
+  - Gemfile.lock
+  - vendor
+  - AGENTS.md
   - tools

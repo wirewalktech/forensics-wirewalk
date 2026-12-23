@@ -1,0 +1,32 @@
+Recorded 2026-12-23; synthetic local lab; no production or client records.
+
+$ python3 --version
+Python 3.12.16
+
+exit_status=0
+$ python3 -m unittest -v test_normalize_timeline.py
+test_duplicate_id_and_bad_schema_stop_before_output (test_normalize_timeline.TimelineContract.test_duplicate_id_and_bad_schema_stop_before_output) ... ok
+test_every_input_has_one_output_and_raw_fields_survive (test_normalize_timeline.TimelineContract.test_every_input_has_one_output_and_raw_fields_survive) ... ok
+test_existing_destination_is_not_overwritten_and_source_is_unchanged (test_normalize_timeline.TimelineContract.test_existing_destination_is_not_overwritten_and_source_is_unchanged) ... ok
+test_fractional_precision_does_not_silently_collapse (test_normalize_timeline.TimelineContract.test_fractional_precision_does_not_silently_collapse) ... ok
+test_host_timezone_does_not_change_normalized_bytes (test_normalize_timeline.TimelineContract.test_host_timezone_does_not_change_normalized_bytes) ... ok
+test_rejections_keep_specific_reasons (test_normalize_timeline.TimelineContract.test_rejections_keep_specific_reasons) ... ok
+test_repeated_wall_time_with_different_offsets_is_one_hour_apart (test_normalize_timeline.TimelineContract.test_repeated_wall_time_with_different_offsets_is_one_hour_apart) ... ok
+test_three_offsets_are_tied_without_deduplication (test_normalize_timeline.TimelineContract.test_three_offsets_are_tied_without_deduplication) ... ok
+test_uncertain_clock_is_not_corrected (test_normalize_timeline.TimelineContract.test_uncertain_clock_is_not_corrected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.096s
+
+OK
+
+exit_status=0
+
+Initial transformation captured from the executed command:
+$ python3 normalize_timeline.py synthetic-events.csv run-observed
+Input records: 13
+Normalized records: 7
+Quarantined records: 6
+Clock correction applied: no
+Output files: normalized.csv, quarantine.csv, manifest.json
+exit_status=0

@@ -1,0 +1,25 @@
+{
+  "script_version": "1.0.0",
+  "python_version": "3.12.16",
+  "platform": "Linux",
+  "input_name": "synthetic-events.csv",
+  "input_sha256": "eb54e326df02c965113c789c17370bb009a3e387065d98ad950307a935d399a2",
+  "input_records": 13,
+  "normalized_records": 7,
+  "quarantined_records": 6,
+  "timestamp_profile": "YYYY-MM-DDTHH:MM:SS[.1-6_digits](Z|+HH:MM|-HH:MM); -00:00 excluded",
+  "clock_correction_applied": false,
+  "tie_order": "original CSV record order; not chronological or causal evidence within a tie",
+  "quarantine_reasons": {
+    "invalid_calendar_or_time": 1,
+    "missing_timestamp": 1,
+    "missing_utc_offset": 1,
+    "precision_exceeds_microseconds": 1,
+    "unknown_local_offset_outside_lab_profile": 1,
+    "unsupported_timestamp_format": 1
+  },
+  "outputs": {
+    "normalized.csv": "46df203e8c29351805cd582cac6f300871cb958299dab0a50d01eec2fd5fa120",
+    "quarantine.csv": "d4676187d92dd693f75e5e7ead73b27b020f1f3ea20c08b7c7cd62e5072d48c8"
+  }
+}

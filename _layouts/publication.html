@@ -1,0 +1,15 @@
+---
+layout: default
+content_sha256: 8ea1b9457a5d3fc4c7951faf622456ecec16fb4aa7fc695d684e3748c8bf2fe6
+---
+<div class="publication">
+  <nav class="pub-nav" aria-label="Publication navigation">
+    <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>Articles &amp; reference</a>
+    <a href="{{ '/writing/topics/' | relative_url }}">Topic collections</a>
+    <a href="{{ '/learn/' | relative_url }}">Learning paths</a>
+    <a href="{{ '/writing/matrix/' | relative_url }}">Reference matrix</a>
+    <a href="{{ '/writing/editorial-method/' | relative_url }}">Editorial method</a>
+    <a href="{{ '/feed.xml' | relative_url }}">Feed</a>
+  </nav>
+  {{ content }}
+</div>
