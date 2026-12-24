@@ -5,6 +5,10 @@ home_articles:
   - preserve-windows-event-logs
   - apfs-snapshots-time-machine-evidence-limits
   - normalize-timestamps-without-inventing-a-timeline
+  - sqlite-wal-evidence-scope
+  - systemd-journal-native-export-json-evidence
+  - pcap-packet-length-timestamp-coverage
+  - microsoft-365-audit-export-coverage
 
 practice_reading:
   "/scope/":
@@ -19,9 +23,13 @@ practice_reading:
   "/limits/":
     - apfs-snapshots-time-machine-evidence-limits
     - normalize-timestamps-without-inventing-a-timeline
+    - sqlite-wal-evidence-scope
+    - pcap-packet-length-timestamp-coverage
   "/security/":
     - preserve-windows-event-logs
     - build-an-evidence-preservation-record
+    - microsoft-365-audit-export-coverage
+    - systemd-journal-native-export-json-evidence
   "/matters/":
     - build-an-evidence-preservation-record
   "/ediscovery/":
@@ -43,3 +51,15 @@ article_practice:
   normalize-timestamps-without-inventing-a-timeline:
     - {url: /method/, label: Acquisition and examination method}
     - {url: /specimen-report/, label: Specimen examination report}
+  sqlite-wal-evidence-scope:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /limits/, label: Limits of digital evidence}
+  systemd-journal-native-export-json-evidence:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /method/, label: Acquisition and examination method}
+  pcap-packet-length-timestamp-coverage:
+    - {url: /limits/, label: Evidence interpretation limits}
+    - {url: /method/, label: Acquisition and examination method}
+  microsoft-365-audit-export-coverage:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}

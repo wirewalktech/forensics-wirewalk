@@ -1,0 +1,121 @@
+{
+  "script_version": "1.0",
+  "script_sha256": "1e59bdaf958ea10893c672db4e7689689b036c4c2b2f52e9e00ef9ffa3f38f15",
+  "python": "3.12.16",
+  "sqlite": "3.55.0",
+  "platform": "Linux",
+  "fixture_kind": "Synthetic, new files only, sole connection during raw copy",
+  "baseline_main": {
+    "training.sqlite": {
+      "bytes": 8192,
+      "sha256": "4421622971cc32c5ded0dc798bea22e0395032ecc7618d6cc8ff56a9ba5d458c"
+    }
+  },
+  "source_at_capture": {
+    "training.sqlite": {
+      "bytes": 8192,
+      "sha256": "4421622971cc32c5ded0dc798bea22e0395032ecc7618d6cc8ff56a9ba5d458c"
+    },
+    "training.sqlite-wal": {
+      "bytes": 4152,
+      "sha256": "e999218b303979286478d63ef47e3b24743557f465725270a70e75309dd5dba9"
+    },
+    "training.sqlite-shm": {
+      "bytes": 32768,
+      "sha256": "aec6ceadef87985703fbb9061433f6da91d7d19ed49c79a7b69c7d4e20a41bce"
+    }
+  },
+  "retained_main_only": {
+    "training.sqlite": {
+      "bytes": 8192,
+      "sha256": "4421622971cc32c5ded0dc798bea22e0395032ecc7618d6cc8ff56a9ba5d458c"
+    }
+  },
+  "retained_bundle": {
+    "training.sqlite": {
+      "bytes": 8192,
+      "sha256": "4421622971cc32c5ded0dc798bea22e0395032ecc7618d6cc8ff56a9ba5d458c"
+    },
+    "training.sqlite-wal": {
+      "bytes": 4152,
+      "sha256": "e999218b303979286478d63ef47e3b24743557f465725270a70e75309dd5dba9"
+    },
+    "training.sqlite-shm": {
+      "bytes": 32768,
+      "sha256": "aec6ceadef87985703fbb9061433f6da91d7d19ed49c79a7b69c7d4e20a41bce"
+    }
+  },
+  "source_rows_at_capture": [
+    [
+      1,
+      "reviewed"
+    ],
+    [
+      2,
+      "retained"
+    ],
+    [
+      3,
+      "ready"
+    ]
+  ],
+  "query_results": {
+    "main_only": [
+      [
+        1,
+        "queued"
+      ],
+      [
+        2,
+        "retained"
+      ]
+    ],
+    "bundle": [
+      [
+        1,
+        "reviewed"
+      ],
+      [
+        2,
+        "retained"
+      ],
+      [
+        3,
+        "ready"
+      ]
+    ],
+    "logical_backup": [
+      [
+        1,
+        "reviewed"
+      ],
+      [
+        2,
+        "retained"
+      ],
+      [
+        3,
+        "ready"
+      ]
+    ]
+  },
+  "integrity_check": {
+    "main_only": [
+      [
+        "ok"
+      ]
+    ],
+    "bundle": [
+      [
+        "ok"
+      ]
+    ],
+    "logical_backup": [
+      [
+        "ok"
+      ]
+    ]
+  },
+  "retained_bytes_reverified": true,
+  "source_stable_during_raw_copy": true
+}

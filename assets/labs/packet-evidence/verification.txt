@@ -1,0 +1,24 @@
+pcap: records=3 captured=188 original=256 truncated=2 omitted=68 time_regressions=1
+  bytes=260 sha256=4bddf5582aaf46f7fb80cb0a705c0d1d4951553da821bfa6c6f1ae955bbf8223
+  #1 interface=file-scope epoch=1704067200.100000 captured=60 original=60
+  #2 interface=file-scope epoch=1704067200.300000 captured=64 original=100
+  #3 interface=file-scope epoch=1704067200.200000 captured=64 original=96
+pcapng: records=3 captured=220 original=256 truncated=1 omitted=36 time_regressions=1
+  bytes=408 sha256=e559dbd2250e5de4129aace4b4b456dede7ca65a7eae7556c570a883d541ac16
+  #1 interface=0 epoch=1704067200.100000 captured=60 original=60
+  #2 interface=0 epoch=1704067200.300000 captured=64 original=100
+  #3 interface=1 epoch=1704067200.200000123 captured=96 original=96
+Capture loss and clock accuracy: not measured (synthetic fixture)
+test_deterministic (test_packet_fixture.PacketFixtureTests.test_deterministic) ... ok
+test_pcap (test_packet_fixture.PacketFixtureTests.test_pcap) ... ok
+test_pcap_bad_time (test_packet_fixture.PacketFixtureTests.test_pcap_bad_time) ... ok
+test_pcap_short_data (test_packet_fixture.PacketFixtureTests.test_pcap_short_data) ... ok
+test_pcapng (test_packet_fixture.PacketFixtureTests.test_pcapng) ... ok
+test_pcapng_trailer (test_packet_fixture.PacketFixtureTests.test_pcapng_trailer) ... ok
+test_pcapng_unknown_interface (test_packet_fixture.PacketFixtureTests.test_pcapng_unknown_interface) ... ok
+test_summaries (test_packet_fixture.PacketFixtureTests.test_summaries) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+OK

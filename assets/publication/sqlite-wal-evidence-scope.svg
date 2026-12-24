@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Identical main file, different evidence scope</title><desc id="desc">In the local synthetic lab the main-only capture has two baseline rows. The contemporaneous database, WAL and SHM capture and a separately generated backup each yield the three committed rows. All three pass SQLite integrity_check.</desc>
+<rect width="1200" height="500" fill="#f6f6f3"/>
+<path d="M40 36h45" stroke="#a14a2c" stroke-width="5"/>
+<text x="40" y="86" fill="#14161a" font-family="Arial,sans-serif" font-size="32" font-weight="600">Identical main file, different evidence scope</text>
+<text x="40" y="124" fill="#5a6068" font-family="Arial,sans-serif" font-size="19">Observed synthetic fixture · SQLite 3.55.0 · 24 December 2026</text>
+<g font-family="Arial,sans-serif">
+ <rect x="40" y="151" width="360" height="250" rx="4" fill="#fdfdfc" stroke="#b4b7b0"/>
+ <text x="60" y="189" font-size="24" font-weight="600" fill="#2a4a66">Main file only</text>
+ <rect x="60" y="210" width="320" height="38" rx="3" fill="#e8edf0"/>
+ <text x="76" y="235" font-size="17" font-weight="600" fill="#2a4a66">DB · 8,192 bytes</text>
+ <text x="60" y="285" font-size="26" font-weight="600" fill="#a14a2c">2 baseline rows</text>
+ <text x="60" y="318" font-size="18" fill="#5a6068">Later commit not returned</text>
+ <text x="60" y="369" font-family="monospace" font-size="16" fill="#14161a">integrity_check: ok</text>
+ <rect x="420" y="151" width="360" height="250" rx="4" fill="#fdfdfc" stroke="#b4b7b0"/>
+ <text x="440" y="189" font-size="24" font-weight="600" fill="#2a4a66">Contemporaneous bundle</text>
+ <rect x="440" y="210" width="320" height="38" rx="3" fill="#e8edf0"/>
+ <text x="456" y="235" font-size="17" font-weight="600" fill="#2a4a66">Same DB + WAL + SHM</text>
+ <text x="440" y="285" font-size="26" font-weight="600" fill="#2a4a66">3 committed rows</text>
+ <text x="440" y="318" font-size="18" fill="#5a6068">Returned the later commit</text>
+ <text x="440" y="369" font-family="monospace" font-size="16" fill="#14161a">integrity_check: ok</text>
+ <rect x="800" y="151" width="360" height="250" rx="4" fill="#fdfdfc" stroke="#b4b7b0"/>
+ <text x="820" y="189" font-size="24" font-weight="600" fill="#2a4a66">Engine backup</text>
+ <rect x="820" y="210" width="320" height="38" rx="3" fill="#e8edf0"/>
+ <text x="836" y="235" font-size="17" font-weight="600" fill="#2a4a66">Derived database</text>
+ <text x="820" y="285" font-size="26" font-weight="600" fill="#2a4a66">3 committed rows</text>
+ <text x="820" y="318" font-size="18" fill="#5a6068">Logical view agrees</text>
+ <text x="820" y="369" font-family="monospace" font-size="16" fill="#14161a">integrity_check: ok</text>
+ <text x="40" y="433" font-size="19" font-weight="600" fill="#14161a">A passing structural check is not a check of acquisition completeness.</text>
+ <text x="40" y="478" font-size="14" fill="#5a6068">WIREWALK FORENSICS · EDUCATIONAL METHOD DIAGRAM</text>
+</g>
+</svg>

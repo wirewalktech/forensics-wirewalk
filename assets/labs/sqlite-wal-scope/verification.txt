@@ -1,0 +1,37 @@
+Local synthetic lab execution, 2026-12-24
+$ python3 sqlite_wal_scope.py observed-final
+Python 3.12.16; SQLite 3.55.0; Linux
+WAL mode: wal; baseline checkpoint: (0, 0, 0)
+Captured training.sqlite: 8192 bytes
+Captured training.sqlite-wal: 4152 bytes
+Captured training.sqlite-shm: 32768 bytes
+Same main file SHA-256 (baseline, source at capture, both raw copies): yes
+Committed source rows: [(1, 'reviewed'), (2, 'retained'), (3, 'ready')]
+main_only: [(1, 'queued'), (2, 'retained')]; integrity_check=ok
+bundle: [(1, 'reviewed'), (2, 'retained'), (3, 'ready')]; integrity_check=ok
+logical_backup: [(1, 'reviewed'), (2, 'retained'), (3, 'ready')]; integrity_check=ok
+Source stable during copy: yes
+Retained raw capture bytes reverified: yes
+PASS: fixture assertions; manifest.json written
+
+$ python3 sqlite_wal_scope.py repeat-final
+Python 3.12.16; SQLite 3.55.0; Linux
+WAL mode: wal; baseline checkpoint: (0, 0, 0)
+Captured training.sqlite: 8192 bytes
+Captured training.sqlite-wal: 4152 bytes
+Captured training.sqlite-shm: 32768 bytes
+Same main file SHA-256 (baseline, source at capture, both raw copies): yes
+Committed source rows: [(1, 'reviewed'), (2, 'retained'), (3, 'ready')]
+main_only: [(1, 'queued'), (2, 'retained')]; integrity_check=ok
+bundle: [(1, 'reviewed'), (2, 'retained'), (3, 'ready')]; integrity_check=ok
+logical_backup: [(1, 'reviewed'), (2, 'retained'), (3, 'ready')]; integrity_check=ok
+Source stable during copy: yes
+Retained raw capture bytes reverified: yes
+PASS: fixture assertions; manifest.json written
+
+$ python3 sqlite_wal_scope.py observed-final
+Refusing existing destination: observed-final
+Exit 2
+
+$ python3 -m py_compile sqlite_wal_scope.py
+Exit 0

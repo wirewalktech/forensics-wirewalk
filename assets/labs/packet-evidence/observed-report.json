@@ -1,0 +1,91 @@
+{
+  "capture_loss": "not measured",
+  "clock_accuracy": "not measured",
+  "dataset": "Fixed synthetic frames; no observed network activity",
+  "pcap": {
+    "captured_bytes": 188,
+    "earliest_to_latest_nanoseconds": 200000000,
+    "file_bytes": 260,
+    "omitted_record_bytes": 68,
+    "original_bytes": 256,
+    "records": 3,
+    "rows": [
+      {
+        "captured_bytes": 60,
+        "epoch_seconds": "1704067200.100000",
+        "interface": "file-scope",
+        "omitted_record_bytes": 0,
+        "original_bytes": 60,
+        "record": 1,
+        "ticks_per_second": 1000000,
+        "timestamp_ticks": 1704067200100000
+      },
+      {
+        "captured_bytes": 64,
+        "epoch_seconds": "1704067200.300000",
+        "interface": "file-scope",
+        "omitted_record_bytes": 36,
+        "original_bytes": 100,
+        "record": 2,
+        "ticks_per_second": 1000000,
+        "timestamp_ticks": 1704067200300000
+      },
+      {
+        "captured_bytes": 64,
+        "epoch_seconds": "1704067200.200000",
+        "interface": "file-scope",
+        "omitted_record_bytes": 32,
+        "original_bytes": 96,
+        "record": 3,
+        "ticks_per_second": 1000000,
+        "timestamp_ticks": 1704067200200000
+      }
+    ],
+    "sha256": "4bddf5582aaf46f7fb80cb0a705c0d1d4951553da821bfa6c6f1ae955bbf8223",
+    "timestamp_regressions": 1,
+    "truncated_records": 2
+  },
+  "pcapng": {
+    "captured_bytes": 220,
+    "earliest_to_latest_nanoseconds": 200000000,
+    "file_bytes": 408,
+    "omitted_record_bytes": 36,
+    "original_bytes": 256,
+    "records": 3,
+    "rows": [
+      {
+        "captured_bytes": 60,
+        "epoch_seconds": "1704067200.100000",
+        "interface": 0,
+        "omitted_record_bytes": 0,
+        "original_bytes": 60,
+        "record": 1,
+        "ticks_per_second": 1000000,
+        "timestamp_ticks": 1704067200100000
+      },
+      {
+        "captured_bytes": 64,
+        "epoch_seconds": "1704067200.300000",
+        "interface": 0,
+        "omitted_record_bytes": 36,
+        "original_bytes": 100,
+        "record": 2,
+        "ticks_per_second": 1000000,
+        "timestamp_ticks": 1704067200300000
+      },
+      {
+        "captured_bytes": 96,
+        "epoch_seconds": "1704067200.200000123",
+        "interface": 1,
+        "omitted_record_bytes": 0,
+        "original_bytes": 96,
+        "record": 3,
+        "ticks_per_second": 1000000000,
+        "timestamp_ticks": 1704067200200000123
+      }
+    ],
+    "sha256": "e559dbd2250e5de4129aace4b4b456dede7ca65a7eae7556c570a883d541ac16",
+    "timestamp_regressions": 1,
+    "truncated_records": 1
+  }
+}

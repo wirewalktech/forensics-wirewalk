@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+<title id="title">Equal record counts, unequal saved bytes</title><desc id="desc">The synthetic classic PCAP record 3 stores 64 of its declared 96 bytes. The synthetic PCAPNG record 3 stores all 96 bytes because its interface has a greater configured snapshot length. Both files contain three records; no network capture loss was measured.</desc>
+<rect width="1200" height="500" fill="#f6f6f3"/>
+<path d="M40 36h45" stroke="#a14a2c" stroke-width="5"/>
+<text x="40" y="86" font-family="Arial,sans-serif" font-size="32" font-weight="600" fill="#14161a">Equal record counts, unequal saved bytes</text>
+<rect x="40" y="117" width="1120" height="136" rx="4" fill="#fdfdfc" stroke="#b4b7b0"/>
+<text x="62" y="156" font-family="Arial,sans-serif" font-size="24" font-weight="600" fill="#2a4a66">PCAP · Record 3</text>
+<text x="62" y="194" font-family="Arial,sans-serif" font-size="18" fill="#5a6068">64-byte snapshot length</text>
+<rect x="390" y="143" width="480" height="48" fill="#2a4a66"/>
+<rect x="870" y="143" width="240" height="48" fill="#e7cbbd" stroke="#a14a2c" stroke-dasharray="7 4"/>
+<text x="630" y="173" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">64 stored</text>
+<text x="990" y="173" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="600" fill="#703921">32 omitted</text>
+<text x="390" y="221" font-family="Arial,sans-serif" font-size="17" fill="#5a6068">Declared original length: 96 bytes</text>
+<rect x="40" y="274" width="1120" height="136" rx="4" fill="#fdfdfc" stroke="#b4b7b0"/>
+<text x="62" y="313" font-family="Arial,sans-serif" font-size="24" font-weight="600" fill="#2a4a66">PCAPNG · Record 3</text>
+<text x="62" y="351" font-family="Arial,sans-serif" font-size="18" fill="#5a6068">128-byte snapshot length</text>
+<rect x="390" y="300" width="720" height="48" fill="#2a4a66"/>
+<text x="750" y="330" text-anchor="middle" font-family="Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">96 stored · 0 omitted</text>
+<text x="390" y="378" font-family="Arial,sans-serif" font-size="17" fill="#5a6068">Declared original length: 96 bytes</text>
+<text x="40" y="451" font-family="Arial,sans-serif" font-size="18" fill="#5a6068">Three records per file. The difference comes from fixture settings, not the inherent quality of either format.</text>
+<text x="40" y="480" font-family="Arial,sans-serif" font-size="14" fill="#5a6068">WIREWALK FORENSICS · SYNTHETIC FIXTURE RESULTS</text>
+</svg>

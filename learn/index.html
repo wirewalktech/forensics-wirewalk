@@ -1,15 +1,15 @@
 ---
 layout: publication
 title: "Digital evidence learning paths"
-description: "Follow modular paths from evidence documentation to Windows EVTX, APFS snapshots and a reproducible timestamp lab, with prerequisites and acceptance checks."
+description: "Follow modular paths from evidence documentation to Windows EVTX, APFS snapshots, Linux journals, timestamp normalization, SQLite and packet labs, and Microsoft 365 audit scope with prerequisites and acceptance checks."
 permalink: /learn/
 editorial: true
 doc_id: WW-F-PUB-004
-version: "1.1"
+version: "1.2"
 issued: 2026-12-23
 revised: 2026-12-24
 last_modified_at: 2026-12-24
-content_sha256: 18c02f4e685de35d9c6b253c84795bbe3f63aed1b17b0560a9271541a499473c
+content_sha256: 2245ac3aca1bdabfa91826cb13406447558eac96ac5ab6d0626ee1250b45e289
 ---
 <span class="pub-kicker">Learning paths</span><h1>Digital evidence learning paths</h1>
 <p class="lede">Build a record someone else can examine.</p>
@@ -19,10 +19,15 @@ content_sha256: 18c02f4e685de35d9c6b253c84795bbe3f63aed1b17b0560a9271541a499473c
 <p><b>Output:</b> a preservation plan and acceptance review. <b>Advance when:</b> the reader can identify authority, scope, source, transformations, verification and unresolved questions without assumptions.</p></section>
 <section class="pub-topic" id="endpoint"><h2>2. Endpoint records and retention</h2><p><b>Level:</b> Intermediate. <b>Prerequisites:</b> the foundations path and basic administration of the selected platform. A documentation-only reading path needs no system access.</p>
 <div class="pub-grid"><div class="pub-panel"><h3>Windows branch</h3><p>Read the <a href="/writing/preserve-windows-event-logs/">Windows event-log preservation guide</a>. On a separately authorized lab, distinguish channel configuration, the EVTX export and the working copy.</p><p><b>Output:</b> a source/settings record, preserved export and documented checks. <b>Acceptance:</b> explain what the export covers, what verification establishes and what remains unknown. The published commands were documentation-reviewed, not Windows-executed in this run.</p></div>
-<div class="pub-panel"><h3>macOS branch</h3><p>Read the <a href="/writing/apfs-snapshots-time-machine-evidence-limits/">APFS and Time Machine reference</a>. Complete the blank worksheet from an approved lab inventory or simply identify the fields that would be required.</p><p><b>Output:</b> a volume/snapshot/backup scope inventory. <b>Acceptance:</b> distinguish System and Data scope, local retention and acquisition limits without asserting complete history. The GUI procedure was not executed in this run.</p></div></div>
+<div class="pub-panel"><h3>macOS branch</h3><p>Read the <a href="/writing/apfs-snapshots-time-machine-evidence-limits/">APFS and Time Machine reference</a>. Complete the blank worksheet from an approved lab inventory or simply identify the fields that would be required.</p><p><b>Output:</b> a volume/snapshot/backup scope inventory. <b>Acceptance:</b> distinguish System and Data scope, local retention and acquisition limits without asserting complete history. The GUI procedure was not executed in this run.</p></div><div class="pub-panel"><h3>Linux branch</h3><p>Read the <a href="/writing/systemd-journal-native-export-json-evidence/">systemd journal evidence guide</a>. Compare native journal, export stream and JSON derivatives on the supplied synthetic exercise.</p><p><b>Output:</b> a source and derivative inventory. <b>Acceptance:</b> identify fields and representations that differ without silently replacing source values.</p></div></div>
 <p><b>Compare branches:</b> explain why log retention, snapshot retention and backup retention cannot be substituted for one another. Do not collect additional data merely to complete an exercise.</p></section>
 <section class="pub-topic" id="timeline"><h2>3. Reproducible timestamp interpretation</h2><p><b>Level:</b> Intermediate. <b>Prerequisites:</b> foundations, basic command-line use and Python 3.12 for the tested path. The exercise reads only its supplied synthetic CSV.</p>
 <ol><li>Read <a href="/writing/normalize-timestamps-without-inventing-a-timeline/">Normalize timestamps without inventing a timeline</a>.</li><li>Run the supplied script into a new output directory and compare the normalized and quarantined records with the captured result.</li><li>Explain why equal UTC timestamps remain tied and why missing offsets or unsupported precision must not be silently repaired.</li><li>Run the provided tests and prepare a short limitations note separating normalization from clock correction and causation.</li></ol>
 <p><b>Output:</b> normalized and quarantine CSVs, the manifest and a limitations note. <b>Advance when:</b> every input record is accounted for and another reader can reproduce the transformation. Advanced follow-on work should validate a distinct tool or source against a documented fixture; this path does not yet claim an advanced tool qualification.</p></section>
+<section class="pub-topic" id="data-packages"><h2>4. Data packages and source completeness</h2><p><b>Level:</b> Intermediate. <b>Prerequisites:</b> foundations, basic command-line use, and the tested Python environment for each article. Run only the generated synthetic fixtures.</p>
+<div class="pub-grid"><div class="pub-panel"><h3>Database branch</h3><p>Work through the <a href="/writing/sqlite-wal-evidence-scope/">SQLite WAL evidence lab</a>. Compare the main-file-only view with the consistent database bundle and logical backup.</p><p><b>Output:</b> a file manifest and row counts. <b>Acceptance:</b> explain why a readable, integrity-checked main file can omit committed rows.</p></div>
+<div class="pub-panel"><h3>Network branch</h3><p>Work through the <a href="/writing/pcap-packet-length-timestamp-coverage/">packet capture evidence lab</a>. Use generated fixture files, not live interfaces.</p><p><b>Output:</b> a capture-coverage record. <b>Acceptance:</b> distinguish reported frame length from captured bytes and timestamps from clock certainty.</p></div></div></section>
+<section class="pub-topic" id="cloud-coverage"><h2>5. Cloud audit scope</h2><p><b>Level:</b> Intermediate. <b>Prerequisites:</b> foundations and familiarity with Microsoft 365 identity/workload concepts. No tenant login is needed for the exercise.</p>
+<ol><li>Read the <a href="/writing/microsoft-365-audit-export-coverage/">Microsoft 365 audit coverage checklist</a>.</li><li>Fill out separate blank worksheet rows for the invented identity and workload reports.</li><li>Ask a second reader to identify gaps in retention, role scope, export limits and parsing.</li></ol><p><b>Output:</b> a coverage record and a limitations note. <b>Advance when:</b> the reader can distinguish missing coverage from a verified zero-result query and avoid attribution from an account record alone.</p></section>
 <p class="small">Look up a particular platform, tool or artifact in the <a href="/writing/matrix/">reference matrix</a>. New material is added only after source and editorial review.</p>
 {% include practice-context.html %}
