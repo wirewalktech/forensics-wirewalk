@@ -1,0 +1,67 @@
+# Search presentation only. Controlled practice headings, terms and source
+# document revisions remain in their original pages.
+"/":
+  title: Digital Forensics & Incident Response in New York
+  description: Digital forensics, incident response and litigation support in the New York area. Review the practice, published rates, evidence methods and technical guides.
+"/scope/":
+  title: Digital Forensics Services and Scope
+  description: Review the scope of computer, mobile, cloud and network forensics, incident response and litigation support, including referrals and examination limits.
+"/method/":
+  title: Digital Evidence Acquisition and Examination Method
+  description: How digital evidence is acquired, verified and reported. Read the published method, hash-verification example and limits of each examination stage.
+"/security/":
+  title: Security and Incident Readiness
+  description: Review evidence readiness, insider risk, identity hardening and incident rehearsal within the forensic practice's published scope and engagement terms.
+"/matters/":
+  title: Digital Evidence in Disputes and Legal Matters
+  description: Understand the role and limits of digital evidence in family, employment, business and estate disputes, harassment concerns and incidents in progress.
+"/rates/":
+  title: Digital Forensics Rates and Fee Schedule
+  description: Review published hourly rates, fixed-scope services and testimony fees for digital forensics, incident response and litigation support.
+"/engagement/":
+  title: Forensic Engagement Terms and Authorization
+  description: Read the practice's conflicts, authorization, spending-ceiling, invoicing and retainer terms. Work begins only after clearance and a signed engagement letter.
+"/evidence-handling/":
+  title: Evidence Handling and Chain of Custody
+  description: Read the published evidence-handling terms covering custody records, access, verification, retention, destruction and authorized disclosure.
+"/ediscovery/":
+  title: eDiscovery Scope, Processing and Rates
+  description: Review the practice's eDiscovery stages, processing scope, referrals and published rates, including how source volume is measured.
+"/limits/":
+  title: Digital Evidence Limits and Interpretation
+  description: What device artifacts, timestamps, deleted data, cloud logs and automated tools can and cannot establish. Read the limits before drawing a conclusion.
+"/roles/":
+  title: Digital Forensic Expert and Adviser Roles
+  description: Compare the practice's testifying expert, consulting expert, appointed neutral and technical adviser roles, with their instructions and boundaries.
+"/specimen-report/":
+  title: Specimen Digital Forensic Examination Report
+  description: Explore a clearly marked synthetic forensic report showing the question, material, method, findings and limitations. It is not an actual case or outcome.
+"/standby/":
+  title: Forensic Standby Agreement and Conditions
+  description: Read the published standby agreement, eligibility, conflicts process, credits and limitations before considering an arrangement with the practice.
+"/contact/":
+  title: Contact the Forensic Practice
+  description: Contact Wirewalk Forensics by phone, email or the short inquiry form. Do not send case material or privileged facts before conflicts have cleared.
+"/order/":
+  title: Order Forensic Services
+  description: Review the published forensic service options, prices and engagement conditions. Payment does not establish an engagement or authorize collection.
+"/versions/":
+  title: Forensic Practice Document Versions and Integrity
+  description: Check published document versions, source hashes and revision history, and understand what a matching digest does and does not establish.
+"/writing/":
+  title: Digital Forensics Articles and Technical Guides
+  schema_type: CollectionPage
+"/writing/topics/":
+  title: Digital Forensics Topics and Reference Collections
+  schema_type: CollectionPage
+"/writing/matrix/":
+  title: Forensics Tool, Platform and Artifact Reference
+  schema_type: CollectionPage
+"/writing/archive/":
+  title: Digital Forensics Article Archive
+  schema_type: CollectionPage
+"/learn/":
+  title: Digital Evidence Learning Paths
+  schema_type: CollectionPage
+"/writing/editorial-method/":
+  title: Forensics Editorial Method and Source Review

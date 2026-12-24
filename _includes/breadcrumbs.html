@@ -1,0 +1,9 @@
+{% unless page.url == '/' or page.noindex %}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="{{ '/' | relative_url }}">Practice home</a></li>
+    {% if breadcrumb_parent %}<li><a href="{{ '/writing/' | relative_url }}">Articles &amp; guides</a></li>{% endif %}
+    <li><span aria-current="page">{{ page.title | escape }}</span></li>
+  </ol>
+</nav>
+{% endunless %}

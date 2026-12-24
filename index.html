@@ -1,17 +1,24 @@
 ---
 layout: default
-title: "Wirewalk Forensics and Security"
+title: "Digital forensics, incident response and litigation support"
 lede: "Digital forensics, incident response and litigation support in the New York area. One principal. The rate is published, the method is published, and the limits of a finding are written down before the engagement rather than on the stand."
 description: "A one-principal digital forensics, incident response and litigation support practice in the New York area. Published rates from $425/hr, a published method, and the limits of each finding written down before the engagement."
 permalink: /
 doc_id: WW-F-001
-version: "1.2"
+version: "1.3"
 issued: 2026-09-11
-revised: 2026-12-23
+revised: 2026-12-24
+last_modified_at: 2026-12-24
 scope: "Practice statement and refusals"
 authority: Principal
-content_sha256: ba98a13170d47dc04d81657bd2617092b0ea0984578ae52cef3bde7c60b0a4b8
+content_sha256: 29abcebb70050bbfd5c266c47fdbb24515358473f63e476ab8b65975a676c65c
 ---
+
+<nav class="home-jump" aria-label="Explore Forensics">
+  <a href="#practice-services">Explore the practice</a>
+  <a href="/writing/">Browse forensic articles and guides</a>
+  <a href="/learn/">Start a learning path</a>
+</nav>
 
 <div class="sos">
   <a class="call" href="tel:+19172177975"><b>917-217-7975</b>
@@ -31,10 +38,29 @@ content_sha256: ba98a13170d47dc04d81657bd2617092b0ea0984578ae52cef3bde7c60b0a4b8
 </div>
 
 <section>
-<h2>What I do</h2>
+<h2 id="practice-services">What I do</h2>
 <p><b>I image and examine computers, phones and cloud accounts</b>, run incident response for businesses without an incident response team, answer the other side's expert report, and handle eDiscovery.</p>
 <p><b>You end up holding</b> a report carrying tool, version and hash record, a verified image with its custody record, or a declaration &mdash; see the <a href="/specimen-report/">specimen report</a>.</p>
 <p>Where a matter needs a certified examiner or a venue license, the engagement letter names it: I bring someone in, or I decline.</p>
+</section>
+
+<section class="home-publication" aria-labelledby="publication-heading">
+  <div class="home-publication-heading">
+    <div><span class="pub-kicker">The public reference library</span><h2 id="publication-heading">Digital evidence, tools and methods</h2></div>
+    <p>Practical, source-backed articles on preserving digital evidence, understanding tool limits and testing methods with synthetic data.</p>
+  </div>
+  <div class="home-articles">
+    {% for slug in site.data.publication_discovery.home_articles %}{% assign resource = site.posts | where: 'slug', slug | first %}{% if resource %}
+    <article>
+      <span class="home-article-type">{{ resource.content_type | escape }} · {{ resource.level | escape }}</span>
+      <h3><a href="{{ resource.url | relative_url }}">{{ resource.title | escape }}</a></h3>
+      <p>{{ resource.description | escape }}</p>
+    </article>
+    {% endif %}{% endfor %}
+  </div>
+  <div class="acts"><a class="btn" href="/writing/">Search all articles and guides</a><a class="btn" href="/learn/">Follow a learning path</a></div>
+  <p class="home-publication-more"><a href="/writing/topics/">Browse topic collections</a> · <a href="/writing/matrix/">Find a tool, platform or artifact</a> · <a href="/feed.xml">Follow the publication feed</a></p>
+  <p class="small">Educational resources are separate from the practice's services and engagement terms. Reading or downloading a resource creates no engagement.</p>
 </section>
 
 <section>
@@ -57,13 +83,6 @@ content_sha256: ba98a13170d47dc04d81657bd2617092b0ea0984578ae52cef3bde7c60b0a4b8
 <h2>How to start</h2>
 <p>Call <b><a href="tel:+19172177975">917-217-7975</a></b> with the parties' names, the question, the deadline and a number. <b>Do not send case material or privileged facts</b> until conflicts have cleared.</p>
 <p>Then a conflicts check, an engagement letter, and an authorization with a ceiling. Money paid earlier is held unapplied and refunded in full. Terms on <a href="/engagement/">engagement</a>.</p>
-</section>
-
-<section class="pub-promo" aria-labelledby="publication-heading">
-<h2 id="publication-heading">Forensics reference &amp; learning</h2>
-<p>Practical, source-backed articles on preserving digital evidence, understanding tool limits and testing methods with synthetic data.</p>
-<p><a href="/writing/">Search the publication</a> · <a href="/learn/">Follow a learning path</a> · <a href="/writing/topics/">Browse topic collections</a></p>
-<p class="small">Educational resources are separate from the practice's services and engagement terms.</p>
 </section>
 
 <section id="we-will-not">

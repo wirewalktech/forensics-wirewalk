@@ -1,14 +1,16 @@
 ---
 layout: default
-content_sha256: 8ea1b9457a5d3fc4c7951faf622456ecec16fb4aa7fc695d684e3748c8bf2fe6
+content_sha256: ed0d9ee90d8b71ebb89097fc4f7c87255171667c6793505c055951eaaf2a146a
 ---
 <div class="publication">
   <nav class="pub-nav" aria-label="Publication navigation">
-    <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>Articles &amp; reference</a>
-    <a href="{{ '/writing/topics/' | relative_url }}">Topic collections</a>
-    <a href="{{ '/learn/' | relative_url }}">Learning paths</a>
-    <a href="{{ '/writing/matrix/' | relative_url }}">Reference matrix</a>
-    <a href="{{ '/writing/editorial-method/' | relative_url }}">Editorial method</a>
+    <a href="{{ '/' | relative_url }}">Practice home</a>
+    <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>All articles</a>
+    <a href="{{ '/writing/topics/' | relative_url }}"{% if page.url == '/writing/topics/' %} aria-current="page"{% endif %}>Topic collections</a>
+    <a href="{{ '/learn/' | relative_url }}"{% if page.url == '/learn/' %} aria-current="page"{% endif %}>Learning paths</a>
+    <a href="{{ '/writing/matrix/' | relative_url }}"{% if page.url == '/writing/matrix/' %} aria-current="page"{% endif %}>Reference matrix</a>
+    <a href="{{ '/writing/archive/' | relative_url }}"{% if page.url contains '/writing/archive/' %} aria-current="page"{% endif %}>Article archive</a>
+    <a href="{{ '/writing/editorial-method/' | relative_url }}"{% if page.url == '/writing/editorial-method/' %} aria-current="page"{% endif %}>Editorial method</a>
     <a href="{{ '/feed.xml' | relative_url }}">Feed</a>
   </nav>
   {{ content }}

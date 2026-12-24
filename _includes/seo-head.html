@@ -1,0 +1,50 @@
+{% assign page_metadata = site.data.page_metadata[page.url] %}
+{% assign search_title = page.seo_title | default: page_metadata.title | default: page.title | default: site.title %}
+{% assign search_description = page_metadata.description | default: page.description | default: site.description | strip_html | strip_newlines %}
+{% assign canonical_url = page.url | absolute_url %}
+{% assign breadcrumb_parent = false %}
+{% if page.editorial and page.url != '/writing/' and page.url != '/learn/' %}{% assign breadcrumb_parent = true %}{% endif %}
+<title>{{ search_title | escape }}{% unless search_title == site.title %} | Wirewalk Forensics{% endunless %}</title>
+<meta name="description" content="{{ search_description | escape }}">
+<link rel="canonical" href="{{ canonical_url }}">
+<meta property="og:type" content="{% if page.layout == 'article' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.title | escape }}">
+<meta property="og:title" content="{{ search_title | escape }}">
+<meta property="og:description" content="{{ search_description | escape }}">
+<meta property="og:url" content="{{ canonical_url }}">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ search_title | truncate: 70 | escape }}">
+<meta name="twitter:description" content="{{ search_description | escape }}">
+{% assign preview_image = page.social_image | default: page.figure %}
+{% assign preview_format = preview_image | split: '.' | last | downcase %}
+{% assign preview_formats = 'png,jpg,jpeg,webp,gif' | split: ',' %}
+{% if preview_image and preview_formats contains preview_format %}
+{% assign preview_alt = page.social_image_alt | default: page.figure_alt %}
+<meta property="og:image" content="{{ preview_image | absolute_url }}">
+<meta property="og:image:alt" content="{{ preview_alt | escape }}">
+<meta name="twitter:image" content="{{ preview_image | absolute_url }}">
+<meta name="twitter:image:alt" content="{{ preview_alt | escape }}">
+{% endif %}
+{% unless page.noindex or page.robots == 'noindex' or page.sitemap == false %}
+{% if page.url == '/' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":{{ '/#organization' | absolute_url | jsonify }},"name":{{ site.title | jsonify }},"url":{{ '/' | absolute_url | jsonify }}},
+{"@type":"WebSite","@id":{{ '/#website' | absolute_url | jsonify }},"url":{{ '/' | absolute_url | jsonify }},"name":{{ site.title | jsonify }},"alternateName":"Wirewalk Forensics","inLanguage":"en-US","publisher":{"@id":{{ '/#organization' | absolute_url | jsonify }}}}
+]}
+</script>
+{% endif %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":{{ page_metadata.schema_type | default: 'WebPage' | jsonify }},"@id":{{ canonical_url | append: '#webpage' | jsonify }},"url":{{ canonical_url | jsonify }},"name":{{ search_title | jsonify }},"description":{{ search_description | jsonify }},"inLanguage":"en-US","isPartOf":{"@id":{{ '/#website' | absolute_url | jsonify }}}{% if page.last_modified_at %},"dateModified":{{ page.last_modified_at | date_to_xmlschema | jsonify }}{% endif %}{% if page.url != '/' %},"breadcrumb":{"@id":{{ canonical_url | append: '#breadcrumb' | jsonify }}}{% endif %}}
+</script>
+{% if page.url != '/' %}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","@id":{{ canonical_url | append: '#breadcrumb' | jsonify }},"itemListElement":[
+{"@type":"ListItem","position":1,"name":"Practice home","item":{{ '/' | absolute_url | jsonify }}},
+{% if breadcrumb_parent %}{"@type":"ListItem","position":2,"name":"Articles & guides","item":{{ '/writing/' | absolute_url | jsonify }}},{% endif %}
+{"@type":"ListItem","position":{% if breadcrumb_parent %}3{% else %}2{% endif %},"name":{{ page.title | jsonify }},"item":{{ canonical_url | jsonify }}}
+]}
+</script>
+{% endif %}
+{% endunless %}

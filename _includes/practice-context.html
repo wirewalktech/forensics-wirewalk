@@ -1,0 +1,8 @@
+<aside class="practice-context" aria-labelledby="practice-context-heading">
+  <h2 id="practice-context-heading">About the forensic practice</h2>
+  <p><a href="{{ '/' | relative_url }}">Wirewalk Forensics and Security</a> publishes its service scope, examination method, rates and engagement conditions.</p>
+  {% assign practice_links = site.data.publication_discovery.article_practice[page.slug] %}
+  {% if practice_links %}<ul>{% for link in practice_links %}<li><a href="{{ link.url | relative_url }}">{{ link.label | escape }}</a></li>{% endfor %}</ul>
+  {% else %}<p><a href="{{ '/scope/' | relative_url }}">Review the service scope</a> and <a href="{{ '/method/' | relative_url }}">examination method</a>.</p>{% endif %}
+  <p class="small">This publication is educational and does not create an engagement. For an inquiry, follow the <a href="{{ '/contact/' | relative_url }}">contact and conflicts process</a>. Do not send case material or privileged facts before conflicts have cleared. For an incident in progress, use the <a href="{{ '/emergency/' | relative_url }}">emergency guidance</a>.</p>
+</aside>

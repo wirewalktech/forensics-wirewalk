@@ -30,6 +30,23 @@ Topic collections show at most eight links per topic; the generated archive
 provides crawlable pagination at 50 articles per page. Sitemap and Atom feed
 provide discovery without JavaScript. No separate search service is required.
 
+## Practice and publication discovery
+
+The homepage links directly to a curated set of published articles. Manage that
+selection and contextual practice/article links in `_data/publication_discovery.yml`.
+Related reading is rendered outside controlled practice document bodies; it does
+not amend their service, legal or engagement terms. Do not add these blocks to
+emergency, inquiry, payment or confirmation flows.
+
+`_data/page_metadata.yml` supplies descriptive search titles and summaries without
+rewriting practice document headings or source-body hashes. Keep those summaries
+faithful to the actual page. `_includes/seo-head.html` owns canonical, social,
+WebSite/WebPage/CollectionPage and breadcrumb metadata; article-specific fields
+remain in `article-schema.html`. Do not create duplicate schema or invented
+credentials, reviews, addresses or service guarantees. Shared navigation updates
+do not reset article publication dates. Set `last_modified_at` only when a page
+receives a meaningful update; preserve existing article dates and revisions.
+
 ## Build and validation
 
 The Python generator needs PyYAML; the output verifier also needs Beautiful Soup 4.

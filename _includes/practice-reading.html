@@ -1,0 +1,13 @@
+{% assign reading_slugs = site.data.publication_discovery.practice_reading[page.url] %}
+{% if reading_slugs %}
+<aside class="practice-reading" aria-labelledby="related-learning-heading">
+  <span class="pub-kicker">From the publication</span>
+  <h2 id="related-learning-heading">Related evidence guides</h2>
+  <p>Explore the methods behind this subject in the public reference library.</p>
+  <ul>{% for slug in reading_slugs %}{% assign resource = site.posts | where: 'slug', slug | first %}{% if resource %}
+    <li><a href="{{ resource.url | relative_url }}">{{ resource.title | escape }}</a><span>{{ resource.description | escape }}</span></li>
+  {% endif %}{% endfor %}</ul>
+  <p><a href="{{ '/writing/' | relative_url }}">Browse all digital forensics articles</a> or <a href="{{ '/learn/' | relative_url }}">follow a learning path</a>.</p>
+  <p class="small">Educational resources are separate from this practice document and its engagement terms. Reading or downloading them creates no engagement.</p>
+</aside>
+{% endif %}

@@ -1,0 +1,45 @@
+# These selections link only to published material. Expand when a distinct,
+# reviewed resource offers a useful next step; do not manufacture topic pages.
+home_articles:
+  - build-an-evidence-preservation-record
+  - preserve-windows-event-logs
+  - apfs-snapshots-time-machine-evidence-limits
+  - normalize-timestamps-without-inventing-a-timeline
+
+practice_reading:
+  "/scope/":
+    - build-an-evidence-preservation-record
+    - preserve-windows-event-logs
+  "/method/":
+    - build-an-evidence-preservation-record
+    - normalize-timestamps-without-inventing-a-timeline
+  "/evidence-handling/":
+    - build-an-evidence-preservation-record
+    - apfs-snapshots-time-machine-evidence-limits
+  "/limits/":
+    - apfs-snapshots-time-machine-evidence-limits
+    - normalize-timestamps-without-inventing-a-timeline
+  "/security/":
+    - preserve-windows-event-logs
+    - build-an-evidence-preservation-record
+  "/matters/":
+    - build-an-evidence-preservation-record
+  "/ediscovery/":
+    - build-an-evidence-preservation-record
+  "/specimen-report/":
+    - build-an-evidence-preservation-record
+    - normalize-timestamps-without-inventing-a-timeline
+
+article_practice:
+  build-an-evidence-preservation-record:
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+    - {url: /method/, label: Acquisition and examination method}
+  preserve-windows-event-logs:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /scope/, label: Digital forensics service scope}
+  apfs-snapshots-time-machine-evidence-limits:
+    - {url: /limits/, label: Limits of digital evidence}
+    - {url: /scope/, label: Digital forensics service scope}
+  normalize-timestamps-without-inventing-a-timeline:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /specimen-report/, label: Specimen examination report}
