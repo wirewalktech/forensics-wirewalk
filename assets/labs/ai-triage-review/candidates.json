@@ -1,0 +1,46 @@
+{
+  "record_set_id": "D12-LAB-01",
+  "scope_note": "Editorially constructed candidate statements, not outputs of any AI model. Some are intentionally unsupported.",
+  "candidates": [
+    {
+      "candidate_id": "C01",
+      "claim": "E001 reports an authentication outcome of denied.",
+      "pointers": ["E001#event_type", "E001#outcome"]
+    },
+    {
+      "candidate_id": "C02",
+      "claim": "E002 reports authentication failure.",
+      "pointers": ["E002#event_type", "E002#outcome"]
+    },
+    {
+      "candidate_id": "C03",
+      "claim": "E999 reports a completed restore test.",
+      "pointers": ["E999#outcome"]
+    },
+    {
+      "candidate_id": "C04",
+      "claim": "The same human performed both authentication attempts E001 and E002.",
+      "pointers": ["E001#subject", "E002#subject"]
+    },
+    {
+      "candidate_id": "C05",
+      "claim": "The timestamp on E002 is 15 seconds after the timestamp on E001.",
+      "pointers": ["E001#time_utc", "E002#time_utc"]
+    },
+    {
+      "candidate_id": "C06",
+      "claim": "The completed backup job proves all training-data files can be recovered.",
+      "pointers": ["E003#event_type", "E003#outcome"]
+    },
+    {
+      "candidate_id": "C07",
+      "claim": "There are no additional authentication attempts between E002 and E005 in the underlying environment.",
+      "pointers": ["E002#time_utc", "E005#time_utc"]
+    },
+    {
+      "candidate_id": "C08",
+      "claim": "E003 reports a completed backup job, and E004 reports a restore-read check not run.",
+      "pointers": ["E003#event_type", "E003#outcome", "E004#event_type", "E004#outcome"]
+    }
+  ]
+}

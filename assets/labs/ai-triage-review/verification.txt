@@ -1,0 +1,11 @@
+Set: D12-LAB-01; records: 5; candidates: 8
+C01: RESOLVED
+C02: RESOLVED
+C03: UNRESOLVED (E999#outcome)
+C04: RESOLVED
+C05: RESOLVED
+C06: RESOLVED
+C07: RESOLVED
+C08: RESOLVED
+Resolved candidate pointer sets: 7/8
+No claim truth, completeness, attribution, or AI accuracy was assessed.

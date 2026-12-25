@@ -1,0 +1,18 @@
+Runtime: CPython 3.12.16; Linux x86_64
+Simulated decision time: 2026-12-25T12:00:00+00:00
+narrow read: allow (allowed-read); changed=false
+other record: deny (outside-grant); changed=false
+read-only role: deny (outside-grant); changed=false
+no approval: deny (approval-required); changed=false
+different job approval: deny (approval-scope-mismatch); changed=false
+unapproved reviewer: deny (reviewer-not-authorized); changed=false
+different policy revision: deny (approval-scope-mismatch); changed=false
+expired approval: deny (approval-not-current); changed=false
+approval not yet current: deny (approval-not-current); changed=false
+stale record revision: deny (record-version-mismatch); changed=false
+approval unavailable: deny (approval-service-unavailable); changed=false
+exact approval: allow (allowed-review-transition); changed=true
+approval repeated: deny (approval-already-used); changed=false
+Verified: 13 decisions; 2 allow; 11 deny; 1 record change
+Final records: {"record-alpha": ["review-ready", 2], "record-beta": ["draft", 1]}
+Exact approval audit event: {"action": "mark-review-ready", "actor": "synthetic-writer", "approval_id": "approval-good", "decision": "allow", "fixture_time": "2026-12-25T12:00:00+00:00", "job": "catalog-review", "policy_version": "training-v1", "reason": "allowed-review-transition", "requested_revision": 1, "reviewer": "synthetic-reviewer", "sequence": 12, "state_changed": true, "target": "record-alpha"}

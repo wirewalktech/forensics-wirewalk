@@ -1,6 +1,6 @@
 ---
 layout: publication
-content_sha256: 306f6538943238115c17b6e5807554ea71750bb310cde60e1ce28fb1a698d291
+content_sha256: 66d58ecd315a75904ff12df24f0f9f069d418265524a281976ce5767861be09e
 ---
 <article>
   <header class="pub-article-header">
@@ -13,6 +13,7 @@ content_sha256: 306f6538943238115c17b6e5807554ea71750bb310cde60e1ce28fb1a698d291
       <span>Revised <time datetime="{{ page.revised | date: '%Y-%m-%d' }}">{{ page.revised | date: '%-d %B %Y' }}</time></span>
       <span>Version {{ page.version | escape }} · {{ content | number_of_words | divided_by: 220 | plus: 1 }} min read</span>
     </div>
+    {% if page.ai_pillar %}<p class="small"><a href="/writing/ai-security/#{% if page.ai_pillar == 'Security of AI' %}security-of-ai{% else %}security-with-ai{% endif %}">{{ page.ai_pillar | escape }} collection</a></p>{% endif %}
     <div class="pub-tags" aria-label="Article topics">{% for topic in page.topics %}<a href="{{ '/writing/topics/' | relative_url }}#{{ topic | slugify }}">{{ topic | escape }}</a>{% endfor %}</div>
     <div class="pub-validation"><b>Scope:</b> {{ page.version_scope | escape }}<br><b>Validation:</b> {{ page.execution_status | escape }}<br><b>Prerequisites:</b> {{ page.prerequisites | join: '; ' | escape }}.</div>
   </header>

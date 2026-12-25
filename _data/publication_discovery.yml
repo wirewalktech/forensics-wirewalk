@@ -1,13 +1,13 @@
 # These selections link only to published material. Expand when a distinct,
 # reviewed resource offers a useful next step; do not manufacture topic pages.
 home_articles:
+  - ai-application-threat-model-trust-boundaries
+  - ai-agent-least-privilege-approval-controls
+  - ai-assisted-forensic-triage-evidence-review
+  - validate-ai-security-log-summaries
   - build-an-evidence-preservation-record
   - preserve-windows-event-logs
-  - apfs-snapshots-time-machine-evidence-limits
-  - microsoft-365-audit-export-coverage
   - sleuth-kit-disk-image-partition-offsets
-  - freebsd-ufs-zfs-evidence-inventory
-  - correlate-nginx-apache-application-logs
   - backup-restore-evidence-acceptance
 
 practice_reading:
@@ -79,3 +79,15 @@ article_practice:
   backup-restore-evidence-acceptance:
     - {url: /security/, label: Security and evidence readiness}
     - {url: /limits/, label: Limits of digital evidence}
+  ai-application-threat-model-trust-boundaries:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /method/, label: Acquisition and examination method}
+  ai-agent-least-privilege-approval-controls:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  ai-assisted-forensic-triage-evidence-review:
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+    - {url: /limits/, label: Limits of digital evidence}
+  validate-ai-security-log-summaries:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /method/, label: Acquisition and examination method}

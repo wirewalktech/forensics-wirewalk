@@ -1,0 +1,38 @@
+---
+layout: publication
+title: "AI security and AI-assisted cybersecurity"
+seo_title: "AI Security and AI-Assisted Cybersecurity Guides"
+description: "Explore security of AI systems and responsible AI-assisted cybersecurity: threat modeling, agent authorization, log validation and forensic evidence review."
+permalink: /writing/ai-security/
+editorial: true
+doc_id: WW-F-PUB-006
+version: "1.0"
+issued: 2026-12-25
+revised: 2026-12-25
+last_modified_at: 2026-12-25
+content_sha256: 095c376b9544e786b39a2594bf58711bdff7e6da727f6a8c415368ee0fcf743b
+---
+<span class="pub-kicker">AI security reference library</span><h1>AI security and AI-assisted cybersecurity</h1>
+<p class="lede">Secure the AI system. Independently verify the security work it assists.</p>
+<p class="pub-intro">Two complementary collections for developers, security teams, IT administrators and digital evidence professionals. Start with a specific control or evidence question; each guide explains its scope, sources, validation status and limits. Only published guides are listed here.</p>
+<div class="pub-grid">
+<section class="pub-panel"><h2>Security of AI</h2><p>Protect AI applications, models, retrieval systems, connected tools, data and identities. Begin with architecture and trust boundaries, then design and verify constrained authorization.</p><p><a href="#security-of-ai">Explore security of AI systems</a></p></section>
+<section class="pub-panel"><h2>Security with AI</h2><p>Use AI as an aid to defensive cybersecurity and authorized forensic work without delegating evidence interpretation, incident decisions or human authorization to a model.</p><p><a href="#security-with-ai">Explore AI-assisted security</a></p></section>
+</div>
+{% assign security_of_ai = site.posts | where: 'ai_pillar', 'Security of AI' %}
+{% assign security_with_ai = site.posts | where: 'ai_pillar', 'Security with AI' %}
+<section class="pub-topic" id="security-of-ai">
+<h2>Security of AI systems</h2>
+<p>Map data, trust and authority across a deployed AI application's lifecycle. Start by identifying its boundaries and the control owner; proceed to lab-based checks against a defined authorization policy.</p>
+<div class="pub-cards">{% for post in security_of_ai %}<article class="pub-card"><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div><div class="pub-card-meta"><b>{{ post.format | escape }}</b><span>{{ post.level | escape }}</span></div></article>{% endfor %}</div>
+<p class="small">{{ security_of_ai.size }} published guides. <a href="/writing/#topics=AI%20security">Filter the publication for AI security</a>.</p>
+</section>
+<section class="pub-topic" id="security-with-ai">
+<h2>Security with AI: defensive operations and evidence methods</h2>
+<p>Define a bounded, authorized task, check claims against original records and preserve provenance. Review the evidence and limits before accepting an AI-assisted derivative or taking a consequential action.</p>
+<div class="pub-cards">{% for post in security_with_ai %}<article class="pub-card"><div><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p>{{ post.description | escape }}</p></div><div class="pub-card-meta"><b>{{ post.format | escape }}</b><span>{{ post.level | escape }}</span></div></article>{% endfor %}</div>
+<p class="small">{{ security_with_ai.size }} published guides. <a href="/writing/#topics=AI-assisted%20security">Filter the publication for AI-assisted security</a>.</p>
+</section>
+<section class="pub-topic" id="learning"><h2>Where to start</h2><p>New to evidence handling? Complete the <a href="/learn/#foundations">evidence foundations path</a> first. Then follow the <a href="/learn/#ai-security">AI security learning path</a>, choose a tool or method in the <a href="/writing/matrix/">reference matrix</a>, or read the <a href="/writing/editorial-method/">editorial method</a> to understand the difference between a documented procedure, a synthetic lab result and a conclusion.</p>
+<p>Exercises use synthetic or explicitly authorized lab data. The published materials are educational; no client or production system access, external model submissions, or changes to real defenses are needed.</p></section>
+{% include practice-context.html %}

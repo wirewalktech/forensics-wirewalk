@@ -1,0 +1,16 @@
+Python 3.12.16
+source records (synthetic):
+{"id": "e1", "kind": "auth_denied"}
+{"id": "e2", "kind": "auth_denied"}
+{"id": "e3", "kind": "auth_allowed"}
+{"id": "e4", "kind": "service_error"}
+{"id": "e5", "kind": "service_error"}
+{"id": "e6", "kind": "service_ok"}
+source-kind totals: {"auth_allowed": 1, "auth_denied": 2, "service_error": 2, "service_ok": 1}
+C1: PASS
+C2: INCOMPLETE_REFERENCES
+C3: WRONG_COUNT
+C4: UNKNOWN_REFERENCE
+C5: UNSUPPORTED_PREDICATE
+C6: PASS
+All 6 known-answer classifications matched.

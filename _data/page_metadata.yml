@@ -65,3 +65,7 @@
   schema_type: CollectionPage
 "/writing/editorial-method/":
   title: Forensics Editorial Method and Source Review
+
+"/writing/ai-security/":
+  title: AI Security and AI-Assisted Cybersecurity Guides
+  schema_type: CollectionPage

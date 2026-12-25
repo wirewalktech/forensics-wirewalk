@@ -1,0 +1,51 @@
+{
+  "record_set_id": "D12-LAB-01",
+  "scope_note": "Handwritten training records, not exported product logs. Selected identity and backup control records only. No assurance of continuous coverage. All times are stipulated UTC.",
+  "records": [
+    {
+      "record_id": "E001",
+      "time_utc": "2026-01-15T14:00:00Z",
+      "source": "identity-simulator",
+      "subject": "training-service",
+      "event_type": "authentication",
+      "outcome": "denied",
+      "correlation_id": "attempt-A"
+    },
+    {
+      "record_id": "E002",
+      "time_utc": "2026-01-15T14:00:15Z",
+      "source": "identity-simulator",
+      "subject": "training-service",
+      "event_type": "authentication",
+      "outcome": "success",
+      "correlation_id": "attempt-B"
+    },
+    {
+      "record_id": "E003",
+      "time_utc": "2026-01-15T14:01:00Z",
+      "source": "backup-simulator",
+      "subject": "training-data",
+      "event_type": "backup-job",
+      "outcome": "completed",
+      "correlation_id": "job-C"
+    },
+    {
+      "record_id": "E004",
+      "time_utc": "2026-01-15T14:02:00Z",
+      "source": "backup-simulator",
+      "subject": "training-data",
+      "event_type": "restore-read-check",
+      "outcome": "not_run",
+      "correlation_id": "check-D"
+    },
+    {
+      "record_id": "E005",
+      "time_utc": "2026-01-15T14:03:00Z",
+      "source": "identity-simulator",
+      "subject": "training-service",
+      "event_type": "authentication",
+      "outcome": "success",
+      "correlation_id": "attempt-E"
+    }
+  ]
+}

@@ -1,12 +1,13 @@
 ---
 layout: default
-content_sha256: ed0d9ee90d8b71ebb89097fc4f7c87255171667c6793505c055951eaaf2a146a
+content_sha256: 8399753f598c3702ebf484ca1d222710de3770cf79e1681060ea4c912e0be357
 ---
 <div class="publication">
   <nav class="pub-nav" aria-label="Publication navigation">
     <a href="{{ '/' | relative_url }}">Practice home</a>
     <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% endif %}>All articles</a>
     <a href="{{ '/writing/topics/' | relative_url }}"{% if page.url == '/writing/topics/' %} aria-current="page"{% endif %}>Topic collections</a>
+    <a href="/writing/ai-security/"{% if page.url == '/writing/ai-security/' %} aria-current="page"{% endif %}>AI security</a>
     <a href="{{ '/learn/' | relative_url }}"{% if page.url == '/learn/' %} aria-current="page"{% endif %}>Learning paths</a>
     <a href="{{ '/writing/matrix/' | relative_url }}"{% if page.url == '/writing/matrix/' %} aria-current="page"{% endif %}>Reference matrix</a>
     <a href="{{ '/writing/archive/' | relative_url }}"{% if page.url contains '/writing/archive/' %} aria-current="page"{% endif %}>Article archive</a>

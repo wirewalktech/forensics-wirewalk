@@ -5,13 +5,13 @@ lede: "Digital forensics, incident response and litigation support in the New Yo
 description: "A one-principal digital forensics, incident response and litigation support practice in the New York area. Published rates from $425/hr, a published method, and the limits of each finding written down before the engagement."
 permalink: /
 doc_id: WW-F-001
-version: "1.3"
+version: "1.4"
 issued: 2026-09-11
-revised: 2026-12-24
-last_modified_at: 2026-12-24
+revised: 2026-12-25
+last_modified_at: 2026-12-25
 scope: "Practice statement and refusals"
 authority: Principal
-content_sha256: 29abcebb70050bbfd5c266c47fdbb24515358473f63e476ab8b65975a676c65c
+content_sha256: 57cecf3559085ca38c9443917f8a4505e6e618332def143e550278b088c01bc9
 ---
 
 <nav class="home-jump" aria-label="Explore Forensics">
@@ -47,7 +47,7 @@ content_sha256: 29abcebb70050bbfd5c266c47fdbb24515358473f63e476ab8b65975a676c65c
 <section class="home-publication" aria-labelledby="publication-heading">
   <div class="home-publication-heading">
     <div><span class="pub-kicker">The public reference library</span><h2 id="publication-heading">Digital evidence, tools and methods</h2></div>
-    <p>Practical, source-backed articles on preserving digital evidence, understanding tool limits and testing methods with synthetic data.</p>
+    <p>Practical, source-backed articles on preserving digital evidence, understanding tool limits, AI security and incident response, and testing methods with synthetic data.</p>
   </div>
   <div class="home-articles">
     {% for slug in site.data.publication_discovery.home_articles %}{% assign resource = site.posts | where: 'slug', slug | first %}{% if resource %}
@@ -59,7 +59,7 @@ content_sha256: 29abcebb70050bbfd5c266c47fdbb24515358473f63e476ab8b65975a676c65c
     {% endif %}{% endfor %}
   </div>
   <div class="acts"><a class="btn" href="/writing/">Search all articles and guides</a><a class="btn" href="/learn/">Follow a learning path</a></div>
-  <p class="home-publication-more"><a href="/writing/topics/">Browse topic collections</a> · <a href="/writing/matrix/">Find a tool, platform or artifact</a> · <a href="/feed.xml">Follow the publication feed</a></p>
+  <p class="home-publication-more"><a href="/writing/ai-security/">AI security and AI-assisted cybersecurity</a> · <a href="/writing/topics/">Browse topic collections</a> · <a href="/writing/matrix/">Find a tool, platform or artifact</a> · <a href="/feed.xml">Follow the publication feed</a></p>
   <p class="small">Educational resources are separate from the practice's services and engagement terms. Reading or downloading a resource creates no engagement.</p>
 </section>
 
