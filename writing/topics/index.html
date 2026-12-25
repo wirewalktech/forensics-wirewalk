@@ -1,22 +1,23 @@
 ---
 layout: publication
 title: "Forensics topic collections"
-description: "Browse published references on digital evidence preservation, endpoint logs, APFS, database and packet evidence, Microsoft 365 audit coverage and timestamp interpretation."
+description: "Explore digital evidence preservation, disk images and filesystems, web and endpoint logs, backup validation, database and packet evidence, cloud audit coverage and timestamp interpretation."
 permalink: /writing/topics/
 editorial: true
 doc_id: WW-F-PUB-002
-version: "1.1"
+version: "1.2"
 issued: 2026-12-23
-revised: 2026-12-24
-last_modified_at: 2026-12-24
-content_sha256: 80b201dcedae0e707cae948a6a2a6f341a2a2c29de4c0cd2588cdcbb1f2716eb
+revised: 2026-12-25
+last_modified_at: 2026-12-25
+content_sha256: 64d597526e28ef4022e1aa2fe33bf8e0bba7581b0a65fe4c6192663ff1d7c1ea
 ---
 <span class="pub-kicker">Topic collections</span><h1>Find the question before the tool.</h1>
 <p class="pub-intro">These collections link the resources already published. Start with preservation and evidence quality, then choose a platform or an interpretation problem. For tool, filesystem and artifact combinations, use the <a href="/writing/matrix/">reference matrix</a>.</p>
 <div class="pub-grid">
   <section class="pub-panel"><h2>Preservation and evidence quality</h2><p>Define the authorized scope, distinguish preserved objects from derivatives, and document the missing context before drawing conclusions.</p><a href="#evidence-preservation">Open the preservation collection</a></section>
-  <section class="pub-panel"><h2>Endpoint and filesystem records</h2><p>Windows log exports, Linux journal derivatives and macOS snapshots have different retention and coverage. Read the platform limits before treating any as a complete history.</p><a href="#windows-event-logs">Windows logs</a> · <a href="#filesystems">Filesystem records</a></section>
-  <section class="pub-panel"><h2>Data packages and cloud records</h2><p>Review SQLite database sidecars, packet capture coverage and cloud audit scope before interpreting a derivative.</p><a href="/learn/#data-packages">Data packages</a> · <a href="#cloud-and-saas-evidence">Cloud and SaaS evidence</a></section>
+  <section class="pub-panel"><h2>Endpoint and filesystem records</h2><p>Windows log exports, Linux journals, macOS and FreeBSD filesystem snapshots have different retention and coverage. Read the platform limits before treating any as a complete history.</p><a href="#windows-event-logs">Windows logs</a> · <a href="#filesystems">Filesystem records</a></section>
+  <section class="pub-panel"><h2>Data packages and cloud records</h2><p>Review SQLite database sidecars, packet capture coverage, disk-image geometry and cloud audit scope before interpreting a derivative.</p><a href="/learn/#data-packages">Data packages</a> · <a href="#cloud-and-saas-evidence">Cloud and SaaS evidence</a></section>
+  <section class="pub-panel"><h2>Web evidence and recovery</h2><p>Correlate proxy, origin and application records without assuming complete request histories. Test backup scope against an independently defined expectation.</p><a href="#web-and-application-server-evidence">Web and application logs</a> · <a href="#backup-and-recovery">Backup and recovery</a></section>
   <section class="pub-panel"><h2>Timeline interpretation</h2><p>Preserve raw time values, document offsets and precision, and keep uncertainty visible when records are normalized and sorted.</p><a href="#timestamps">Timestamp collection</a></section>
   <section class="pub-panel"><h2>Learn through a bounded exercise</h2><p>Work from supplied synthetic fixtures or an approved local lab. Each path names prerequisites, an output and checks for completion.</p><a href="/learn/">Choose a learning path</a></section>
 </div>

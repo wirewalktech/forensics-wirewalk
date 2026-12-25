@@ -1,0 +1,34 @@
+Executed 2026-12-25T15:28:06Z; Linux x86_64; offline synthetic fixture.
+
+$ python3 ../assets/labs/web-log-correlation/correlate_fixture.py lab-run-1
+CPython 3.12.16
+Fixture: edge=8, origin=6, app=6
+edge_only: 2
+missing_id: 1
+nonunique_edge_id: 2
+review_candidate_multiplicity: 1
+single_candidate_each_layer: 1
+time_conflict: 1
+Orphan origin/application rows: 2
+PASS: 10 known-answer checks; input SHA-256 unchanged
+
+$ python3 ../assets/labs/web-log-correlation/correlate_fixture.py lab-run-2
+CPython 3.12.16
+Fixture: edge=8, origin=6, app=6
+edge_only: 2
+missing_id: 1
+nonunique_edge_id: 2
+review_candidate_multiplicity: 1
+single_candidate_each_layer: 1
+time_conflict: 1
+Orphan origin/application rows: 2
+PASS: 10 known-answer checks; input SHA-256 unchanged
+
+$ diff -r lab-run-1 lab-run-2 && echo "PASS: all four output files are byte-identical across reruns"
+PASS: all four output files are byte-identical across reruns
+
+$ sha256sum lab-run-1/*
+ecb02cf2a084cdf62ac988c258fbf596199bc31499c71fb1973830b3c1aa1a2f  lab-run-1/app.jsonl
+665298f5b8011614c608aedaed75b643dc77644390911626263b2e6bae0199cc  lab-run-1/edge.jsonl
+f77e0a0a049090c7aa028f422b411a3d633080d44fa1e75fc0a00a1005dd5ba3  lab-run-1/origin.jsonl
+fd06a1782793a7b553854f8a4fc9afd8700934a0ffdd96295978d19ce0101e6a  lab-run-1/report.json

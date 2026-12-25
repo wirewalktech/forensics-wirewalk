@@ -1,0 +1,108 @@
+{
+  "edge_rows": [
+    {
+      "app_refs": [
+        "app.jsonl:1"
+      ],
+      "cache": "MISS",
+      "edge_ref": "edge.jsonl:1",
+      "origin_refs": [
+        "origin.jsonl:1"
+      ],
+      "request_id": "R001",
+      "state": "single_candidate_each_layer"
+    },
+    {
+      "app_refs": [
+        "app.jsonl:2",
+        "app.jsonl:3"
+      ],
+      "cache": "MISS",
+      "edge_ref": "edge.jsonl:2",
+      "origin_refs": [
+        "origin.jsonl:2",
+        "origin.jsonl:3"
+      ],
+      "request_id": "R002",
+      "state": "review_candidate_multiplicity"
+    },
+    {
+      "app_refs": [
+        "app.jsonl:4"
+      ],
+      "cache": "MISS",
+      "edge_ref": "edge.jsonl:3",
+      "origin_refs": [
+        "origin.jsonl:4"
+      ],
+      "request_id": "R003",
+      "state": "nonunique_edge_id"
+    },
+    {
+      "app_refs": [
+        "app.jsonl:4"
+      ],
+      "cache": "MISS",
+      "edge_ref": "edge.jsonl:4",
+      "origin_refs": [
+        "origin.jsonl:4"
+      ],
+      "request_id": "R003",
+      "state": "nonunique_edge_id"
+    },
+    {
+      "app_refs": [
+        "app.jsonl:5"
+      ],
+      "cache": "MISS",
+      "edge_ref": "edge.jsonl:5",
+      "origin_refs": [
+        "origin.jsonl:5"
+      ],
+      "request_id": "R004",
+      "state": "time_conflict"
+    },
+    {
+      "app_refs": [],
+      "cache": "MISS",
+      "edge_ref": "edge.jsonl:6",
+      "origin_refs": [],
+      "request_id": "R005",
+      "state": "edge_only"
+    },
+    {
+      "app_refs": [],
+      "cache": "MISS",
+      "edge_ref": "edge.jsonl:7",
+      "origin_refs": [],
+      "request_id": "",
+      "state": "missing_id"
+    },
+    {
+      "app_refs": [],
+      "cache": "HIT",
+      "edge_ref": "edge.jsonl:8",
+      "origin_refs": [],
+      "request_id": "R006",
+      "state": "edge_only"
+    }
+  ],
+  "orphan_refs": [
+    "app.jsonl:6",
+    "origin.jsonl:6"
+  ],
+  "source_sha256": {
+    "app.jsonl": "ecb02cf2a084cdf62ac988c258fbf596199bc31499c71fb1973830b3c1aa1a2f",
+    "edge.jsonl": "665298f5b8011614c608aedaed75b643dc77644390911626263b2e6bae0199cc",
+    "origin.jsonl": "f77e0a0a049090c7aa028f422b411a3d633080d44fa1e75fc0a00a1005dd5ba3"
+  },
+  "states": {
+    "edge_only": 2,
+    "missing_id": 1,
+    "nonunique_edge_id": 2,
+    "review_candidate_multiplicity": 1,
+    "single_candidate_each_layer": 1,
+    "time_conflict": 1
+  },
+  "tolerance_ms": 100
+}

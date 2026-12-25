@@ -1,16 +1,16 @@
 ---
 layout: publication
 title: "Digital forensics articles, tools and learning"
-description: "Search practical digital forensics references by topic, tool, operating system, difficulty and format. Evidence preservation, Windows and Linux logs, APFS, network and database evidence, and Microsoft 365 audit coverage."
+description: "Search and filter digital forensics technical guides and labs by topic, tool, OS, difficulty and format: disk images, BSD filesystems, endpoint and web logs, backup evidence, databases, networks and cloud."
 permalink: /writing/
 editorial: true
 search_index: true
 doc_id: WW-F-PUB-001
-version: "1.2"
+version: "1.3"
 issued: 2026-12-23
-revised: 2026-12-24
-last_modified_at: 2026-12-24
-content_sha256: 9881f19179727221af41561b2c702d66d0eab0d1e561d45227a75d01fee3dbd8
+revised: 2026-12-25
+last_modified_at: 2026-12-25
+content_sha256: 66f96545d20b6e1ca3a2e81e9f82b42c0c74d52064ce134aae6370e63a14c196
 ---
 <div class="pub-heading">
   <div><span class="pub-kicker">Wirewalk Forensics publication · {{ site.posts.size }} articles</span><h1>Digital forensics articles and technical guides</h1></div>
@@ -22,7 +22,7 @@ content_sha256: 9881f19179727221af41561b2c702d66d0eab0d1e561d45227a75d01fee3dbd8
 <div class="pub-cards" id="publication-list">{% for post in site.posts limit:12 %}{% include publication-card.html post=post %}{% endfor %}</div>
 <nav class="pub-pagination" id="publication-pagination" aria-label="Article result pages" hidden><button id="publication-prev" type="button">Previous</button><span id="publication-page"></span><button id="publication-next" type="button">Next</button></nav>
 <div class="pub-grid">
-  <section class="pub-panel"><h2>Learn a method, then test it</h2><p>Choose a bounded exercise, document your assumptions and compare your output with the stated acceptance checks.</p><p><a href="{{ '/learn/' | relative_url }}">Evidence foundations, endpoints, timelines, data packages and cloud records</a></p></section>
+  <section class="pub-panel"><h2>Learn a method, then test it</h2><p>Choose a bounded exercise, document your assumptions and compare your output with the stated acceptance checks.</p><p><a href="{{ '/learn/' | relative_url }}">Evidence foundations, endpoints, filesystems, timelines, data packages, web logs, recovery and cloud records</a></p></section>
   <section class="pub-panel"><h2>Know what was verified</h2><p>Every technical article states its version scope and whether commands were executed. Synthetic lab records are kept separate from documentation-only procedures.</p><p><a href="{{ '/writing/editorial-method/' | relative_url }}">Read the editorial method</a></p></section>
 </div>
 <p class="small">Educational material is separate from the practice's <a href="/scope/">service scope</a> and <a href="/engagement/">engagement terms</a>. For an incident in progress, use the <a href="/emergency/">emergency route</a>.</p>

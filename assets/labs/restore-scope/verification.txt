@@ -1,0 +1,60 @@
+complete matching=3 missing=0 changed=0 unexpected=0
+missing-config matching=2 missing=1 changed=0 unexpected=0
+stale-config matching=2 missing=0 changed=1 unexpected=0
+extra-file matching=3 missing=0 changed=0 unexpected=1
+source and backup content manifest unchanged
+Python 3.12.16 Linux
+PASS: 9 known-answer assertions
+{
+  "comparisons": {
+    "complete": {
+      "changed": [],
+      "matching": [
+        "config/currency.txt",
+        "config/schema-version.txt",
+        "data/receipts.csv"
+      ],
+      "missing": [],
+      "unexpected": []
+    },
+    "extra-file": {
+      "changed": [],
+      "matching": [
+        "config/currency.txt",
+        "config/schema-version.txt",
+        "data/receipts.csv"
+      ],
+      "missing": [],
+      "unexpected": [
+        "unexpected.txt"
+      ]
+    },
+    "missing-config": {
+      "changed": [],
+      "matching": [
+        "config/schema-version.txt",
+        "data/receipts.csv"
+      ],
+      "missing": [
+        "config/currency.txt"
+      ],
+      "unexpected": []
+    },
+    "stale-config": {
+      "changed": [
+        "config/schema-version.txt"
+      ],
+      "matching": [
+        "config/currency.txt",
+        "data/receipts.csv"
+      ],
+      "missing": [],
+      "unexpected": []
+    }
+  },
+  "reference_sha256": {
+    "config/currency.txt": "48ae15fd45c3ae607e41a72d153d6c051f267c42f5ea11f26e1b33b183eaf0e8",
+    "config/schema-version.txt": "4306aa4a18dfed8b89110f1051ed60f2cdf822921ce59562cbf2b3b0f1941eb2",
+    "data/receipts.csv": "9374cfd616b3fabdf83df16eb4c9a11d198f140a4f004933e0837fac963f3d01"
+  }
+}

@@ -1,15 +1,15 @@
 ---
 layout: publication
 title: "Digital evidence learning paths"
-description: "Follow modular paths from evidence documentation to Windows EVTX, APFS snapshots, Linux journals, timestamp normalization, SQLite and packet labs, and Microsoft 365 audit scope with prerequisites and acceptance checks."
+description: "Modular learning paths for evidence documentation, Windows and Linux logs, APFS, FreeBSD UFS/ZFS, disk images, timestamp normalization, web logs, backup recovery, SQLite, packets and Microsoft 365."
 permalink: /learn/
 editorial: true
 doc_id: WW-F-PUB-004
-version: "1.2"
+version: "1.3"
 issued: 2026-12-23
-revised: 2026-12-24
-last_modified_at: 2026-12-24
-content_sha256: 2245ac3aca1bdabfa91826cb13406447558eac96ac5ab6d0626ee1250b45e289
+revised: 2026-12-25
+last_modified_at: 2026-12-25
+content_sha256: a6b2b2c578756fbdbffbb683dee83e10c0b49a5d8b18801f2e31b6e4c58cc4d0
 ---
 <span class="pub-kicker">Learning paths</span><h1>Digital evidence learning paths</h1>
 <p class="lede">Build a record someone else can examine.</p>
@@ -29,5 +29,11 @@ content_sha256: 2245ac3aca1bdabfa91826cb13406447558eac96ac5ab6d0626ee1250b45e289
 <div class="pub-panel"><h3>Network branch</h3><p>Work through the <a href="/writing/pcap-packet-length-timestamp-coverage/">packet capture evidence lab</a>. Use generated fixture files, not live interfaces.</p><p><b>Output:</b> a capture-coverage record. <b>Acceptance:</b> distinguish reported frame length from captured bytes and timestamps from clock certainty.</p></div></div></section>
 <section class="pub-topic" id="cloud-coverage"><h2>5. Cloud audit scope</h2><p><b>Level:</b> Intermediate. <b>Prerequisites:</b> foundations and familiarity with Microsoft 365 identity/workload concepts. No tenant login is needed for the exercise.</p>
 <ol><li>Read the <a href="/writing/microsoft-365-audit-export-coverage/">Microsoft 365 audit coverage checklist</a>.</li><li>Fill out separate blank worksheet rows for the invented identity and workload reports.</li><li>Ask a second reader to identify gaps in retention, role scope, export limits and parsing.</li></ol><p><b>Output:</b> a coverage record and a limitations note. <b>Advance when:</b> the reader can distinguish missing coverage from a verified zero-result query and avoid attribution from an account record alone.</p></section>
+<section class="pub-topic" id="disk-and-filesystems"><h2>6. Disk images and filesystem scope</h2><p><b>Level:</b> Beginner to intermediate. <b>Prerequisites:</b> foundations and basic storage geometry; Python and an approved local version of The Sleuth Kit for the executed fixture. The FreeBSD reading exercise requires no disk or system access.</p>
+<div class="pub-grid"><div class="pub-panel"><h3>Image and partition branch</h3><p>Work through the <a href="/writing/sleuth-kit-disk-image-partition-offsets/">Sleuth Kit offset lab</a>. Generate your own synthetic disk and partition image, confirm units and demonstrate the expected wrong-offset failures.</p><p><b>Output:</b> image geometry, file-system range and verification log. <b>Acceptance:</b> distinguish whole-image offsets from volume-relative offsets.</p></div>
+<div class="pub-panel"><h3>Unix filesystem branch</h3><p>Read the <a href="/writing/freebsd-ufs-zfs-evidence-inventory/">FreeBSD UFS and ZFS inventory guide</a>. Explain the layer represented by each fictional manifest item; identify unobserved pool members, datasets and snapshot dependencies.</p><p><b>Output:</b> inventory and scope note. <b>Acceptance:</b> distinguish physical images, logical streams and snapshot scope. Native FreeBSD commands were documentation-reviewed, not executed.</p></div></div></section>
+<section class="pub-topic" id="web-and-recovery"><h2>7. Web evidence and recovery readiness</h2><p><b>Level:</b> Intermediate. <b>Prerequisites:</b> foundations, timestamp path, basic HTTP and file handling; Python 3.12 for the executed fixtures. No live service or backup system is needed.</p>
+<div class="pub-grid"><div class="pub-panel"><h3>Request correlation</h3><p>Run the <a href="/writing/correlate-nginx-apache-application-logs/">synthetic web-log lab</a>. Compare candidate IDs, timing conflicts, unmatched rows and cache observations without assigning a nearby record arbitrarily.</p><p><b>Output:</b> correlation report. <b>Acceptance:</b> account for all supplied observations and preserve ambiguity rather than asserting an invented history.</p></div>
+<div class="pub-panel"><h3>Recovery acceptance</h3><p>Run the <a href="/writing/backup-restore-evidence-acceptance/">restore completeness lab</a> and review its blank acceptance worksheet. Compare complete, missing, changed and extra-file candidate states.</p><p><b>Output:</b> independent reference and validation record. <b>Acceptance:</b> distinguish matching file bytes from actual service recovery and record untested requirements.</p></div></div></section>
 <p class="small">Look up a particular platform, tool or artifact in the <a href="/writing/matrix/">reference matrix</a>. New material is added only after source and editorial review.</p>
 {% include practice-context.html %}

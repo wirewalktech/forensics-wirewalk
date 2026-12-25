@@ -4,11 +4,11 @@ home_articles:
   - build-an-evidence-preservation-record
   - preserve-windows-event-logs
   - apfs-snapshots-time-machine-evidence-limits
-  - normalize-timestamps-without-inventing-a-timeline
-  - sqlite-wal-evidence-scope
-  - systemd-journal-native-export-json-evidence
-  - pcap-packet-length-timestamp-coverage
   - microsoft-365-audit-export-coverage
+  - sleuth-kit-disk-image-partition-offsets
+  - freebsd-ufs-zfs-evidence-inventory
+  - correlate-nginx-apache-application-logs
+  - backup-restore-evidence-acceptance
 
 practice_reading:
   "/scope/":
@@ -17,6 +17,8 @@ practice_reading:
   "/method/":
     - build-an-evidence-preservation-record
     - normalize-timestamps-without-inventing-a-timeline
+    - sleuth-kit-disk-image-partition-offsets
+    - freebsd-ufs-zfs-evidence-inventory
   "/evidence-handling/":
     - build-an-evidence-preservation-record
     - apfs-snapshots-time-machine-evidence-limits
@@ -30,6 +32,8 @@ practice_reading:
     - build-an-evidence-preservation-record
     - microsoft-365-audit-export-coverage
     - systemd-journal-native-export-json-evidence
+    - correlate-nginx-apache-application-logs
+    - backup-restore-evidence-acceptance
   "/matters/":
     - build-an-evidence-preservation-record
   "/ediscovery/":
@@ -63,3 +67,15 @@ article_practice:
   microsoft-365-audit-export-coverage:
     - {url: /security/, label: Security and evidence readiness}
     - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  sleuth-kit-disk-image-partition-offsets:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /limits/, label: Limits of digital evidence}
+  freebsd-ufs-zfs-evidence-inventory:
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+    - {url: /limits/, label: Limits of digital evidence}
+  correlate-nginx-apache-application-logs:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /method/, label: Acquisition and examination method}
+  backup-restore-evidence-acceptance:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}

@@ -1,0 +1,107 @@
+2026-12-25T15:26:55Z
+Python 3.12.16
+Linux x86_64
+Debian stable package and libraries: hashes verified against Debian trixie package download pages
+47df7313141f5dd244ed8777cbf9985925c6b161e38293868deb60ca0f324423 https://deb.debian.org/debian/pool/main/s/sleuthkit/sleuthkit_4.12.1+dfsg-3_amd64.deb
+b3a5446755ba62f6a54b67946c8653b0ddde070bc53608df8c0b974b26de3be9 https://deb.debian.org/debian/pool/main/s/sleuthkit/libtsk19t64_4.12.1+dfsg-3_amd64.deb
+ffff5d1ed5f8e402f8201b95674d8f9dfb118c00da849e06a2fea8ac762d899b https://deb.debian.org/debian/pool/main/a/afflib/libafflib0t64_3.7.21-1_amd64.deb
+c64c853f42df88409c54d08b8b43d631fbb25264eee17dc92042538ca73b0715 https://deb.debian.org/debian/pool/main/libb/libbfio/libbfio1_20170123-6+b2_amd64.deb
+e7c64171e71cf1226b7918cfcb84eb3c64819e5833af1770c6510799e90320da https://deb.debian.org/debian/pool/main/libe/libewf/libewf2_20140816-1+b1_amd64.deb
+e98ad0aa3f084d525b4c1059660e79d47d8ea88e705bfed0e92f6d3a6f955a0a https://deb.debian.org/debian/pool/main/libv/libvhdi/libvhdi1_20240509-2+b1_amd64.deb
+59de59843ef26310a3c9b2bde1c409d4d07dbd89841f42d36ba7fb8b6890c6e3 https://deb.debian.org/debian/pool/main/libv/libvmdk/libvmdk1_20240510-1+b1_amd64.deb
+synthetic.img: 4194304 bytes sha256=81063699a8067a0b6440fba60a8cc88c2d38c8a4048a0d23ceac20247dc9d392
+partition.img: 2097152 bytes sha256=fb4b4219968277ec7ee3cad4c8e08929994b48dda0b2849444a4e8170416ec97
+primary partition: start_lba=2048 sectors=4096 end_lba=6143 byte_start=1048576
+Only generated synthetic images; no source devices opened.
+synthetic.img: 4194304 bytes sha256=81063699a8067a0b6440fba60a8cc88c2d38c8a4048a0d23ceac20247dc9d392
+partition.img: 2097152 bytes sha256=fb4b4219968277ec7ee3cad4c8e08929994b48dda0b2849444a4e8170416ec97
+primary partition: start_lba=2048 sectors=4096 end_lba=6143 byte_start=1048576
+Only generated synthetic images; no source devices opened.
+PASS: deterministic image bytes and exact partition slice
+$ mmls -V
+The Sleuth Kit ver 4.12.1
+exit=0
+$ img_stat -i raw -b 512 /tmp/ww-mbr-fixture-ffllyn1a/first/synthetic.img
+IMAGE FILE INFORMATION
+--------------------------------------------
+Image Type: raw
+
+Size in bytes: 4194304
+Sector size:	512
+exit=0
+$ mmls -i raw -b 512 /tmp/ww-mbr-fixture-ffllyn1a/first/synthetic.img
+DOS Partition Table
+Offset Sector: 0
+Units are in 512-byte sectors
+
+      Slot      Start        End          Length       Description
+000:  Meta      0000000000   0000000000   0000000001   Primary Table (#0)
+001:  -------   0000000000   0000002047   0000002048   Unallocated
+002:  000:000   0000002048   0000006143   0000004096   DOS FAT12 (0x01)
+003:  -------   0000006144   0000008191   0000002048   Unallocated
+exit=0
+PASS: raw image and partition geometry
+$ fsstat -i raw -b 512 -o 2048 -t /tmp/ww-mbr-fixture-ffllyn1a/first/synthetic.img
+fat12
+exit=0
+$ fsstat -i raw -b 512 -o 0 -t /tmp/ww-mbr-fixture-ffllyn1a/first/partition.img
+fat12
+exit=0
+$ fsstat -i raw -b 512 -o 2048 /tmp/ww-mbr-fixture-ffllyn1a/first/synthetic.img
+FILE SYSTEM INFORMATION
+--------------------------------------------
+File System Type: FAT12
+
+OEM Name: WWLAB   
+Volume ID: 0x51414101
+Volume Label (Boot Sector): NO NAME    
+Volume Label (Root Directory):
+File System Type Label: FAT12   
+
+Sectors before file system: 2048
+
+File System Layout (in sectors)
+Total Range: 0 - 4095
+* Reserved: 0 - 0
+** Boot Sector: 0
+* FAT 0: 1 - 12
+* FAT 1: 13 - 24
+* Data Area: 25 - 4095
+** Root Directory: 25 - 38
+** Cluster Area: 39 - 4095
+
+METADATA INFORMATION
+--------------------------------------------
+Range: 2 - 65142
+Root Directory: 2
+
+CONTENT INFORMATION
+--------------------------------------------
+Sector Size: 512
+Cluster Size: 512
+Total Cluster Range: 2 - 4058
+
+FAT CONTENTS (in sectors)
+--------------------------------------------
+39-39 (1) -> EOF
+exit=0
+$ fls -i raw -b 512 -o 2048 -u /tmp/ww-mbr-fixture-ffllyn1a/first/synthetic.img
+r/r 3:	KNOWN.TXT
+v/v 65139:	$MBR
+v/v 65140:	$FAT1
+v/v 65141:	$FAT2
+V/V 65142:	$OrphanFiles
+exit=0
+PASS: file system identification, range and allocated name
+$ fsstat -i raw -b 512 -o 0 -t /tmp/ww-mbr-fixture-ffllyn1a/first/synthetic.img
+Cannot determine file system type
+exit=1
+$ fsstat -i raw -b 512 -o 1048576 -t /tmp/ww-mbr-fixture-ffllyn1a/first/synthetic.img
+Sector offset supplied is larger than disk image (maximum: 8192)
+exit=1
+$ fsstat -i raw -b 4096 -o 2048 -t /tmp/ww-mbr-fixture-ffllyn1a/first/synthetic.img
+Sector offset supplied is larger than disk image (maximum: 1024)
+exit=1
+PASS: wrong image origin, byte/sector confusion and wrong sector size rejected
+PASS: both source fixture hashes unchanged
+Validation covers only this generated fixture with the installed TSK build.
