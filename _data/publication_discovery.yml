@@ -1,12 +1,12 @@
 # These selections link only to published material. Expand when a distinct,
 # reviewed resource offers a useful next step; do not manufacture topic pages.
 home_articles:
-  - ai-application-threat-model-trust-boundaries
+  - rag-document-permissions-tenant-isolation
+  - windows-registry-hive-transaction-log-evidence
+  - postgresql-wal-recovery-evidence-scope
+  - business-email-compromise-evidence-readiness
   - ai-agent-least-privilege-approval-controls
-  - ai-assisted-forensic-triage-evidence-review
-  - validate-ai-security-log-summaries
   - build-an-evidence-preservation-record
-  - preserve-windows-event-logs
   - sleuth-kit-disk-image-partition-offsets
   - backup-restore-evidence-acceptance
 
@@ -91,3 +91,15 @@ article_practice:
   validate-ai-security-log-summaries:
     - {url: /security/, label: Security and evidence readiness}
     - {url: /method/, label: Acquisition and examination method}
+  rag-document-permissions-tenant-isolation:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  windows-registry-hive-transaction-log-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  postgresql-wal-recovery-evidence-scope:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /limits/, label: Limits of digital evidence}
+  business-email-compromise-evidence-readiness:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}

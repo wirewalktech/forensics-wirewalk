@@ -2,21 +2,21 @@
 layout: publication
 title: "AI security and AI-assisted cybersecurity"
 seo_title: "AI Security and AI-Assisted Cybersecurity Guides"
-description: "Explore security of AI systems and responsible AI-assisted cybersecurity: threat modeling, agent authorization, log validation and forensic evidence review."
+description: "Explore security of AI systems and responsible AI-assisted cybersecurity: threat modeling, agent authorization, RAG access control, log validation and forensic evidence review."
 permalink: /writing/ai-security/
 editorial: true
 doc_id: WW-F-PUB-006
-version: "1.0"
+version: "1.1"
 issued: 2026-12-25
-revised: 2026-12-25
-last_modified_at: 2026-12-25
-content_sha256: 095c376b9544e786b39a2594bf58711bdff7e6da727f6a8c415368ee0fcf743b
+revised: 2026-12-26
+last_modified_at: 2026-12-26
+content_sha256: f6769dea80d1a9da6fa9965971854a224b6b41bb9e3e99b2de331d5fc126da12
 ---
 <span class="pub-kicker">AI security reference library</span><h1>AI security and AI-assisted cybersecurity</h1>
 <p class="lede">Secure the AI system. Independently verify the security work it assists.</p>
 <p class="pub-intro">Two complementary collections for developers, security teams, IT administrators and digital evidence professionals. Start with a specific control or evidence question; each guide explains its scope, sources, validation status and limits. Only published guides are listed here.</p>
 <div class="pub-grid">
-<section class="pub-panel"><h2>Security of AI</h2><p>Protect AI applications, models, retrieval systems, connected tools, data and identities. Begin with architecture and trust boundaries, then design and verify constrained authorization.</p><p><a href="#security-of-ai">Explore security of AI systems</a></p></section>
+<section class="pub-panel"><h2>Security of AI</h2><p>Protect AI applications, models, retrieval systems, connected tools, data and identities. Begin with architecture and trust boundaries, then verify constrained agent authorization and document permissions across retrieval and tenant boundaries.</p><p><a href="#security-of-ai">Explore security of AI systems</a></p></section>
 <section class="pub-panel"><h2>Security with AI</h2><p>Use AI as an aid to defensive cybersecurity and authorized forensic work without delegating evidence interpretation, incident decisions or human authorization to a model.</p><p><a href="#security-with-ai">Explore AI-assisted security</a></p></section>
 </div>
 {% assign security_of_ai = site.posts | where: 'ai_pillar', 'Security of AI' %}

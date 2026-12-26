@@ -1,0 +1,14 @@
+Runtime: CPython 3.12.16; Linux x86_64
+Synthetic inventory (not Windows hive data):
+TrainingSettings: fixture-A; 26 bytes; SHA-256 9fa39e3b3dcce0ab03acf23bfd94dbeb384c93772ff4832e2c6f9408cebc6b6e
+TrainingSettings.LOG1: fixture-A; 24 bytes; SHA-256 5fa2d24c13758455a67e15119d1bddb48527c8a74759bec1672d47626e781ab9
+TrainingSettings.LOG2: fixture-A; 24 bytes; SHA-256 42aae98aa13acf29a4fcc43c8dd36f6c93e22b076489434985d62a55358f9768
+intact package: matches fixture inventory
+omitted companion: missing:TrainingSettings.LOG2
+changed same-length bytes: bytes:TrainingSettings.LOG1
+identical bytes, different declared source: source-label:TrainingSettings.LOG2
+unexpected companion: unexpected:TrainingSettings.LOG
+duplicate inventory entry: duplicate:TrainingSettings.LOG1
+logical export substituted: missing:TrainingSettings, unexpected:TrainingSettings.reg
+Verified: 7 known-answer cases; 1 match; 6 mismatches
+No Windows hive parsing, recovery, source acquisition or authentication was tested.

@@ -1,0 +1,18 @@
+Runtime: CPython 3.12.16; Linux x86_64
+PASS: authorized A, restricted higher scores excluded: a-guide/c1
+PASS: authorized B, same group label isolated: b-guide/c1
+PASS: two authorized sibling chunks: a-guide/c1, a-guide/c2
+PASS: different allowed group, same tenant: a-review/c1
+PASS: no permitted group: (empty)
+PASS: missing identity: (empty)
+PASS: unavailable permission authority: (empty)
+PASS: missing indexed ACL: (empty)
+PASS: mismatched indexed ACL, same revision: (empty)
+PASS: ambiguous duplicate chunk: (empty)
+PASS: removed source, stale index: (empty)
+PASS: changed content revision, stale index: (empty)
+PASS: revoked grant, stale index: (empty)
+PASS: revoked grant, refreshed index: (empty)
+PASS: new group, refreshed index: a-review/c1, a-guide/c1, a-guide/c2
+PASS: original snapshot untouched: a-guide/c1
+Verified: 16 known-answer cases; 10 empty contexts; 6 nonempty contexts

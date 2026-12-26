@@ -1,0 +1,9 @@
+Runtime: CPython 3.12.16; Linux x86_64
+Synthetic model: required 5 segment labels + 1 timeline-history label
+complete-label-list: label-set present; missing=-; ambiguous=-; extra=-
+missing-middle: review required; missing=000000010000000000000022; ambiguous=-; extra=-
+wrong-timeline: review required; missing=000000020000000000000024; ambiguous=-; extra=000000010000000000000024
+missing-history: review required; missing=00000002.history; ambiguous=-; extra=-
+partial-label: review required; missing=000000020000000000000025; ambiguous=-; extra=000000020000000000000025.partial
+duplicate-label: review required; missing=-; ambiguous=000000020000000000000024; extra=-
+PASS: 6/6 known-answer cases; no backup, WAL bytes or recoverability tested
