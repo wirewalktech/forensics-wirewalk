@@ -1,0 +1,18 @@
+Python 3.12.16
+client_query_present: MATCH_IN_RECORDED_ROWS; rows=1
+case_and_root_dot_normalized: MATCH_IN_RECORDED_ROWS; rows=1
+different_record_type: NO_MATCH_WITHIN_DECLARED_TEST_SCOPE; rows=0
+different_record_class: NO_MATCH_WITHIN_DECLARED_TEST_SCOPE; rows=0
+different_resolver: NO_MATCH_WITHIN_DECLARED_TEST_SCOPE; rows=0
+different_client_label: NO_MATCH_WITHIN_DECLARED_TEST_SCOPE; rows=0
+exclusive_window_end: NO_MATCH_WITHIN_DECLARED_TEST_SCOPE; rows=0
+utc_offset_normalized: MATCH_IN_RECORDED_ROWS; rows=1
+upstream_only_export: HOLD_OBSERVATION_SCOPE; rows=0
+response_only_export: HOLD_OBSERVATION_SCOPE; rows=0
+identity_mapping_unverified: HOLD_OBSERVATION_SCOPE; rows=0
+clock_mapping_unverified: HOLD_TIME_SCOPE; rows=0
+collection_gap_no_match: HOLD_COVERAGE; rows=0
+duplicate_rows_with_collection_gap: MATCH_IN_RECORDED_ROWS; rows=2
+Fixture SHA-256: e467b227d7e5ce7080a4e683b578fe68dd289d0dc0ad2f922466a8895b4de33b
+PASS: 14/14 known-answer cases; 5 bounded negative results
+No resolver, client, DNS server, packet capture or ingestion pipeline tested.

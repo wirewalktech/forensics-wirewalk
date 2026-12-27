@@ -1,29 +1,29 @@
 ---
 layout: publication
 title: "Digital forensics articles, tools and learning"
-description: "Search and filter digital forensics technical guides and labs by topic, tool, OS, difficulty and format: disk images, registry, BSD filesystems, web logs, PostgreSQL and SQLite WAL, backup, business email compromise, cloud and AI security."
+description: "Search digital forensics articles, tools and labs by OS, artifact and level. Explore evidence preservation, Unix, memory, DNS, AI security and media validation."
 permalink: /writing/
 editorial: true
 search_index: true
 doc_id: WW-F-PUB-001
-version: "1.5"
+version: "1.6"
 issued: 2026-12-23
-revised: 2026-12-26
-last_modified_at: 2026-12-26
-content_sha256: ddf6d544fa54d8de4a80c623c519fa826cdd1b9d79a9d83ced4d8154a2c74d55
+revised: 2026-12-27
+last_modified_at: 2026-12-27
+content_sha256: 61f91aacc8799d6ec67a532f8fb7d7a96881f5d55fa92260d7b00b709e6e8ff6
 ---
 <div class="pub-heading">
   <div><span class="pub-kicker">Wirewalk Forensics publication · {{ site.posts.size }} articles</span><h1>Digital forensics articles and technical guides</h1></div>
   <p class="lede">Technical references, practical preservation methods and reproducible exercises for people responsible for digital evidence.</p>
 </div>
-<div class="pub-links"><a href="{{ '/learn/' | relative_url }}">Start a learning path</a><a href="{{ '/writing/topics/' | relative_url }}">Browse by topic</a><a href="/writing/ai-security/">AI security and AI-assisted security</a><a href="{{ '/writing/matrix/' | relative_url }}">Compare reference coverage</a><a href="{{ '/feed.xml' | relative_url }}">Follow the feed</a></div>
+<div class="pub-links"><a href="{{ '/learn/' | relative_url }}">Start a learning path</a><a href="{{ '/writing/topics/' | relative_url }}">Browse by topic</a><a href="/writing/ai-security/">AI security and AI-assisted security</a><a href="{{ '/writing/matrix/' | relative_url }}">Compare reference coverage</a><a href="{{ '/feed.xml' | relative_url }}">Follow the feed</a><a href="/writing/#content_type=Security%20%26%20Incident%20Response%20News">Security and standards news</a></div>
 <p class="pub-intro">Start with the question, preserve the source context, and make every conclusion traceable. These public resources distinguish documented behavior, executed lab results and interpretation.</p>
 {% include publication-search.html %}
 <div class="pub-cards" id="publication-list">{% for post in site.posts limit:12 %}{% include publication-card.html post=post %}{% endfor %}</div>
 <nav class="pub-pagination" id="publication-pagination" aria-label="Article result pages" hidden><button id="publication-prev" type="button">Previous</button><span id="publication-page"></span><button id="publication-next" type="button">Next</button></nav>
 <div class="pub-grid">
   <section class="pub-panel"><h2>AI security and AI-assisted security</h2><p>Secure AI applications and agents, and verify AI-assisted defensive analysis against source records.</p><p><a href="/writing/ai-security/">Explore both AI security collections</a></p></section>
-  <section class="pub-panel"><h2>Learn a method, then test it</h2><p>Choose a bounded exercise, document your assumptions and compare your output with the stated acceptance checks.</p><p><a href="{{ '/learn/' | relative_url }}">Evidence foundations, endpoints, filesystems, timelines, data packages, web logs, recovery and cloud records</a></p></section>
+  <section class="pub-panel"><h2>Learn a method, then test it</h2><p>Choose a bounded exercise, document your assumptions and compare your output with the stated acceptance checks.</p><p><a href="{{ '/learn/' | relative_url }}">Evidence foundations, endpoints, filesystems, timelines, data packages, web logs, recovery, cloud records and evidence validation</a></p></section>
   <section class="pub-panel"><h2>Know what was verified</h2><p>Every technical article states its version scope and whether commands were executed. Synthetic lab records are kept separate from documentation-only procedures.</p><p><a href="{{ '/writing/editorial-method/' | relative_url }}">Read the editorial method</a></p></section>
 </div>
 <p class="small">Educational material is separate from the practice's <a href="/scope/">service scope</a> and <a href="/engagement/">engagement terms</a>. For an incident in progress, use the <a href="/emergency/">emergency route</a>.</p>

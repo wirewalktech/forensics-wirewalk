@@ -1,0 +1,13 @@
+step_id,required_record,planned_scope,reference_basis,observed_result,review_status,limitations
+M01,Authorized purpose and question,,,,,
+M02,Unit and media format,,,,,
+M03,Positive negative unknown and unsupported definitions,,,,,
+M04,Reference-label provenance and independence,,,,,
+M05,Dataset partition and relationship IDs,,,,,
+M06,Detector version and fixed environment,,,,,
+M07,Threshold and predeclared handling rules,,,,,
+M08,Intake inventory and evaluable denominator,,,,,
+M09,Classification counts by relevant stratum,,,,,
+M10,Uncertainty and out-of-scope conditions,,,,,
+M11,Provenance validator and trust status,,,,,
+M12,Independent reviewer and revalidation trigger,,,,,

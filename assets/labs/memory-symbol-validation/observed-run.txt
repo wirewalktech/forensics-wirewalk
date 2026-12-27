@@ -1,0 +1,17 @@
+Python 3.12.16
+windows_match: ELIGIBLE_FOR_SEPARATE_VALIDATION
+linux_match: ELIGIBLE_FOR_SEPARATE_VALIDATION
+macos_match_metadata_only: ELIGIBLE_FOR_SEPARATE_VALIDATION
+image_integrity_mismatch: HOLD_IMAGE_INTEGRITY
+acquisition_scope_unverified: HOLD_SOURCE_SCOPE
+wrong_os_family: HOLD_OS_FAMILY
+architecture_mismatch: HOLD_ARCHITECTURE
+symbol_provenance_unknown: HOLD_SYMBOL_PROVENANCE
+symbol_integrity_mismatch: HOLD_SYMBOL_INTEGRITY
+same_pdb_guid_different_age: HOLD_PDB_IDENTITY
+same_linux_version_different_banner: HOLD_BANNER_IDENTITY
+missing_image_banner: HOLD_IDENTITY_UNKNOWN
+matching_symbols_unresolved_layer: HOLD_LAYER_REQUIREMENTS
+Fixture SHA-256: c06e178cd603b41cf862a8ec5c8e3cfb495e7ef1a21dd272371bc8fbe18a8510
+PASS: 13/13 known-answer cases; 3 eligible for independent validation
+No memory image, symbol parser, Volatility plugin or real acquisition tested.

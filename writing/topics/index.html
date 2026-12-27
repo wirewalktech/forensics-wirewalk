@@ -1,15 +1,15 @@
 ---
 layout: publication
 title: "Forensics topic collections"
-description: "Explore digital evidence preservation, disk images and filesystems, web and endpoint logs, backup validation, database and packet evidence, cloud audit scope, registry and WAL recovery records, business email compromise, timestamp interpretation and AI application security."
+description: "Browse forensic reference collections for preservation, filesystems, endpoint logs, network, memory, databases, AI security, media evidence and incident readiness."
 permalink: /writing/topics/
 editorial: true
 doc_id: WW-F-PUB-002
-version: "1.4"
+version: "1.5"
 issued: 2026-12-23
-revised: 2026-12-26
-last_modified_at: 2026-12-26
-content_sha256: 494983cca9aec67999a981276418ecbcdfa48a58cab85466aa6c062ac22b0dee
+revised: 2026-12-27
+last_modified_at: 2026-12-27
+content_sha256: 98784d26ce1fbd1a00d2b4d3adf90a107bbe31a6697856caae4cf6d31e0209e1
 ---
 <span class="pub-kicker">Topic collections</span><h1>Find the question before the tool.</h1>
 <p class="pub-intro">These collections link the resources already published. Start with preservation and evidence quality, then choose a platform or an interpretation problem. For tool, filesystem and artifact combinations, use the <a href="/writing/matrix/">reference matrix</a>.</p>
@@ -20,6 +20,8 @@ content_sha256: 494983cca9aec67999a981276418ecbcdfa48a58cab85466aa6c062ac22b0dee
   <section class="pub-panel"><h2>Data packages and cloud records</h2><p>Review SQLite database sidecars, packet capture coverage, disk-image geometry and cloud audit scope before interpreting a derivative.</p><a href="/learn/#data-packages">Data packages</a> · <a href="#cloud-and-saas-evidence">Cloud and SaaS evidence</a></section>
   <section class="pub-panel"><h2>Web evidence and recovery</h2><p>Correlate proxy, origin and application records without assuming complete request histories. Test backup scope against an independently defined expectation.</p><a href="#web-and-application-server-evidence">Web and application logs</a> · <a href="#backup-and-recovery">Backup and recovery</a></section>
   <section class="pub-panel"><h2>Registry, database and incident evidence</h2><p>Compare registry hive companions and PostgreSQL WAL scope; prepare independent verification and evidence records for business email compromise.</p><a href="/writing/windows-registry-hive-transaction-log-evidence/">Windows registry</a> · <a href="/writing/postgresql-wal-recovery-evidence-scope/">PostgreSQL WAL</a> · <a href="/writing/business-email-compromise-evidence-readiness/">BEC checklist</a></section>
+  <section class="pub-panel"><h2>Unix and memory evidence</h2><p>Record exact systems, storage or execution contexts, tool versions and scope before interpretation.</p><a href="/writing/solaris-zfs-boot-environments-smf-evidence/">Solaris ZFS and SMF</a> · <a href="/writing/aix-lvm-jfs2-mksysb-evidence-scope/">Enterprise Unix storage</a> · <a href="/writing/volatility-3-memory-image-symbol-validation/">Volatility 3 image and symbols</a></section>
+  <section class="pub-panel"><h2>Network and media evidence</h2><p>Assess what recorded observations represent; preserve unknown coverage and distinguish provenance from classification.</p><a href="/writing/dns-resolver-logging-evidence-negative-findings/">DNS resolver scope</a> · <a href="/writing/nist-deepfake-detection-evaluation-forensic-evidence/">Deepfake evaluation and provenance</a></section>
   <section class="pub-panel"><h2>Timeline interpretation</h2><p>Preserve raw time values, document offsets and precision, and keep uncertainty visible when records are normalized and sorted.</p><a href="#timestamps">Timestamp collection</a></section>
   <section class="pub-panel"><h2>Learn through a bounded exercise</h2><p>Work from supplied synthetic fixtures or an approved local lab. Each path names prerequisites, an output and checks for completion.</p><a href="/learn/">Choose a learning path</a></section>
 </div>

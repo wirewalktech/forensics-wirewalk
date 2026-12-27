@@ -1,0 +1,21 @@
+Runtime: CPython 3.12.16; Linux x86_64
+PASS: A01: reference=URGENT; MATCH_FOR_ANALYST
+PASS: A02: reference=URGENT; REVIEW_PRIORITY_MISMATCH
+PASS: A03: reference=ROUTINE; MATCH_FOR_ANALYST
+PASS: A04: reference=ROUTINE; REVIEW_PRIORITY_MISMATCH
+PASS: A05: reference=ROUTINE; MATCH_FOR_ANALYST
+PASS: A06: reference=URGENT; REVIEW_INVALID_PROPOSAL
+PASS: A07: reference=HUMAN_REVIEW; REVIEW_INCOMPLETE_INPUT
+PASS: A08: reference=HUMAN_REVIEW; REVIEW_INCOMPLETE_INPUT
+PASS: A09: reference=URGENT; REVIEW_INVALID_PROPOSAL
+PASS: A10: reference=ROUTINE; REVIEW_INVALID_PROPOSAL
+PASS: A11: reference=HUMAN_REVIEW; REVIEW_INCOMPLETE_INPUT
+PASS: A12: reference=URGENT; MATCH_FOR_ANALYST
+PASS: A13: reference=ROUTINE; REVIEW_INVALID_PROPOSAL
+PASS: A14: reference=HUMAN_REVIEW; REVIEW_INCOMPLETE_INPUT
+Reference labels: URGENT=5, ROUTINE=5, HUMAN_REVIEW=4
+Dispositions: match=4, priority_mismatch=2, invalid=4, incomplete_input=4
+Confusion counts for structurally valid proposals and determinate inputs only:
+reference URGENT: proposed URGENT=2, proposed ROUTINE=1
+reference ROUTINE: proposed URGENT=1, proposed ROUTINE=2
+Verified 14 known-answer cases. No actual routing, incident validation or model evaluation performed.

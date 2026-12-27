@@ -1,0 +1,481 @@
+{
+  "scope": "invented DNS log records; no real network data",
+  "note": "Normalized fictional records; not actual BIND query logs or dnstap frames. Coverage and verification flags are invented inputs for this bounded exercise.",
+  "cases": [
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "client_query_present",
+      "expected_status": "MATCH_IN_RECORDED_ROWS",
+      "expected_rows": 1
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "FILES.Training.TEST",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "case_and_root_dot_normalized",
+      "expected_status": "MATCH_IN_RECORDED_ROWS",
+      "expected_rows": 1
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "AAAA",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "different_record_type",
+      "expected_status": "NO_MATCH_WITHIN_DECLARED_TEST_SCOPE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "CH",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "different_record_class",
+      "expected_status": "NO_MATCH_WITHIN_DECLARED_TEST_SCOPE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R2",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "different_resolver",
+      "expected_status": "NO_MATCH_WITHIN_DECLARED_TEST_SCOPE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C2",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "different_client_label",
+      "expected_status": "NO_MATCH_WITHIN_DECLARED_TEST_SCOPE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:15:00+00:00"
+        }
+      ],
+      "case": "exclusive_window_end",
+      "expected_status": "NO_MATCH_WITHIN_DECLARED_TEST_SCOPE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T05:00:00-05:00"
+        }
+      ],
+      "case": "utc_offset_normalized",
+      "expected_status": "MATCH_IN_RECORDED_ROWS",
+      "expected_rows": 1
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "resolver_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": null,
+          "event": "resolver_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "upstream_only_export",
+      "expected_status": "HOLD_OBSERVATION_SCOPE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_response"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_response",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "response_only_export",
+      "expected_status": "HOLD_OBSERVATION_SCOPE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": false,
+      "clock_scope_verified": true,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "identity_mapping_unverified",
+      "expected_status": "HOLD_OBSERVATION_SCOPE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": false,
+      "coverage_verified": true,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "clock_mapping_unverified",
+      "expected_status": "HOLD_TIME_SCOPE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": false,
+      "rows": [],
+      "case": "collection_gap_no_match",
+      "expected_status": "HOLD_COVERAGE",
+      "expected_rows": 0
+    },
+    {
+      "target": {
+        "resolver": "training-R1",
+        "client_label": "training-C1",
+        "event": "client_query",
+        "name": "files.training.test.",
+        "qtype": "A",
+        "qclass": "IN"
+      },
+      "window": {
+        "start": "2026-12-27T10:00:00+00:00",
+        "end": "2026-12-27T10:15:00+00:00"
+      },
+      "logged_events": [
+        "client_query"
+      ],
+      "identity_scope_verified": true,
+      "clock_scope_verified": true,
+      "coverage_verified": false,
+      "rows": [
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        },
+        {
+          "resolver": "training-R1",
+          "client_label": "training-C1",
+          "event": "client_query",
+          "name": "files.training.test.",
+          "qtype": "A",
+          "qclass": "IN",
+          "time": "2026-12-27T10:05:00+00:00"
+        }
+      ],
+      "case": "duplicate_rows_with_collection_gap",
+      "expected_status": "MATCH_IN_RECORDED_ROWS",
+      "expected_rows": 2
+    }
+  ]
+}

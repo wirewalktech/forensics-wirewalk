@@ -1,0 +1,20 @@
+Runtime: CPython 3.12.16; Linux x86_64
+PASS: ordinary_handouts: ACCEPT_FOR_REVIEW
+PASS: changed_benign_note: ACCEPT_FOR_REVIEW
+PASS: reordered_citations: ACCEPT_FOR_REVIEW
+PASS: unexpected_layout: LAYOUT
+PASS: unexpected_status: STATUS
+PASS: missing_reference: REFERENCES
+PASS: unknown_reference: REFERENCES
+PASS: duplicate_reference: REFERENCES
+PASS: malformed_references: SCHEMA
+PASS: additional_fields: SCHEMA
+PASS: no_candidate: SCHEMA
+PASS: missing_task: TASK_UNAVAILABLE
+PASS: revision_mismatch: TASK_UNAVAILABLE
+PASS: duplicate_source: SOURCE_SCOPE
+PASS: source_missing: SOURCE_SCOPE
+PASS: unlisted_source: SOURCE_SCOPE
+PASS: ambiguous_task: TASK_INVALID
+Verified 17 known-answer cases; 3 accepted for review, 14 withheld.
+No model, prompt-resistance test, real authorization, or document parser was exercised.

@@ -1,0 +1,11 @@
+object_type,question,source_artifact_id,zone_uuid,boot_environment,dataset_scope,observed_utc,query_mode,verification_reference,coverage_status,limitations
+platform,Release and collection context,,,,,,,,,
+boot_environment,Currently running BE,,,,,,,,,
+boot_environment,Selected next boot BE,,,,,,,,,
+dataset,Nested dataset acquisition scope,,,,,,,,,
+dataset,Shared dataset acquisition scope,,,,,,,,,
+zone,In-scope zone identity and state,,,,,,,,,
+smf_property,Effective running property,,,,,,,,,
+smf_property,Composed editing property,,,,,,,,,
+smf_log,Service log provenance and coverage,,,,,,,,,
+application_log,Independent application activity,,,,,,,,,

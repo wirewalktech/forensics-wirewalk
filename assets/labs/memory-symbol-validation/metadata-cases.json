@@ -1,0 +1,309 @@
+{
+  "scope": "synthetic metadata only",
+  "note": "All names, GUIDs, banners and statuses are invented fixture tokens. No memory or symbol table is present.",
+  "cases": [
+    {
+      "case": "windows_match",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Windows",
+        "symbol_os": "Windows",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "symbol_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "ELIGIBLE_FOR_SEPARATE_VALIDATION"
+    },
+    {
+      "case": "linux_match",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Linux",
+        "symbol_os": "Linux",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "banner": "TRAINING KERNEL 1.0 build A"
+        },
+        "symbol_identity": {
+          "banner": "TRAINING KERNEL 1.0 build A"
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "ELIGIBLE_FOR_SEPARATE_VALIDATION"
+    },
+    {
+      "case": "macos_match_metadata_only",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "macOS",
+        "symbol_os": "macOS",
+        "image_arch": "arm64",
+        "symbol_arch": "arm64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "banner": "TRAINING MAC banner A"
+        },
+        "symbol_identity": {
+          "banner": "TRAINING MAC banner A"
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "ELIGIBLE_FOR_SEPARATE_VALIDATION"
+    },
+    {
+      "case": "image_integrity_mismatch",
+      "record": {
+        "hash_match": false,
+        "acquisition_scope": "documented",
+        "image_os": "Windows",
+        "symbol_os": "Windows",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "symbol_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "HOLD_IMAGE_INTEGRITY"
+    },
+    {
+      "case": "acquisition_scope_unverified",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "unknown",
+        "image_os": "Windows",
+        "symbol_os": "Windows",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "symbol_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "HOLD_SOURCE_SCOPE"
+    },
+    {
+      "case": "wrong_os_family",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Linux",
+        "symbol_os": "Windows",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "banner": "TRAINING KERNEL 1.0 build A"
+        },
+        "symbol_identity": {
+          "banner": "TRAINING KERNEL 1.0 build A"
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "HOLD_OS_FAMILY"
+    },
+    {
+      "case": "architecture_mismatch",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Windows",
+        "symbol_os": "Windows",
+        "image_arch": "x86_64",
+        "symbol_arch": "arm64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "symbol_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "HOLD_ARCHITECTURE"
+    },
+    {
+      "case": "symbol_provenance_unknown",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Windows",
+        "symbol_os": "Windows",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": false,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "symbol_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "HOLD_SYMBOL_PROVENANCE"
+    },
+    {
+      "case": "symbol_integrity_mismatch",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Windows",
+        "symbol_os": "Windows",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": false,
+        "image_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "symbol_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "HOLD_SYMBOL_INTEGRITY"
+    },
+    {
+      "case": "same_pdb_guid_different_age",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Windows",
+        "symbol_os": "Windows",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "symbol_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 2
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "HOLD_PDB_IDENTITY"
+    },
+    {
+      "case": "same_linux_version_different_banner",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Linux",
+        "symbol_os": "Linux",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "banner": "TRAINING KERNEL 1.0 build A"
+        },
+        "symbol_identity": {
+          "banner": "TRAINING KERNEL 1.0 build B"
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "HOLD_BANNER_IDENTITY"
+    },
+    {
+      "case": "missing_image_banner",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Linux",
+        "symbol_os": "Linux",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {},
+        "symbol_identity": {
+          "banner": "TRAINING KERNEL 1.0 build A"
+        },
+        "layer_status": "resolved"
+      },
+      "expected": "HOLD_IDENTITY_UNKNOWN"
+    },
+    {
+      "case": "matching_symbols_unresolved_layer",
+      "record": {
+        "hash_match": true,
+        "acquisition_scope": "documented",
+        "image_os": "Windows",
+        "symbol_os": "Windows",
+        "image_arch": "x86_64",
+        "symbol_arch": "x86_64",
+        "symbol_provenance": true,
+        "symbol_hash_match": true,
+        "image_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "symbol_identity": {
+          "pdb_name": "training-kernel.pdb",
+          "guid": "00000000-0000-0000-0000-000000000001",
+          "age": 1
+        },
+        "layer_status": "unresolved"
+      },
+      "expected": "HOLD_LAYER_REQUIREMENTS"
+    }
+  ]
+}

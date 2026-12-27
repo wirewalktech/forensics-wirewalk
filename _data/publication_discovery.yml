@@ -1,14 +1,14 @@
 # These selections link only to published material. Expand when a distinct,
 # reviewed resource offers a useful next step; do not manufacture topic pages.
 home_articles:
-  - rag-document-permissions-tenant-isolation
-  - windows-registry-hive-transaction-log-evidence
-  - postgresql-wal-recovery-evidence-scope
-  - business-email-compromise-evidence-readiness
-  - ai-agent-least-privilege-approval-controls
+  - nist-deepfake-detection-evaluation-forensic-evidence
+  - ai-instruction-integrity-output-contract
+  - validate-ai-security-alert-priority-routing
+  - solaris-zfs-boot-environments-smf-evidence
+  - aix-lvm-jfs2-mksysb-evidence-scope
+  - volatility-3-memory-image-symbol-validation
+  - dns-resolver-logging-evidence-negative-findings
   - build-an-evidence-preservation-record
-  - sleuth-kit-disk-image-partition-offsets
-  - backup-restore-evidence-acceptance
 
 practice_reading:
   "/scope/":
@@ -103,3 +103,24 @@ article_practice:
   business-email-compromise-evidence-readiness:
     - {url: /security/, label: Security and evidence readiness}
     - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  nist-deepfake-detection-evaluation-forensic-evidence:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  ai-instruction-integrity-output-contract:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  validate-ai-security-alert-priority-routing:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  solaris-zfs-boot-environments-smf-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  aix-lvm-jfs2-mksysb-evidence-scope:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  volatility-3-memory-image-symbol-validation:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  dns-resolver-logging-evidence-negative-findings:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}

@@ -1,0 +1,12 @@
+CPython 3.12.16
+all-mapped-copies: membership-pass-only; missing LP labels: -
+one-complete-mirror: membership-pass-only; missing LP labels: -
+split-across-members: candidate-gap; missing LP labels: 2
+only-stale-copy-present: candidate-gap; missing LP labels: 2
+unknown-copy-state: candidate-gap; missing LP labels: 2
+missing-map-row: absent-map; missing LP labels: 3
+duplicate-pp-claim: invalid-map; missing LP labels: -
+out-of-range-lp: invalid-map; missing LP labels: -
+no-identity-matched-source: candidate-gap; missing LP labels: 1,2
+PASS: 9/9 synthetic known-answer cases
+No disk bytes, LVM metadata, filesystems, backup or recovery were tested.
