@@ -1,22 +1,22 @@
 ---
 layout: publication
 title: "Digital forensics articles, tools and learning"
-description: "Search digital forensics articles, tools and labs by OS, artifact and level. Explore evidence preservation, Unix, memory, DNS, AI security and media validation."
+description: "Search digital forensics guides, labs and analysis by platform, artifact or tool. Explore AI security, cloud evidence, endpoint logs, filesystems and evidence quality."
 permalink: /writing/
 editorial: true
 search_index: true
 doc_id: WW-F-PUB-001
-version: "1.6"
+version: "1.7"
 issued: 2026-12-23
-revised: 2026-12-27
-last_modified_at: 2026-12-27
-content_sha256: 61f91aacc8799d6ec67a532f8fb7d7a96881f5d55fa92260d7b00b709e6e8ff6
+revised: 2026-12-28
+last_modified_at: 2026-12-28
+content_sha256: a0a2b108c7edb9184ae9340f9df3cd3772cabf2bcfa3e3c9a2b7b260ae47ee70
 ---
 <div class="pub-heading">
   <div><span class="pub-kicker">Wirewalk Forensics publication · {{ site.posts.size }} articles</span><h1>Digital forensics articles and technical guides</h1></div>
   <p class="lede">Technical references, practical preservation methods and reproducible exercises for people responsible for digital evidence.</p>
 </div>
-<div class="pub-links"><a href="{{ '/learn/' | relative_url }}">Start a learning path</a><a href="{{ '/writing/topics/' | relative_url }}">Browse by topic</a><a href="/writing/ai-security/">AI security and AI-assisted security</a><a href="{{ '/writing/matrix/' | relative_url }}">Compare reference coverage</a><a href="{{ '/feed.xml' | relative_url }}">Follow the feed</a><a href="/writing/#content_type=Security%20%26%20Incident%20Response%20News">Security and standards news</a></div>
+<div class="pub-links"><a href="{{ '/learn/' | relative_url }}">Start a learning path</a><a href="{{ '/writing/topics/' | relative_url }}">Browse by topic</a><a href="/writing/ai-security/">AI security and AI-assisted security</a><a href="{{ '/writing/matrix/' | relative_url }}">Compare reference coverage</a><a href="{{ '/feed.xml' | relative_url }}">Follow the feed</a><a href="/writing/#content_type=Security%20%26%20Incident%20Response%20News">Security and standards news</a><a href="/writing/#content_type=Wirewalk%20Forensics%20Analysis">Forensics analysis and opinion</a></div>
 <p class="pub-intro">Start with the question, preserve the source context, and make every conclusion traceable. These public resources distinguish documented behavior, executed lab results and interpretation.</p>
 {% include publication-search.html %}
 <div class="pub-cards" id="publication-list">{% for post in site.posts limit:12 %}{% include publication-card.html post=post %}{% endfor %}</div>

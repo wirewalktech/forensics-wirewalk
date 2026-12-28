@@ -1,0 +1,21 @@
+Python 3.12.16
+Linux 6.18.64 x86_64
+PASS legacy-negative: ('seconds-only', -1, None)
+PASS legacy-no-crtime: ('not-present',)
+PASS unused-slack-not-extension: ('seconds-only', 1, None)
+PASS per-field-span-ctime: ('extended', 3, 2)
+PASS per-field-span-mtime: ('seconds-only', 3, None)
+PASS atime-nanos-max: ('extended', 0, 999999999)
+PASS last-signed-positive: ('extended', 2147483647, 0)
+PASS first-post-2038: ('extended', 2147483648, 0)
+PASS higher-epoch: ('extended', 8589934592, 0)
+PASS birth-seconds-only: ('seconds-only', 10, None)
+PASS birth-full: ('extended', 10, 1)
+PASS birth-slack-not-creation: ('not-present',)
+PASS invalid-nanos: nanoseconds out of range
+PASS truncated: record-size mismatch or unsupported profile
+PASS oversized-span: extended-field span invalid
+PASS unaligned-span: extended-field span invalid
+PASS ea-value-inode: extended-attribute value inode not in profile
+PASS dtime-boundary: field not in profile
+PASS 18/18 known answers; all fixture hashes unchanged

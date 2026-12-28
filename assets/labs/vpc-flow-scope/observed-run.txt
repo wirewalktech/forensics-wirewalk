@@ -1,0 +1,20 @@
+Python 3.12.16 (Linux x86_64)
+PASS matching_row: match_in_rows
+PASS rejected_row: no_match_in_supplied_rows
+PASS other_port: no_match_in_supplied_rows
+PASS only_reject_subscription: action_outside_filter
+PASS wrong_interface: unresolved_observation_point
+PASS unverified_address_basis: unresolved_observation_point
+PASS traffic_excluded: outside_documented_scope
+PASS gap_with_positive: match_in_rows_scope_unresolved
+PASS skipdata_only: absence_unresolved
+PASS nodata_only: reported_nodata
+PASS no_rows: absence_unresolved
+PASS wrong_interval: absence_unresolved
+PASS unknown_status: absence_unresolved
+PASS truncated_export: absence_unresolved
+PASS scope_not_verified: absence_unresolved
+PASS missing_destination: absence_unresolved
+PASS malformed_with_positive: match_in_rows_scope_unresolved
+PASS reversed_interval: invalid_interval
+18/18 known-answer cases; no AWS requests

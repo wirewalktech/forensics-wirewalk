@@ -1,0 +1,17 @@
+Python 3.12.16 (Linux x86_64)
+PASS hidden_prior_version: marker_with_prior_data
+PASS only_first_page: page_chain_unresolved
+PASS missing_version_marker: page_chain_unresolved
+PASS wrong_marker: page_chain_unresolved
+PASS repeated_identity: duplicate_identity
+PASS marker_only: marker_only
+PASS current_version: current_version_metadata
+PASS current_null: current_null_version
+PASS latest_missing: latest_state_unresolved
+PASS two_latest: latest_state_unresolved
+PASS missing_version_id: version_id_unresolved
+PASS wrong_prefix: scope_unresolved
+PASS rolled_up_prefix: scope_unresolved
+PASS key_not_listed: key_not_listed
+PASS unknown_scope: scope_unresolved
+15/15 known-answer cases; no AWS requests

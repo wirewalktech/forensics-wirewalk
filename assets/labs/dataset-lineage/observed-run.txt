@@ -1,0 +1,15 @@
+Runtime: CPython 3.12.16; Linux x86_64
+PASS: complete_scope: LINEAGE_READY_FOR_REVIEW
+PASS: parent_order: LINEAGE_READY_FOR_REVIEW
+PASS: missing_source: MISSING_RECORD
+PASS: repeated_id: AMBIGUOUS_ID
+PASS: undeclared_input: INPUT_SET_MISMATCH
+PASS: repeated_parent: DUPLICATE_PARENT
+PASS: receipt_missing: RECEIPT_UNAVAILABLE
+PASS: review_missing: REVIEW_UNAVAILABLE
+PASS: training_not_approved: PURPOSE_NOT_APPROVED
+PASS: cyclic_lineage: CYCLIC_LINEAGE
+PASS: empty_derivative: EMPTY_LINEAGE
+PASS: misdeclared_source: RECORD_KIND
+12/12 known answers matched.
+No dataset bytes, genuine authorization, training process or model tested.

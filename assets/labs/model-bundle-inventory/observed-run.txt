@@ -1,0 +1,12 @@
+Runtime: CPython 3.12.16; Linux x86_64
+PASS: baseline: INVENTORY_MATCH
+PASS: different_order: INVENTORY_MATCH
+PASS: configuration_changed: DIGEST_MISMATCH: settings.txt
+PASS: labels_changed: DIGEST_MISMATCH: labels.txt
+PASS: missing_member: MEMBER_SET_MISMATCH: missing=weights-placeholder.txt; unexpected=-
+PASS: unexpected_member: MEMBER_SET_MISMATCH: missing=-; unexpected=notes.txt
+PASS: renamed_member: MEMBER_SET_MISMATCH: missing=labels.txt; unexpected=label.txt
+PASS: directory_not_file: UNSUPPORTED_TYPE: labels.txt
+PASS: line_endings: DIGEST_MISMATCH: labels.txt
+9/9 known answers matched.
+Inert text only; no model loaded, signature checked or deployment authorized.

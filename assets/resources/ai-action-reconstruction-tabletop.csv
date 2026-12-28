@@ -1,0 +1,7 @@
+scenario_id,record_role,producer,record_reference,correlation_key,recorded_timestamp,clock_basis,policy_revision,coverage_start,coverage_end,coverage_gap,observation,alternative_explanation,review_status
+,task request,,,,,,,,,,,,
+,candidate operation,,,,,,,,,,,,
+,policy decision,,,,,,,,,,,,
+,dispatch record,,,,,,,,,,,,
+,target observation,,,,,,,,,,,,
+,reconciliation record,,,,,,,,,,,,
