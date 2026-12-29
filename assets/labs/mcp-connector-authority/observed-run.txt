@@ -1,0 +1,18 @@
+Python 3.12.16
+PASS | approved read: allow_simulated
+PASS | approved draft: allow_simulated
+PASS | validation not established: unvalidated_metadata
+PASS | recipient mismatch: wrong_audience
+PASS | unknown principal: unknown_principal
+PASS | resource in another team: tenant_mismatch
+PASS | unapproved operation: unapproved_action
+PASS | scope mismatch: scope_missing
+PASS | grant for different operation: grant_missing_or_stale
+PASS | expired or revoked grant: grant_missing_or_stale
+PASS | grant revision stale: policy_revision_mismatch
+PASS | unapproved policy revision: policy_revision_mismatch
+PASS | draft absent approval: approval_required
+PASS | credential forwarding: credential_passthrough_forbidden
+PASS | downstream identity mismatch: downstream_identity_mismatch
+PASS | audience and scope correct, grant absent: grant_missing_or_stale
+16/16 known-answer cases matched

@@ -5,11 +5,11 @@ description: "Browse forensic collections for cloud and network evidence, filesy
 permalink: /writing/topics/
 editorial: true
 doc_id: WW-F-PUB-002
-version: "1.6"
+version: "1.7"
 issued: 2026-12-23
-revised: 2026-12-28
-last_modified_at: 2026-12-28
-content_sha256: 94ec58e5255005c0e511791b6788ecf937d0e1fc6143163391ab451dcad93fdd
+revised: 2026-12-29
+last_modified_at: 2026-12-29
+content_sha256: 1a011d47d1958d7ae1a41e76cc8d06b0126ea63b54c9ab781396db05d7187ca0
 ---
 <span class="pub-kicker">Topic collections</span><h1>Find the question before the tool.</h1>
 <p class="pub-intro">These collections link the resources already published. Start with preservation and evidence quality, then choose a platform or an interpretation problem. For tool, filesystem and artifact combinations, use the <a href="/writing/matrix/">reference matrix</a>.</p>
@@ -24,6 +24,7 @@ content_sha256: 94ec58e5255005c0e511791b6788ecf937d0e1fc6143163391ab451dcad93fdd
   <section class="pub-panel"><h2>Network and media evidence</h2><p>Assess what recorded observations represent; preserve unknown coverage and distinguish provenance from classification.</p><a href="/writing/dns-resolver-logging-evidence-negative-findings/">DNS resolver scope</a> · <a href="/writing/nist-deepfake-detection-evaluation-forensic-evidence/">Deepfake evaluation and provenance</a></section>
   <section class="pub-panel"><h2>Timeline interpretation</h2><p>Preserve raw time values, document offsets and precision, and keep uncertainty visible when records are normalized and sorted.</p><a href="#timestamps">Timestamp collection</a></section>
   <section class="pub-panel"><h2>Artifact, cloud and AI lifecycle evidence</h2><p>Compare preservation scope, independent observations and evidence quality across platform and AI lifecycle records.</p><a href="/learn/#artifact-cloud-lifecycle">Open the new learning path</a></section>
+  <section class="pub-panel"><h2>File identity and database recovery paths</h2><p>Distinguish NTFS reference generations from path names and backup sets from recovered database state.</p><a href="/writing/ntfs-mft-reference-sequence-evidence/">NTFS MFT identity</a> · <a href="/writing/sql-server-backup-header-restore-evidence/">SQL Server backup evidence</a></section>
   <section class="pub-panel"><h2>Learn through a bounded exercise</h2><p>Work from supplied synthetic fixtures or an approved local lab. Each path names prerequisites, an output and checks for completion.</p><a href="/learn/">Choose a learning path</a></section>
 </div>
 {% capture topic_names %}{% for post in site.posts %}{% for topic in post.topics %}{{ topic }}|||{% endfor %}{% endfor %}{% endcapture %}

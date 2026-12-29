@@ -1,0 +1,5 @@
+case_id,question,authority_reference,source_engine_build,database_identity,recovery_model,target_time_and_basis,history_export_identity,history_export_scope,media_set_id,required_media_family_ids,received_media_family_ids,working_copy_manifest,backup_set_id,backup_set_position,backup_type,differential_base_reference,first_lsn,last_lsn,checkpoint_lsn,database_backup_lsn,recovery_fork_reference,checksum_availability,header_review_reference,verifyonly_record,restore_execution_record,logical_checks_record,application_scope_record,unresolved_scope,reviewer,review_date_utc,conclusion
+history-only,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+missing-family,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+path-conflict,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+verify-without-restore,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

@@ -1,13 +1,13 @@
 # These selections link only to published material. Expand when a distinct,
 # reviewed resource offers a useful next step; do not manufacture topic pages.
 home_articles:
+  - mcp-connector-audience-and-action-authority
+  - verify-ai-vulnerability-prioritization-kev
+  - ntfs-mft-reference-sequence-evidence
+  - sql-server-backup-header-restore-evidence
   - ai-training-dataset-lineage-release-evidence
-  - verify-ai-model-bundle-membership-and-digests
   - macos-unified-log-archive-coverage
-  - ext4-inode-timestamp-field-validation
   - aws-vpc-flow-log-evidence-scope
-  - aws-s3-object-version-inventory-evidence
-  - ai-incident-evidence-action-reconstruction
   - build-an-evidence-preservation-record
 
 practice_reading:
@@ -144,4 +144,16 @@ article_practice:
     - {url: /limits/, label: Limits of digital evidence}
   ai-incident-evidence-action-reconstruction:
     - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  mcp-connector-audience-and-action-authority:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  verify-ai-vulnerability-prioritization-kev:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  ntfs-mft-reference-sequence-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /limits/, label: Limits of digital evidence}
+  sql-server-backup-header-restore-evidence:
+    - {url: /method/, label: Acquisition and examination method}
     - {url: /limits/, label: Limits of digital evidence}

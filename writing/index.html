@@ -1,16 +1,16 @@
 ---
 layout: publication
 title: "Digital forensics articles, tools and learning"
-description: "Search digital forensics guides, labs and analysis by platform, artifact or tool. Explore AI security, cloud evidence, endpoint logs, filesystems and evidence quality."
+description: "Search digital forensics guides, labs and analysis by platform, artifact or tool. Explore AI security, NTFS, SQL Server, cloud evidence and evidence quality."
 permalink: /writing/
 editorial: true
 search_index: true
 doc_id: WW-F-PUB-001
-version: "1.7"
+version: "1.8"
 issued: 2026-12-23
-revised: 2026-12-28
-last_modified_at: 2026-12-28
-content_sha256: a0a2b108c7edb9184ae9340f9df3cd3772cabf2bcfa3e3c9a2b7b260ae47ee70
+revised: 2026-12-29
+last_modified_at: 2026-12-29
+content_sha256: 55ca1f74d7dca002511d81887dbd1c64122770c658cdc24f56c27faa43ebd712
 ---
 <div class="pub-heading">
   <div><span class="pub-kicker">Wirewalk Forensics publication · {{ site.posts.size }} articles</span><h1>Digital forensics articles and technical guides</h1></div>
@@ -22,7 +22,7 @@ content_sha256: a0a2b108c7edb9184ae9340f9df3cd3772cabf2bcfa3e3c9a2b7b260ae47ee70
 <div class="pub-cards" id="publication-list">{% for post in site.posts limit:12 %}{% include publication-card.html post=post %}{% endfor %}</div>
 <nav class="pub-pagination" id="publication-pagination" aria-label="Article result pages" hidden><button id="publication-prev" type="button">Previous</button><span id="publication-page"></span><button id="publication-next" type="button">Next</button></nav>
 <div class="pub-grid">
-  <section class="pub-panel"><h2>AI security and AI-assisted security</h2><p>Secure AI applications and agents, and verify AI-assisted defensive analysis against source records.</p><p><a href="/writing/ai-security/">Explore both AI security collections</a></p></section>
+  <section class="pub-panel"><h2>AI security and AI-assisted security</h2><p>Secure AI applications, agents and MCP connectors; verify AI-assisted vulnerability and other defensive reviews against source records.</p><p><a href="/writing/ai-security/">Explore both AI security collections</a></p></section>
   <section class="pub-panel"><h2>Learn a method, then test it</h2><p>Choose a bounded exercise, document your assumptions and compare your output with the stated acceptance checks.</p><p><a href="{{ '/learn/' | relative_url }}">Evidence foundations, endpoints, filesystems, timelines, data packages, web logs, recovery, cloud records and evidence validation</a></p></section>
   <section class="pub-panel"><h2>Know what was verified</h2><p>Every technical article states its version scope and whether commands were executed. Synthetic lab records are kept separate from documentation-only procedures.</p><p><a href="{{ '/writing/editorial-method/' | relative_url }}">Read the editorial method</a></p></section>
 </div>

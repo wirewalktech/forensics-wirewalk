@@ -1,0 +1,19 @@
+Python 3.12.16
+Linux 6.18.64 x86_64
+PASS exact: reference-consistent
+PASS segment-reused: sequence-mismatch
+PASS wrong-volume: target-not-supplied-in-scope
+PASS wrong-capture: target-not-supplied-in-scope
+PASS unknown-capture: scope-unknown
+PASS missing-target: target-not-supplied-in-scope
+PASS duplicate-target: ambiguous-target
+PASS unvalidated: record-unvalidated
+PASS not-in-use: not-in-use
+PASS extension: extension-needs-base-review
+PASS reserved-zero: reserved-sequence
+PASS short-reference: invalid-width
+PASS oversized-reference: invalid-width
+PASS high-segment-part: reference-consistent
+PASS low-part-only: target-not-supplied-in-scope
+PASS same-slot-other-volume-extra: reference-consistent
+PASS 16/16 known-answer reference-join cases
