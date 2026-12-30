@@ -1,0 +1,20 @@
+Runtime: CPython 3.12.16; Linux x86_64
+PASS: separate: READY_FOR_FURTHER_REVIEW
+PASS: duplicate_id: DUPLICATE_SAMPLE_ID
+PASS: missing_group: GROUP_UNKNOWN
+PASS: unknown_partition: PARTITION_UNKNOWN
+PASS: missing_holdout: PARTITION_MISSING
+PASS: shared_case: CROSS_HOLDOUT_GROUP
+PASS: duplicate_bytes: CROSS_HOLDOUT_EXACT_BYTES
+PASS: late_development: DEVELOPMENT_AFTER_CUTOFF
+PASS: early_holdout: HOLDOUT_NOT_AFTER_CUTOFF
+PASS: clock_without_zone: TIME_UNKNOWN
+PASS: impossible_time: TIME_ORDER_INVALID
+PASS: missing_receipt: RECEIPT_SCOPE_UNRESOLVED
+PASS: unscoped_stage: RECEIPT_SCOPE_UNRESOLVED
+PASS: unknown_input: RECEIPT_INPUT_UNRESOLVED
+PASS: holdout_fit: FIT_INPUT_OUT_OF_POLICY
+PASS: development_fit: FIT_INPUT_OUT_OF_POLICY
+PASS: holdout_selection: SELECTION_INPUT_OUT_OF_POLICY
+17/17 known answers matched.
+Synthetic metadata and strings only; no training, external dataset, model or score tested.

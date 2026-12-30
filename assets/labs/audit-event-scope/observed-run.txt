@@ -1,0 +1,20 @@
+Python 3.12.16
+Linux 6.18.64 x86_64
+PASS interleaved-order: path-indices-consistent=2
+PASS serial-other-timestamp: declared-paths-incomplete=1, orphan-path=1
+PASS other-origin: declared-paths-incomplete=1, orphan-path=1
+PASS other-epoch: declared-paths-incomplete=1, orphan-path=1
+PASS missing-path-with-end: declared-paths-incomplete=1
+PASS duplicate-index: duplicate-index-needs-review=1
+PASS two-distinct-indices: path-indices-consistent=1
+PASS out-of-range-index: index-out-of-range=1
+PASS zero-paths-consistent: path-indices-consistent=1
+PASS zero-paths-unexpected: index-out-of-range=1
+PASS orphan-path: orphan-path=1
+PASS single-user-record: outside-path-profile=1
+PASS ambiguous-syscall: ambiguous-syscall=1
+PASS missing-item-field: invalid-path-index-profile=1
+PASS missing-items-field: invalid-path-index-profile=1
+PASS missing-source: quarantine:unknown-source-scope=2
+PASS malformed-header: quarantine:unparsed-header=1
+PASS 17/17 known-answer event-scope cases

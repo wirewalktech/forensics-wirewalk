@@ -1,0 +1,21 @@
+01-contained: LEASE_ROW_CONSISTENT | alpha
+02-nonmatching-address: NO_MATCH_IN_SUPPLIED_ROWS | -
+03-same-ip-other-scope: NO_MATCH_IN_SUPPLIED_ROWS | -
+04-unresolved-scope: SCOPE_UNRESOLVED | -
+05-unmapped-translation: SCOPE_UNRESOLVED | -
+06-current-snapshot: SNAPSHOT_ONLY | -
+07-offer-only: NO_MATCH_IN_SUPPLIED_ROWS | -
+08-half-open-end: NO_MATCH_IN_SUPPLIED_ROWS | -
+09-reused-at-end: LEASE_ROW_CONSISTENT | beta
+10-uncertainty-spans-reuse: MULTIPLE_CANDIDATES | alpha, beta
+11-conflicting-intervals: MULTIPLE_CANDIDATES | alpha, beta
+12-uncertainty-at-start: TIME_BOUNDARY_UNCERTAIN | alpha
+13-uncertainty-at-end: TIME_BOUNDARY_UNCERTAIN | alpha
+14-covered-window: LEASE_ROW_CONSISTENT | alpha
+15-positive-limited-coverage: MATCH_COVERAGE_LIMITED | alpha
+16-absence-limited-coverage: NO_MATCH_COVERAGE_LIMITED | -
+17-missing-identifier: IDENTIFIER_INCOMPLETE | -
+18-same-label-duplicate: LEASE_ROW_CONSISTENT | alpha
+19-noncontinuous-single-label: TIME_BOUNDARY_UNCERTAIN | alpha
+20-other-scope-overlap: LEASE_ROW_CONSISTENT | alpha
+PASS: 20/20 known-answer cases; input SHA-256 dbe814a9917ee6713106da8ba72340cf26a88fde3ddeae878fde5114d5dec1cb

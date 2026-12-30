@@ -1,13 +1,13 @@
 # These selections link only to published material. Expand when a distinct,
 # reviewed resource offers a useful next step; do not manufacture topic pages.
 home_articles:
+  - nist-sp-1800-41-manufacturing-recovery-evidence
+  - ai-holdout-test-evidence-integrity
+  - dhcp-lease-history-evidence-scope
+  - linux-audit-event-assembly-and-loss-evidence
+  - mysql-binlog-row-image-evidence
   - mcp-connector-audience-and-action-authority
   - verify-ai-vulnerability-prioritization-kev
-  - ntfs-mft-reference-sequence-evidence
-  - sql-server-backup-header-restore-evidence
-  - ai-training-dataset-lineage-release-evidence
-  - macos-unified-log-archive-coverage
-  - aws-vpc-flow-log-evidence-scope
   - build-an-evidence-preservation-record
 
 practice_reading:
@@ -156,4 +156,19 @@ article_practice:
     - {url: /limits/, label: Limits of digital evidence}
   sql-server-backup-header-restore-evidence:
     - {url: /method/, label: Acquisition and examination method}
+    - {url: /limits/, label: Limits of digital evidence}
+  ai-holdout-test-evidence-integrity:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /limits/, label: Limits of digital evidence}
+  dhcp-lease-history-evidence-scope:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /limits/, label: Limits of digital evidence}
+  linux-audit-event-assembly-and-loss-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /limits/, label: Limits of digital evidence}
+  mysql-binlog-row-image-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /limits/, label: Limits of digital evidence}
+  nist-sp-1800-41-manufacturing-recovery-evidence:
+    - {url: /security/, label: Security and evidence readiness}
     - {url: /limits/, label: Limits of digital evidence}

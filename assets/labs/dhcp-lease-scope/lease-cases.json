@@ -1,0 +1,508 @@
+{
+  "schema": "wirewalk-synthetic-dhcp-lease-review-v1",
+  "cases": [
+    {
+      "id": "01-contained",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "LEASE_ROW_CONSISTENT",
+      "expected_clients": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "02-nonmatching-address",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.45",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "NO_MATCH_IN_SUPPLIED_ROWS",
+      "expected_clients": []
+    },
+    {
+      "id": "03-same-ip-other-scope",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "beta",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-b",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "NO_MATCH_IN_SUPPLIED_ROWS",
+      "expected_clients": []
+    },
+    {
+      "id": "04-unresolved-scope",
+      "scope": "",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "SCOPE_UNRESOLVED",
+      "expected_clients": []
+    },
+    {
+      "id": "05-unmapped-translation",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": false,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "SCOPE_UNRESOLVED",
+      "expected_clients": []
+    },
+    {
+      "id": "06-current-snapshot",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "snapshot",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "SNAPSHOT_ONLY",
+      "expected_clients": []
+    },
+    {
+      "id": "07-offer-only",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "offer"
+        }
+      ],
+      "expected_status": "NO_MATCH_IN_SUPPLIED_ROWS",
+      "expected_clients": []
+    },
+    {
+      "id": "08-half-open-end",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 20,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "NO_MATCH_IN_SUPPLIED_ROWS",
+      "expected_clients": []
+    },
+    {
+      "id": "09-reused-at-end",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 20,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        },
+        {
+          "client": "beta",
+          "start": 20,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "LEASE_ROW_CONSISTENT",
+      "expected_clients": [
+        "beta"
+      ]
+    },
+    {
+      "id": "10-uncertainty-spans-reuse",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 19,
+      "event_max": 21,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 20,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        },
+        {
+          "client": "beta",
+          "start": 20,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "MULTIPLE_CANDIDATES",
+      "expected_clients": [
+        "alpha",
+        "beta"
+      ]
+    },
+    {
+      "id": "11-conflicting-intervals",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        },
+        {
+          "client": "beta",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "MULTIPLE_CANDIDATES",
+      "expected_clients": [
+        "alpha",
+        "beta"
+      ]
+    },
+    {
+      "id": "12-uncertainty-at-start",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 19,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 20,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "TIME_BOUNDARY_UNCERTAIN",
+      "expected_clients": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "13-uncertainty-at-end",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 21,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 21,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "TIME_BOUNDARY_UNCERTAIN",
+      "expected_clients": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "14-covered-window",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 19,
+      "event_max": 21,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "LEASE_ROW_CONSISTENT",
+      "expected_clients": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "15-positive-limited-coverage",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": false,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "MATCH_COVERAGE_LIMITED",
+      "expected_clients": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "16-absence-limited-coverage",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": false,
+      "rows": [],
+      "expected_status": "NO_MATCH_COVERAGE_LIMITED",
+      "expected_clients": []
+    },
+    {
+      "id": "17-missing-identifier",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "IDENTIFIER_INCOMPLETE",
+      "expected_clients": []
+    },
+    {
+      "id": "18-same-label-duplicate",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        },
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "LEASE_ROW_CONSISTENT",
+      "expected_clients": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "19-noncontinuous-single-label",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 19,
+      "event_max": 22,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 20,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        },
+        {
+          "client": "alpha",
+          "start": 21,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "TIME_BOUNDARY_UNCERTAIN",
+      "expected_clients": [
+        "alpha"
+      ]
+    },
+    {
+      "id": "20-other-scope-overlap",
+      "scope": "lab-a",
+      "ip": "192.0.2.44",
+      "address_context_known": true,
+      "source_kind": "historical",
+      "event_min": 20,
+      "event_max": 20,
+      "coverage_reviewed": true,
+      "rows": [
+        {
+          "client": "alpha",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-a",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        },
+        {
+          "client": "beta",
+          "start": 10,
+          "end": 50,
+          "scope": "lab-b",
+          "ip": "192.0.2.44",
+          "kind": "binding"
+        }
+      ],
+      "expected_status": "LEASE_ROW_CONSISTENT",
+      "expected_clients": [
+        "alpha"
+      ]
+    }
+  ]
+}
