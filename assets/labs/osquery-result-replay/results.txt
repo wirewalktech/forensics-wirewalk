@@ -1,0 +1,11 @@
+PASS: change
+PASS: no change
+PASS: new row
+PASS: removed row
+PASS: baseline missing
+PASS: coverage uncertain
+PASS: removals suppressed
+PASS: unexpected removal
+PASS: duplicate addition
+PASS: empty baseline
+10/10 known-answer checks passed

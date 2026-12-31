@@ -1,8 +1,8 @@
 # These selections link only to published material. Expand when a distinct,
 # reviewed resource offers a useful next step; do not manufacture topic pages.
 home_articles:
-  - sha256-file-manifest-verification
-  - ntfs-usn-journal-continuity-evidence
+  - nist-cryptographic-transition-archival-evidence
+  - osquery-snapshot-differential-result-coverage
   - xfs-allocation-groups-external-log-evidence
   - macos-fsevents-event-stream-identity-and-gaps
   - kubernetes-audit-event-stage-evidence
