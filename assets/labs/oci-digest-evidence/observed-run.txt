@@ -1,0 +1,11 @@
+Runtime: CPython 3.12.16; Linux x86_64
+PASS: exact object: True
+PASS: semantic JSON equality: True
+PASS: serialized JSON differs: False
+PASS: incorrect size: False
+PASS: different bytes same length: False
+PASS: complete inventory: True
+PASS: missing member: False
+PASS: wrong member bytes: False
+PASS: unexpected member: False
+Verified 9 known answers; no OCI image, runtime, registry or signature tested.

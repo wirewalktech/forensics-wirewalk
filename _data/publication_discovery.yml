@@ -1,13 +1,13 @@
 # These selections link only to published material. Expand when a distinct,
 # reviewed resource offers a useful next step; do not manufacture topic pages.
 home_articles:
-  - nist-sp-1800-41-manufacturing-recovery-evidence
-  - ai-holdout-test-evidence-integrity
-  - dhcp-lease-history-evidence-scope
-  - linux-audit-event-assembly-and-loss-evidence
-  - mysql-binlog-row-image-evidence
-  - mcp-connector-audience-and-action-authority
-  - verify-ai-vulnerability-prioritization-kev
+  - sha256-file-manifest-verification
+  - ntfs-usn-journal-continuity-evidence
+  - xfs-allocation-groups-external-log-evidence
+  - macos-fsevents-event-stream-identity-and-gaps
+  - kubernetes-audit-event-stage-evidence
+  - azure-activity-resource-log-evidence-coverage
+  - android-auto-backup-evidence-coverage
   - build-an-evidence-preservation-record
 
 practice_reading:
@@ -38,6 +38,8 @@ practice_reading:
     - build-an-evidence-preservation-record
   "/ediscovery/":
     - build-an-evidence-preservation-record
+    - email-mime-attachment-integrity
+    - sha256-file-manifest-verification
   "/specimen-report/":
     - build-an-evidence-preservation-record
     - normalize-timestamps-without-inventing-a-timeline
@@ -172,3 +174,75 @@ article_practice:
   nist-sp-1800-41-manufacturing-recovery-evidence:
     - {url: /security/, label: Security and evidence readiness}
     - {url: /limits/, label: Limits of digital evidence}
+  xfs-allocation-groups-external-log-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  btrfs-subvolume-snapshot-lineage-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  macos-fsevents-event-stream-identity-and-gaps:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  openbsd-netbsd-ffs-disklabel-superblock-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  hpux-lvm-vxfs-ignite-recovery-evidence-scope:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  linux-lvm-classic-thin-snapshot-evidence-dependencies:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  ntfs-usn-journal-continuity-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  windows-prefetch-execution-evidence-limits:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  windows-srum-resource-usage-evidence-scope:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  refs-integrity-streams-block-clone-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  iis-w3c-log-field-coverage-evidence:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  active-directory-replication-metadata-evidence:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  kubernetes-audit-event-stage-evidence:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  oci-image-digest-provenance-graph-evidence:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  azure-activity-resource-log-evidence-coverage:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  google-cloud-audit-log-coverage:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  tls-certificate-path-service-identity-evidence:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  ipfix-flow-sampling-evidence-limitations:
+    - {url: /security/, label: Security and evidence readiness}
+    - {url: /limits/, label: Limits of digital evidence}
+  sha256-file-manifest-verification:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  email-mime-attachment-integrity:
+    - {url: /ediscovery/, label: Electronic discovery and litigation support}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  android-auto-backup-evidence-coverage:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  raid-member-and-logical-volume-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  autopsy-ingest-coverage-and-integrity:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}
+  wireshark-display-filter-export-evidence:
+    - {url: /method/, label: Acquisition and examination method}
+    - {url: /evidence-handling/, label: Evidence handling and chain of custody}

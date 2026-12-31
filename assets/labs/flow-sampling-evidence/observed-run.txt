@@ -1,0 +1,10 @@
+Runtime: CPython 3.12.16; Linux x86_64
+PASS: no candidates: 1
+PASS: certain inclusion: 0
+PASS: fictional half inclusion, two candidates: 1/4
+PASS: fictional half inclusion, four candidates: 1/16
+PASS: expected selected count: 4
+PASS: one observed, estimate under stipulated model: 2
+PASS: three observed, estimate under stipulated model: 6
+PASS: estimate rejected at zero probability
+Verified 8 known answers; no packets, exporter, sampling process, collector or network measured.

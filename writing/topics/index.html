@@ -1,15 +1,15 @@
 ---
 layout: publication
 title: "Forensics topic collections"
-description: "Browse forensic collections for cloud and network evidence, filesystems, logs, databases, incident response, AI security, memory and preservation."
+description: "Browse forensic topic collections for Windows, Linux, macOS, Unix, mobile, storage, cloud, containers, networking, databases, AI and evidence preservation."
 permalink: /writing/topics/
 editorial: true
 doc_id: WW-F-PUB-002
-version: "1.7"
+version: "1.8"
 issued: 2026-12-23
-revised: 2026-12-29
-last_modified_at: 2026-12-29
-content_sha256: 1a011d47d1958d7ae1a41e76cc8d06b0126ea63b54c9ab781396db05d7187ca0
+revised: 2026-12-31
+last_modified_at: 2026-12-31
+content_sha256: f98564a0bdd49db1f0e9c0020278b9d83da24ec6b3ab65875958a34d89bc3e1a
 ---
 <span class="pub-kicker">Topic collections</span><h1>Find the question before the tool.</h1>
 <p class="pub-intro">These collections link the resources already published. Start with preservation and evidence quality, then choose a platform or an interpretation problem. For tool, filesystem and artifact combinations, use the <a href="/writing/matrix/">reference matrix</a>.</p>
@@ -25,6 +25,10 @@ content_sha256: 1a011d47d1958d7ae1a41e76cc8d06b0126ea63b54c9ab781396db05d7187ca0
   <section class="pub-panel"><h2>Timeline interpretation</h2><p>Preserve raw time values, document offsets and precision, and keep uncertainty visible when records are normalized and sorted.</p><a href="#timestamps">Timestamp collection</a></section>
   <section class="pub-panel"><h2>Artifact, cloud and AI lifecycle evidence</h2><p>Compare preservation scope, independent observations and evidence quality across platform and AI lifecycle records.</p><a href="/learn/#artifact-cloud-lifecycle">Open the new learning path</a></section>
   <section class="pub-panel"><h2>File identity and database recovery paths</h2><p>Distinguish NTFS reference generations from path names and backup sets from recovered database state.</p><a href="/writing/ntfs-mft-reference-sequence-evidence/">NTFS MFT identity</a> · <a href="/writing/sql-server-backup-header-restore-evidence/">SQL Server backup evidence</a></section>
+  <section class="pub-panel"><h2>Unix, Linux and macOS storage records</h2><p><a href="/writing/xfs-allocation-groups-external-log-evidence/">XFS forensics</a> · <a href="/writing/btrfs-subvolume-snapshot-lineage-evidence/">Btrfs snapshot evidence</a></p><p><a href="/learn/#unix-filesystems">Explore all 6 references in this learning path</a></p></section>
+  <section class="pub-panel"><h2>Windows artifact and enterprise service evidence</h2><p><a href="/writing/ntfs-usn-journal-continuity-evidence/">NTFS USN change journal evidence</a> · <a href="/writing/windows-prefetch-execution-evidence-limits/">Windows Prefetch evidence</a></p><p><a href="/learn/#windows-artifacts">Explore all 6 references in this learning path</a></p></section>
+  <section class="pub-panel"><h2>Cloud, containers and network evidence</h2><p><a href="/writing/kubernetes-audit-event-stage-evidence/">Kubernetes audit event evidence</a> · <a href="/writing/oci-image-digest-provenance-graph-evidence/">Container image evidence</a></p><p><a href="/learn/#cloud-network">Explore all 7 references in this learning path</a></p></section>
+  <section class="pub-panel"><h2>Package integrity, mobile and storage review</h2><p><a href="/writing/sha256-file-manifest-verification/">Verify a forensic file package with SHA-256 and an independent membership manifest</a> · <a href="/writing/email-mime-attachment-integrity/">Email MIME evidence</a></p><p><a href="/learn/#package-mobile-storage">Explore all 5 references in this learning path</a></p></section>
   <section class="pub-panel"><h2>Learn through a bounded exercise</h2><p>Work from supplied synthetic fixtures or an approved local lab. Each path names prerequisites, an output and checks for completion.</p><a href="/learn/">Choose a learning path</a></section>
 </div>
 {% capture topic_names %}{% for post in site.posts %}{% for topic in post.topics %}{{ topic }}|||{% endfor %}{% endfor %}{% endcapture %}

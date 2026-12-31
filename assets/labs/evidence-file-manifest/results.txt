@@ -1,0 +1,9 @@
+PASS match: match
+PASS same-size-change: digest:one.txt
+PASS new-line: length:one.txt, digest:one.txt
+PASS missing-empty: missing:empty.txt
+PASS unexpected: extra:report.txt
+PASS renamed: missing:one.txt, extra:renamed.txt
+PASS both-missing: missing:empty.txt, missing:one.txt
+PASS nonempty-empty: length:empty.txt, digest:empty.txt
+8/8 known answers; Python 3.12.16

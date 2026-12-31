@@ -79,7 +79,7 @@ for path,doc in parsed.items():
         if u.path in ['/writing/','/writing/matrix/'] and u.fragment and '=' in u.fragment:
             state=dict(urllib.parse.parse_qsl(u.fragment))
             for field,value in state.items():
-                check(field in ['q','sort','page','topics','tools','platforms','level','content_type','artifact_types','filesystems','methods','use_cases'],f'{relative}: unknown search-state field {field}')
+                check(field in ['q','sort','page','topics','tools','platforms','level','content_type','artifact_types','filesystems','methods','use_cases','format'],f'{relative}: unknown search-state field {field}')
                 if field not in ['q','sort','page']:
                     check(any(value in (r.get(field) if isinstance(r.get(field),list) else [r.get(field)]) for r in catalog),f'{relative}: unknown search-state value {raw}')
             continue

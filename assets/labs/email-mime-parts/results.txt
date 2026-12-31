@@ -1,0 +1,12 @@
+PASS leaf count
+PASS MIME order
+PASS decoded known digest
+PASS folded encoding raw bytes differ
+PASS folded encoding same decoded bytes
+PASS renamed attachment raw bytes differ
+PASS renamed attachment same decoded bytes
+PASS renamed attachment filename differs
+PASS changed payload
+PASS reused message id
+PASS no defects in original
+11/11 known answers; Python 3.12.16
