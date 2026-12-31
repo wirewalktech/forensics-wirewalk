@@ -85,3 +85,6 @@
 @media(max-width:760px){.pub-heading{grid-template-columns:minmax(0,1fr);gap:8px}.pub-heading .lede{margin-top:0}.pub-card{grid-template-columns:minmax(0,1fr);gap:12px}.pub-card-meta{text-align:left;display:flex;gap:8px 14px;flex-wrap:wrap}.pub-controls{grid-template-columns:repeat(2,minmax(0,1fr))}.pub-grid{grid-template-columns:minmax(0,1fr)}.pub-panel{padding:18px}.pub-prose{font-size:17px}}
 @media(max-width:460px){.pub-controls{grid-template-columns:minmax(0,1fr)}.pub-toc nav{columns:1}.publication h1{font-size:31px}.pub-prose pre{padding:14px}.pub-byline{gap:8px 12px}}
 @media print{.pub-nav,.pub-panel.search-panel,.pub-toc,.pub-code-tools,.pub-pagination{display:none!important}.pub-article-body{display:block}.pub-prose{max-width:none;font-size:10.5pt}.pub-prose pre{background:#fff;color:#000;white-space:pre-wrap}.pub-prose pre code{white-space:pre-wrap}.pub-prose a[href^="http"]::after{content:" <" attr(href) ">";font-size:8pt;overflow-wrap:anywhere}.pub-figure{break-inside:avoid}}
+
+/* Long version identifiers in editorial validation metadata must wrap on narrow screens. */
+.pub-validation{overflow-wrap:anywhere}

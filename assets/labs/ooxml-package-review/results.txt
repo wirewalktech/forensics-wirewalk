@@ -1,0 +1,8 @@
+PASS: same main story in A and B
+PASS: header story changed
+PASS: only header member digest changed
+PASS: whole archive digest changed with different header
+PASS: all member digests equal after ZIP metadata change
+PASS: whole archive digest changed with ZIP metadata
+PASS: all ZIP CRC checks passed
+7/7 known-answer checks passed

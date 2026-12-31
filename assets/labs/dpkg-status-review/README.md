@@ -1,0 +1,3 @@
+# Synthetic dpkg status database inspection
+
+The fixture has three fictional package paragraphs, not executable packages. Place status-fixture.txt and review.sh in the same empty unprivileged training folder; run `sh review.sh` with an installed dpkg-query binary. It creates a fresh temporary admin directory, copies only the fixture, queries that directory explicitly, sorts the results, removes the temporary directory, and never installs or executes a package. No root privileges are needed. Expected output in results.txt was captured on dpkg-query 1.22.22 (amd64) and independently repeated. Do not replace the fixture with live, client or unknown data.

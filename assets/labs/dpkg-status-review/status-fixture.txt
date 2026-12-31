@@ -1,0 +1,30 @@
+Package: training-alpha
+Status: install ok installed
+Priority: optional
+Section: misc
+Installed-Size: 1
+Maintainer: Training <training@example.invalid>
+Architecture: amd64
+Version: 1.2-3
+Description: Synthetic installed status record
+
+Package: training-beta
+Status: deinstall ok config-files
+Priority: optional
+Section: misc
+Installed-Size: 1
+Maintainer: Training <training@example.invalid>
+Architecture: all
+Version: 2.0-1
+Description: Synthetic retained config status record
+
+Package: training-gamma
+Status: install ok unpacked
+Priority: optional
+Section: misc
+Installed-Size: 1
+Maintainer: Training <training@example.invalid>
+Architecture: amd64
+Version: 3.1-4
+Description: Synthetic unpacked status record
+

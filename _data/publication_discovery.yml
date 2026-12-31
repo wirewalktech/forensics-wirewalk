@@ -1,9 +1,9 @@
 # These selections link only to published material. Expand when a distinct,
 # reviewed resource offers a useful next step; do not manufacture topic pages.
 home_articles:
-  - nist-cryptographic-transition-archival-evidence
-  - osquery-snapshot-differential-result-coverage
-  - xfs-allocation-groups-external-log-evidence
+  - velociraptor-flow-artifact-scope-evidence
+  - forensic-finding-reproduction-record
+  - debian-dpkg-status-history-evidence
   - macos-fsevents-event-stream-identity-and-gaps
   - kubernetes-audit-event-stage-evidence
   - azure-activity-resource-log-evidence-coverage
@@ -40,6 +40,8 @@ practice_reading:
     - build-an-evidence-preservation-record
     - email-mime-attachment-integrity
     - sha256-file-manifest-verification
+    - ooxml-package-story-provenance
+    - federal-rule-902-electronic-authentication-evidence
   "/specimen-report/":
     - build-an-evidence-preservation-record
     - normalize-timestamps-without-inventing-a-timeline
