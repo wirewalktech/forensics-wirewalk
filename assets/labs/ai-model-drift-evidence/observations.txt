@@ -1,0 +1,13 @@
+M01: no threshold crossing in supplied counts
+M02: pooled shift; cohort mix review needed
+M03: within-cohort review needed
+M04: capture coverage insufficient
+M05: label coverage insufficient
+M06: measurement contract changed
+M07: release changed
+M08: artifact identity unresolved
+M09: cohort scope changed
+M10: invalid counts
+M11: insufficient cohort size
+M12: within-cohort review needed
+12/12 known-answer checks passed

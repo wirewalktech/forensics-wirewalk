@@ -1,0 +1,12 @@
+CPython 3.12.16
+Synthetic PNG SHA-256: f4f1ab472e317d60bddd1a6808cc5a83087b87a244a547813e65838ff624a65b
+PASS types preserve file sequence
+PASS all original chunk CRCs match
+PASS two same-key text chunks
+PASS dict collapses same-key items
+PASS classroom damage caught by CRC
+PASS file bytes changed
+PASS truncated final chunk rejected
+PASS missing IEND rejected
+PASS trailing data distinguished
+9/9 known-answer checks passed

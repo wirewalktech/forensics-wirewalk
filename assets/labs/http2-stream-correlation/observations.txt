@@ -1,0 +1,16 @@
+Python 3.12.16
+identity: same-scoped-stream
+reconnect: unlinked
+multiplex: unlinked
+same-number-other-leg: unlinked
+explicit-hop-map: documented-cross-leg-link
+different-front-stream: unlinked
+goaway-above: outside-peer-processing-bound
+goaway-at: possibly-processed
+goaway-below: possibly-processed
+goaway-other-connection: unrelated-signal
+refused-exact: refused-before-application-processing
+refused-other-stream: unrelated-signal
+generic-reset: processing-unresolved
+unobserved-goaway: processing-unresolved
+PASS 14/14 closed synthetic cases

@@ -1,0 +1,7 @@
+# Closed HTTP/2 identity and processing-bound worksheet
+
+The abstract keys, mapping and signal records in this exercise are entirely invented. They describe predetermined observations, not serialized HTTP/2 frames, network traffic or a protocol implementation. It tests case classification only; there is no live traffic, packet processing, access to any file or network service, or claim about real applications.
+
+Save this README, `lab.py`, `observations.txt` and `SHA256SUMS` in a disposable local teaching directory. Review the script, then verify the exact files against the manifest using an independent local hashing utility. Run `python3 -I lab.py` twice; compare each transcript against the recorded version after accounting for a different local Python version. No inputs, credentials, connection attempts, traffic generation or dependencies are needed. Delete this disposable directory to remove the teaching material.
+
+The 14 assertions are deliberately narrow: equality of complete invented stream keys, documented link presence, and interpretation of assumed authentic, correctly bound peer signals under RFC 9113 sections 5.1.1, 6.8 and 8.7. The recorded output demonstrates those abstract case assertions, not an HTTP/2 decoder, proxy implementation, logging coverage, transaction outcome, network measurement or independent cryptographic verification. A real investigation requires authorized evidence and implementation-specific provenance.

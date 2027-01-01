@@ -1,0 +1,67 @@
+WIREWALK FORENSICS — SYNTHETIC LAB REPEAT REVIEW RECORD v1.0
+This blank worksheet is for offline educational fixtures only. Do not enter
+client details, private identifiers, incident evidence or credentials. Do not
+submit it to a public service. No engagement or evidence-acquisition authority
+is implied. Complete a separate record for each run, including failed runs.
+
+1. REPEAT TARGET
+Article canonical URL:
+Article revision/date:
+Lab or exercise ID:
+Question being tested (one narrow claim):
+Reason for repeat (training, method check, published result comparison):
+Scope / explicitly untested systems or claims:
+
+2. PRE-EXECUTION INPUT AND ENVIRONMENT
+Reviewer-local label (nonidentifying):
+Date/time with timezone:
+Isolated environment type:
+OS/runtime/tool and actual versions:
+Script filename/version, if applicable:
+Source fixture identity (synthetic only):
+File name / supplied digest / independently computed digest / match as observed:
+[Repeat for each file. If inline fixture, identify article revision and exact
+ copied text or hash. If no supplied reference digest, mark unavailable.]
+Dependency versions and setup:
+Network required? (For closed fixtures, none.)
+Known limitations / authorization boundary:
+Before-execution gate: PASS / STOP / NOT APPLICABLE; reason:
+
+3. PREDECLARED EXPECTATIONS
+Case ID | input identity | expected observation | rationale
+[Include at least one valid positive control and one negative or incomplete
+ control if the procedure supports them. Define disagreement before running.]
+
+4. RUN RECORD
+Run ID and time:
+Exact command:
+Actual process exit status:
+Preserved stdout/stderr filenames and digests:
+Input digest after run (if applicable):
+Output artifact names and digests:
+Unexpected warnings / skipped steps:
+Case ID | observed result | matches expected? | reason/evidence reference
+[Retain every mismatch and skipped case, even if the exit code is zero.]
+
+5. REPEAT COMPARISON
+Published output source/revision:
+Second process command and environment:
+Actual comparison method (byte-for-byte, semantic with declared fields, other):
+Identical? If not, record exact difference and do not silently normalize it:
+Result of controls:
+Count expected / checked / passed / failed / skipped:
+Was output interpreted rather than measured? Where?
+Conclusion supported by this limited run:
+Conclusion NOT supported (e.g. native vendor implementation, full format,
+ security performance, actual incident, person attribution):
+
+6. DISPOSITION
+Repeat outcome: reproduced / disagreement / incomplete / not executed
+Reason and next action:
+Reference to locally retained logs/fixtures (not sensitive data):
+Separate follow-up run ID, if any:
+Peer review status (unreviewed / reviewed; do not assert independence otherwise):
+
+Use alongside https://forensics.wirewalk.com/writing/laboratory/ and
+https://forensics.wirewalk.com/writing/forensic-finding-reproduction-record/.
+This template is a teaching aid, not a certification or a case report.

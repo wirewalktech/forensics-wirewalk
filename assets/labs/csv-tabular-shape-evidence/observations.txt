@@ -1,0 +1,15 @@
+CPython 3.12.16
+PASS regular: ok
+PASS duplicate_header: duplicate_header
+PASS extra_cell: row_width
+PASS missing_cell: row_width
+PASS explicit_empty: ok
+PASS quoted_comma: ok
+PASS quoted_newline: ok
+PASS empty_header: empty_header
+PASS duplicate mapping retains one color
+PASS extra cell has None key
+PASS missing cell is None
+PASS explicit empty is empty string
+PASS multiline cell preserved
+13/13 known-answer checks passed

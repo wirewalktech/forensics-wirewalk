@@ -6,11 +6,11 @@ description: Find downloadable controlled forensic exercises with actual executi
 permalink: /writing/laboratory/
 editorial: true
 doc_id: WW-F-PUB-007
-version: '1.0'
+version: '1.1'
 issued: '2027-01-01'
 revised: '2027-01-01'
 last_modified_at: '2027-01-01'
-content_sha256: 53931508044990c0a31de4fe6ba5abce8d07511eafa30fd6b342c7628d84733a
+content_sha256: 7e853423bc91df8cdb9f9f59a96512b291cd72c06c73460c83195dc1ea1ab257
 ---
 <span class="pub-kicker">Research laboratory</span>
 <h1>Digital forensics research laboratory</h1>
@@ -36,4 +36,4 @@ content_sha256: 53931508044990c0a31de4fe6ba5abce8d07511eafa30fd6b342c7628d84733a
 <li><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p><b>Version scope:</b> {{ post.version_scope | escape }}</p><p><b>Recorded execution:</b> {{ post.execution_status | escape }}</p></li>
 {% endunless %}{% endif %}{% endfor %}
 </ul></section>
-<section class="pub-topic"><h2>Review record for every repeat</h2><ol><li>Record the canonical article and revision, fixture and code filenames, local environment and actual tool version.</li><li>Record the question, predeclared expected observations, negative or incomplete inputs and the command executed.</li><li>Preserve stdout and error results, including failed or skipped checks. Compare the original fixture digest before and after the experiment where supported.</li><li>Distinguish fixture behavior, native implementation behavior and untested production assumptions. Keep a new run separate from the original published run.</li></ol><p>Continue through the <a href="/learn/">learning paths</a> or inspect the <a href="/writing/editorial-method/">editorial method</a> for how source and execution status are presented.</p></section>
+<section class="pub-topic"><h2>Review record for every repeat</h2><p>Download the <a href="/assets/labs/repeat-review-record/repeat-review-record.txt" download>offline synthetic lab repeat-review record (TXT)</a>. It separates predeclared expectations, input identity, exact execution and output, comparison method, negative controls, and disposition. Complete a separate copy for each run; leave failures, skipped tests and unknowns visible. It is a teaching aid for the published classroom fixtures, not a case intake form or certification. No information is transmitted by the worksheet.</p><ol><li>Record the canonical article and revision, fixture and code filenames, local environment and actual tool version.</li><li>Record the question, predeclared expected observations, negative or incomplete inputs and the command executed.</li><li>Preserve stdout and error results, including failed or skipped checks. Compare the original fixture digest before and after the experiment where supported.</li><li>Distinguish fixture behavior, native implementation behavior and untested production assumptions. Keep a new run separate from the original published run.</li></ol><p>Continue through the <a href="/learn/">learning paths</a> or inspect the <a href="/writing/editorial-method/">editorial method</a> for how source and execution status are presented.</p></section>

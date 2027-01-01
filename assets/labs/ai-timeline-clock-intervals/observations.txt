@@ -1,0 +1,13 @@
+T01: A strictly earlier
+T02: B strictly earlier
+T03: order unresolved
+T04: order unresolved
+T05: order unresolved
+T06: unbounded
+T07: invalid interval
+T08: unreconciled reference
+T09: incomparable time roles
+T10: order unresolved
+T11: A strictly earlier
+T12: unbounded
+12/12 known-answer checks passed

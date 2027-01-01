@@ -1,0 +1,9 @@
+A: length-consistent start_bytes=4096 length_bytes=20480
+B: short-copy start_bytes=32768 length_bytes=163840
+C: length-consistent start_bytes=32768 length_bytes=163840
+D: out-of-range start_bytes=1024000 length_bytes=51200
+E: wrong-parent start_bytes=None length_bytes=None
+F: invalid-metadata start_bytes=None length_bytes=None
+G: length-mismatch start_bytes=4096 length_bytes=20480
+H: length-consistent start_bytes=1044480 length_bytes=4096
+8/8 invented provider coverage cases match
