@@ -1,0 +1,12 @@
+all: all-reported-success
+middle: failure-prefix
+first: failure-prefix
+truncated: incomplete
+unpaired: unpaired
+short-ok: inconsistent
+wrong-order: inconsistent
+after-failure: inconsistent
+wrong-terminal: inconsistent
+minor-mismatch: pre-evaluation-rejection
+repeat-name: failure-prefix
+PASS 11 known-answer checks

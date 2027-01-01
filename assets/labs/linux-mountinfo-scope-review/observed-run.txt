@@ -1,0 +1,12 @@
+missing parent row retained: PASS
+mount root and target distinct: PASS
+optional fields variable: PASS
+filesystem and source retained: PASS
+device does not identify mount: PASS
+local overmount candidate: PASS
+whole-snapshot scope needed: PASS
+per-mount and super options distinct: PASS
+raw escaping retained: PASS
+no separator: rejected
+truncated suffix: rejected
+PASS 11 closed checks

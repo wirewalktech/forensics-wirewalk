@@ -1,0 +1,10 @@
+A (2, 1, 2, 0) 2/5 4/5 3/5
+B (3, 2, 0, 0) 3/5 3/5 1
+short (1, 0, 1, 3) 1/5 2/5 1/5
+empty (0, 0, 0, 5) 0 0 0
+unknown (0, 0, 5, 0) 0 1 0
+beyond-cutoff (2, 1, 2, 0) 2/5 4/5 3/5
+duplicate rejected
+zero-cutoff rejected
+invalid-label rejected
+PASS 9 closed ranked-list checks; no search engine

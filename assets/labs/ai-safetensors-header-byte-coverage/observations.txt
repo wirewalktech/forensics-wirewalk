@@ -1,0 +1,14 @@
+contiguous bounded-coverage
+empty-tensor bounded-coverage
+metadata-strings bounded-coverage
+short short-prefix
+header-extends-file header-length
+short-data offset-range
+size size-mismatch
+gap gap-or-overlap
+overlap gap-or-overlap
+tail unindexed-tail
+duplicate duplicate-key
+metadata-object metadata-value
+non-profile unsupported-profile
+PASS 13 closed inert-byte cases; no model loader

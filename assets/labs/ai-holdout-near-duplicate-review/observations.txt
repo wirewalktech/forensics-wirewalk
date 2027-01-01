@@ -1,0 +1,11 @@
+byte-equal True 1 review
+case-space False 1 review
+different-order False 1 review
+message-change False 1/2 not-flagged
+boilerplate False 3/5 review
+unicode False 1 review
+different False 0 not-flagged
+blank False None unscored
+repeated False 1 review
+chain 2/3 2/3 1/3
+PASS 10 closed pair/chain checks; no real corpus

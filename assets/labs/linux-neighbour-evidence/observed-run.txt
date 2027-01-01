@@ -1,0 +1,16 @@
+reachable: reported-valid-reachability-period
+stale: binding-freshness-uncertain
+delay: validation-deferred
+probe: validation-in-progress
+incomplete: resolution-incomplete
+failed: validation-failed-not-global-absence
+permanent: administrative-lifetime
+noarp: valid-without-validation-attempt
+none: pseudo-state
+unknown: unknown-state
+same: same-reported-binding
+different: different-reported-binding
+foreign-scope: unresolved-comparison
+unknown-order: unresolved-comparison
+missing-binding: binding-unresolved
+PASS 15 known-answer checks

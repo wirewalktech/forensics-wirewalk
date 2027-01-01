@@ -1,0 +1,18 @@
+Python 3.12.16 pypdf 6.21.4
+0 | 1 | i | 300
+1 | 2 | ii | 301
+2 | 3 | Exhibit-1 | 302
+3 | 4 | Appendix | 303
+4 | 5 | Exhibit-1 | 304
+PASS five indexed records
+PASS zero-based indexes
+PASS one-based positions
+PASS explicit mixed label ranges
+PASS ambiguous label
+PASS absent label
+PASS distinct page markers
+PASS fallback decimal numbering
+PASS same physical marker sequence
+PASS different document hashes
+PASS same-byte reread stable
+11/11 passed

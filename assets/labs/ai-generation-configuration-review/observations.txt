@@ -1,0 +1,10 @@
+untouched agrees-single-path-requested
+sample-override agrees-sampling-requested
+beam-override agrees-beam-requested
+override-missing effective-config-discrepancy
+beam-stale effective-config-discrepancy
+no-receipt effective-config-unobserved
+receipt-partial effective-config-incomplete
+token-type effective-config-discrepancy
+extra-key effective-config-incomplete
+PASS 9 fictional receipts; no Transformers execution

@@ -1,0 +1,11 @@
+threshold80 (4, 3, 2, 2)
+threshold95 (2, 1, 4, 2)
+threshold100 (0, 0, 6, 2)
+threshold0 (6, 4, 0, 2)
+coverage80 1/2
+accuracy80 3/4
+coverage95 1/4
+accuracy95 1/2
+scored-word-count 1
+high-score-wrong True
+PASS 10 fictional word-row cases; no OCR engine

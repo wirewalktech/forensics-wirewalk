@@ -1,0 +1,15 @@
+advance: reported-advance
+same: equal-position
+regression: reported-regression
+low-part-rollover: reported-advance
+different-scope: unresolved-scope
+uncertain-order: unresolved-scope
+physical: not-applicable
+missing: unresolved-position
+overflow: unresolved-position
+reserved: claimed-retained
+extended: claimed-retained-above-threshold
+unreserved: required-wal-not-retained-by-slot
+lost: reported-unusable
+unknown-retention: unresolved-retention
+PASS 14 known-answer checks

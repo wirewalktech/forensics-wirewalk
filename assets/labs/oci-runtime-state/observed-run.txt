@@ -1,0 +1,13 @@
+creating: creation-in-progress
+created: created-program-not-yet-executed
+running: program-executed-not-exited
+stopped: exit-reported-cause-unresolved
+created-missing-pid: linux-process-field-unqualified
+running-invalid-pid: linux-process-field-unqualified
+vendor-status: implementation-status-unresolved
+unresolved-instance: unresolved-instance
+create-bound: create-bound-configuration
+later-config: observed-bytes-only
+missing-digest: configuration-unresolved
+other-instance: configuration-unresolved
+PASS 12 known-answer checks

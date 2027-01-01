@@ -1,0 +1,14 @@
+grant-request: request-not-grant
+grant: grant-reported-success
+loss: loss-not-close
+reconnect: reconnect-reported-success
+reconnect-error: reconnect-reported-error
+unmatched: unresolved-pair
+scope-conflict: unresolved-scope
+close-no-flag: close-attributes-unqualified
+close-with-flag: close-attributes-qualified
+close-flag-missing: close-attribute-flag-unobserved
+close-no-result: unresolved-pair
+close-error: close-reported-error
+unknown-status: unresolved-response
+PASS 13 known-answer checks

@@ -1,0 +1,9 @@
+same object: same-identity-candidate
+separate clone object: equal-bytes-and-shared-token-in-model
+private changes: different-logical-bytes
+independent equal copy: equal-bytes-no-shared-token-established
+other volume token collision: equal-bytes-no-shared-token-established
+no backing observation: equal-bytes-no-shared-token-established
+equal digest for three different objects: PASS
+changed logical bytes differ in digest: PASS
+PASS 8 closed checks

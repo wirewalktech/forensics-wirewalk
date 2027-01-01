@@ -1,0 +1,10 @@
+ordinary candidate slots: checksum-unverified, candidates=(3, 14, 500)
+feature absent: not-in-scope, candidates=()
+presence flag absent: not-in-scope, candidates=()
+wrong envelope size: wrong-size, candidates=()
+bad magic: wrong-magic, candidates=()
+outside inode range: out-of-range-inode, candidates=(3, 501)
+duplicate candidate: duplicate-candidate, candidates=(3, 3)
+empty slots: checksum-unverified, candidates=()
+tail token not an inode: checksum-unverified, candidates=(3,)
+PASS 9 closed checks

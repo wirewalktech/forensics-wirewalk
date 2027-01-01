@@ -1,0 +1,13 @@
+file receipt: no-loss-reported-in-scoped-receipt
+event count nonzero: loss-reported
+file buffer loss: loss-reported
+realtime buffer loss: loss-reported
+both modes missing field: missing-or-invalid-counter
+missing event count: missing-or-invalid-counter
+negative count: missing-or-invalid-counter
+wrong type boolean: missing-or-invalid-counter
+unknown mode: unknown-mode
+provider coverage absent: provider-or-window-unproven
+decoder coverage absent: export-coverage-unproven
+realtime receipt: no-loss-reported-in-scoped-receipt
+PASS 12 closed checks
