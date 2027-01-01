@@ -1,0 +1,8 @@
+CPython 3.12.16
+PASS first gzip decodes to independent fixture
+PASS second gzip decodes to independent fixture
+PASS compressed digests differ
+PASS decoded digests agree
+PASS inventory identifies one missing member
+PASS current and newest archive have exactly three teaching lines
+6/6 closed synthetic known-answer checks passed

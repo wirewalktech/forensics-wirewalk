@@ -1,8 +1,8 @@
 # These selections link only to published material. Expand when a distinct,
 # reviewed resource offers a useful next step; do not manufacture topic pages.
 home_articles:
-  - velociraptor-flow-artifact-scope-evidence
-  - forensic-finding-reproduction-record
+  - windows-event-bookmark-retention-evidence
+  - gpt-header-array-crc-evidence
   - debian-dpkg-status-history-evidence
   - macos-fsevents-event-stream-identity-and-gaps
   - kubernetes-audit-event-stage-evidence

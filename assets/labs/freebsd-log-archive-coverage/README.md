@@ -1,0 +1,2 @@
+# Synthetic log archive boundary
+Review and run `python3 review.py` in a disposable local directory with Python 3.12 or compatible. The program generates small invented gzip byte objects entirely in memory, and compares them with a stipulated membership list and plain text. It reads no supplied files, does not operate syslogd or newsyslog, writes no archive and does not accept paths or real log records. The expected manifest is an instructor's fictional assumption, not a real retention policy. The repeated local process output matched results.txt byte-for-byte.

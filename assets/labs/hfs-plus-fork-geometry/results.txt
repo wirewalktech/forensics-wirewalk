@@ -1,0 +1,10 @@
+CPython 3.12.16
+PASS catalog-only: insufficient-mapped-capacity | capacity=32768
+PASS matching-overflow: sufficient-mapped-capacity | capacity=36864
+PASS wrong-fork: unresolved-overflow-key | capacity=None
+PASS wrong-file: unresolved-overflow-key | capacity=None
+PASS wrong-fork-offset: unresolved-overflow-key | capacity=None
+PASS outside-volume: invalid-volume-bound | capacity=None
+PASS physical-overlap: overlapping-physical-extents | capacity=None
+PASS final-block logical byte count: 232
+8/8 closed synthetic known-answer checks passed

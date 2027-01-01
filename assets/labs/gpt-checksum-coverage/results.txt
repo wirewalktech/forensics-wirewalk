@@ -1,0 +1,9 @@
+Python 3.12.16
+PASS: original header CRC matches
+PASS: original entry-array CRC matches
+PASS: bit change inside header coverage changes result
+PASS: bit change outside 92-byte header coverage does not change header CRC result
+PASS: bit change in entry array fails array CRC while header remains unchanged
+PASS: truncated array rejected before checksum comparison
+PASS: correct CRC does not certify entire containing logical block
+7/7 known-answer checks passed

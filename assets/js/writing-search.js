@@ -54,7 +54,9 @@
   function render(save=true) {
     const terms=query.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
     const matches=records.filter(r=>terms.every(t=>r.searchText.includes(t))&&filters.every(s=>!s.value||values(r[s.dataset.field]).includes(s.value)));
-    matches.sort(sort.value==='title'?(a,b)=>a.title.localeCompare(b.title):(a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title));
+    // Jekyll emits the catalog in actual publication-time order. Stable date-only
+    // sorting keeps its order among same-day articles, including later releases.
+    matches.sort(sort.value==='title'?(a,b)=>a.title.localeCompare(b.title):(a,b)=>b.date.localeCompare(a.date));
     const pages=Math.max(1,Math.ceil(matches.length/pageSize));page=Math.min(page,pages);
     const start=(page-1)*pageSize, shown=matches.slice(start,start+pageSize);
     const fragment=document.createDocumentFragment();

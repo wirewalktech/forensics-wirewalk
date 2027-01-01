@@ -1,0 +1,12 @@
+Python 3.12.16
+1 report.txt header-offset=0 sha256=b640e840b19d378660b32fb51ae18d67dccb4a8596a29e7bd72c1b2ae5928f41
+2 notes.txt header-offset=1024 sha256=389ed6887e49a315f706f6c2b931b1dcf0d797c91437124f32eb98555c669758
+3 report.txt header-offset=2048 sha256=480c2336b410f1ad5f8bf1b28944490255804b65350c527787e74ebdd511e3a4
+PASS: three member records in archive order
+PASS: two distinct report records retain different bytes
+PASS: header offsets locate three distinct records
+PASS: name lookup selects final report in archive A
+PASS: reversing report order changes name-selected bytes
+PASS: member name and byte multiset unchanged by order reversal
+PASS: whole archive SHA-256 differs
+7/7 known-answer checks passed

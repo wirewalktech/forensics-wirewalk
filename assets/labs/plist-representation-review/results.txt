@@ -1,0 +1,7 @@
+CPython 3.12.16
+PASS XML round trip
+PASS binary round trip
+PASS semantic equality across encodings
+PASS byte digests differ across encodings
+PASS same label does not imply same parsed content
+5/5 closed synthetic known-answer checks passed

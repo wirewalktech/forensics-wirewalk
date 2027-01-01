@@ -1,0 +1,3 @@
+# GPT checksum scope
+
+Run `python3 review.py` in an isolated local training directory with Python 3.12. The script processes only two byte arrays created in memory and their controlled derivatives. It accepts no path, does not construct a real disk image or a usable partition table, does not read any device, and writes no files. The preserved actual transcript is `results.txt`; two executions were identical. The exercise tests exactly 92 header bytes and 16,384 entry-array bytes, not a general-purpose GPT parser, disk verification tool, recovery method or secure checksum design. See the companion article at https://forensics.wirewalk.com/writing/gpt-header-array-crc-evidence/.
