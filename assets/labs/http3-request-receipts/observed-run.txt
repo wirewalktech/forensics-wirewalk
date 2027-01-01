@@ -1,0 +1,17 @@
+rejection: server-rejection-reported
+rejection-and-processing: contradictory-rejection
+rejection-and-response: contradictory-rejection
+rejection-unlinked-commit: rejection-unlinked-commit
+client-cancel: cancelled-effect-unverified
+server-cancel: cancelled-effect-unverified
+complete-response: response-observed-effect-unverified
+complete-then-cancel: response-observed-effect-unverified
+linked-commit: linked-commit-receipt
+unlinked-commit: unlinked-commit-receipt
+cancel-with-commit: linked-commit-receipt
+processing: processing-observed-effect-unverified
+unknown-source: request-scope-unverified
+nonrequest-stream: request-scope-unverified
+no-receipt: insufficient-receipts
+equal stream number, different connection: distinct keys
+PASS 16 known-answer checks

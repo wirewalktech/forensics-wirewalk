@@ -1,0 +1,15 @@
+regular: new-follows-old
+reverse: new-precedes-old
+same: equal
+rollover: new-follows-old
+rollover-distance: new-follows-old
+rollover-reverse: new-precedes-old
+half-space: undefined-half-space
+half-space-reverse: undefined-half-space
+just-below-half: new-follows-old
+just-above-half: new-precedes-old
+out-of-range: invalid
+negative: invalid
+text: invalid
+arbitrary-three-value cycle: observed
+PASS 14 known-answer checks

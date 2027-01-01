@@ -1,0 +1,9 @@
+PASS full/debug note equality
+PASS full/stripped note equality
+PASS full/linked note equality
+PASS full/debug SHA-256 difference
+PASS full/stripped SHA-256 difference
+PASS stripped/linked SHA-256 difference
+PASS all four stream digests distinct
+PASS debug-link section in linked ELF
+8 known-answer checks; four generated ELF files inspected, none executed

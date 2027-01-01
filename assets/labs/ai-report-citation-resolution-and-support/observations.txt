@@ -1,0 +1,13 @@
+Python 3.12.16
+as-recorded resolved-only
+stale-version digest-mismatch
+unavailable-version source-version-absent
+missing-source source-version-absent
+locator-absent locator-absent
+wrong-locator digest-mismatch
+altered-quotation quotation-mismatch
+incorrect-digest digest-mismatch
+matching-secondary-words resolved-only
+claim 'Opening recorded in reviewed row.' resolved-only
+claim 'No writes happened on any device all day.' resolved-only
+PASS 11 synthetic resolution checks; no semantic judgments

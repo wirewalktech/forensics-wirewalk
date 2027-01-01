@@ -1,0 +1,11 @@
+Python 3.12.16
+threshold 1/2 positive when p >= threshold
+A score 1/5 n 5 positives 1 observed 1/5
+A score 4/5 n 5 positives 4 observed 4/5
+A Brier 4/25
+A TP FP FN TN (4, 1, 1, 4)
+B score 1/5 n 5 positives 2 observed 2/5
+B score 4/5 n 5 positives 2 observed 2/5
+B Brier 17/50
+B TP FP FN TN (2, 3, 2, 3)
+PASS 8 synthetic probability worksheet checks

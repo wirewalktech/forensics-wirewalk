@@ -1,0 +1,15 @@
+ordinary: admitted-minimum-is-unique (5 octets)
+unchanged: admitted-minimum-is-unique (0 octets)
+one-wrap: admitted-minimum-is-unique (7 octets)
+equal-after-full-wrap-possible: wrap-ambiguous
+multiple-wrap-possible: wrap-ambiguous
+changed-discontinuity: discontinuity
+unproven-continuity: continuity-unverified
+new-epoch: epoch-change
+new-interface: scope-mismatch
+counter-change: scope-mismatch
+bound-too-low: inconsistent-bound
+unordered-polls: invalid-interval
+bad-sample: counter-out-of-range
+64-bit-wrap: admitted-minimum-is-unique (2 octets)
+PASS 14 known-answer checks

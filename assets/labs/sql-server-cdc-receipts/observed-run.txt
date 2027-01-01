@@ -1,0 +1,16 @@
+valid: in-range-all-images
+inclusive-boundaries: in-range-all-images
+empty-valid: in-range-empty
+expired-low: low-end-uncovered
+unprocessed-high: high-end-uncovered
+both-uncovered: both-endpoints-uncovered
+different-instance: wrong-instance
+absent-minimum: bounds-unverified
+zero-minimum: bounds-unverified
+missing-maximum: bounds-unverified
+query-error: query-not-established
+reversed-request: invalid-receipt
+net-change: in-range-net-changes
+after-only: in-range-after-only
+unknown-projection: projection-unverified
+PASS 15 known-answer checks

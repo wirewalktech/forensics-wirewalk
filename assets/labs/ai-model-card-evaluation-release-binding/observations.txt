@@ -1,0 +1,13 @@
+Python 3.12.16
+same-record same-declared-frame
+new-outcome same-declared-frame
+weights-changed different:model
+preprocessor-changed different:preprocess
+runtime-changed different:runtime
+new-split different:split
+metric-changed different:metric
+filtered-population different:population,excluded,denominator
+unbound-card incomplete
+invalid-counts invalid-counts
+zero-denominator invalid-counts
+PASS 11 synthetic release-record checks

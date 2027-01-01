@@ -1,0 +1,10 @@
+PASS match: matches-reference
+PASS difference: differs-from-reference
+PASS missing observation: not-acquired
+PASS reported missing: reported-missing
+PASS denied: denied
+PASS different root same path: not-acquired
+PASS duplicate receipts: ambiguous-receipts
+PASS no reference digest: no-reference-digest
+PASS invalid read receipt: receipt-invalid
+9 known-answer checks; synthetic declarations and offline bytes only

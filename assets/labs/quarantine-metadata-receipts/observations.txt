@@ -1,0 +1,10 @@
+PASS ordinary bytes: equal-scope-bytes
+PASS attribute bytes different: different-scope-bytes
+PASS present empty value: equal-scope-bytes
+PASS empty versus absent: recorded-presence-difference
+PASS denied versus absent: not-comparable
+PASS never requested versus absent: not-comparable
+PASS both absent observations: both-reported-absent
+PASS partial versus complete: not-comparable
+PASS no value for complete receipt: invalid-receipt
+9 known-answer checks; fictional receipts; no macOS or xattr calls

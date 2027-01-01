@@ -1,0 +1,10 @@
+PASS registration only: ('definition-observed', 'unknown', 'no-matching-record', 'output-not-evaluated')
+PASS matching start: ('definition-observed', 'bounded', 'start-record-only', 'output-not-evaluated')
+PASS matching lifecycle not output: ('definition-observed', 'bounded', 'start-and-end-records', 'output-not-evaluated')
+PASS output independently supplied: ('definition-observed', 'bounded', 'start-and-end-records', 'output-receipt')
+PASS other instance not joined: ('definition-observed', 'bounded', 'start-record-only', 'output-not-evaluated')
+PASS other host not joined: ('definition-observed', 'bounded', 'start-record-only', 'output-not-evaluated')
+PASS end without start: ('definition-observed', 'partial', 'end-record-only', 'output-not-evaluated')
+PASS historical observations no definition: ('definition-not-supplied', 'partial', 'start-and-end-records', 'output-not-evaluated')
+PASS output without scheduler receipts: ('definition-not-supplied', 'unknown', 'no-matching-record', 'output-receipt')
+9 known-answer checks; fictional receipts; no Windows calls, registration or execution

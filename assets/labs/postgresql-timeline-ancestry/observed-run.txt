@@ -1,0 +1,19 @@
+root-before-fork: declared-lineage-position
+root-at-fork: different-lineage-position
+child-at-fork: declared-lineage-position
+child-before-fork: different-lineage-position
+middle-lineage: declared-lineage-position
+middle-at-later-fork: different-lineage-position
+grandchild-at-fork: declared-lineage-position
+sibling-after-fork: different-lineage-position
+root-continues-on-sibling: declared-lineage-position
+sibling-lineage: declared-lineage-position
+missing-parent: ancestry-unverified
+nonmonotone-forks: ancestry-unverified
+invalid-parent-order: ancestry-unverified
+split-LSN: 4294967296
+1/100000000: rejected
+-1/2: rejected
+0/: rejected
+0/ZZ: rejected
+PASS 18 known-answer checks
