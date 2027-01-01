@@ -1,0 +1,13 @@
+E01: scoped join; no application outcome inferred
+E02: creation not recovered
+E03: creation not recovered
+E04: identity fields missing
+E05: process fields inconsistent
+E06: time order inconsistent
+E07: time order inconsistent
+E08: conflicting lifecycle records
+E09: scoped join; coverage unresolved
+E10: outside review scope
+E11: outside review scope
+E12: duplicate row identity
+12/12 known-answer checks passed

@@ -1,0 +1,5 @@
+SQLite 3.55.0
+DELETE: settled=absent; active=nonempty; rollback=approved+same-db-hash; commit=released+changed-db-hash
+TRUNCATE: settled=empty; active=nonempty; rollback=approved+same-db-hash; commit=released+changed-db-hash
+PERSIST: settled=nonempty-header-zero; active=nonempty; rollback=approved+same-db-hash; commit=released+changed-db-hash
+PASS 15/15 assertions

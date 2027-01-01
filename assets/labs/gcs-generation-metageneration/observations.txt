@@ -1,0 +1,14 @@
+CPython 3.12.16 | closed invented export records
+PASS 01: same generation + same metadata -> same identity fields
+PASS 02: metadata update preserves data key -> different metadata revisions
+PASS 03: replacement resets metadata revision -> different data generations
+PASS 04: lower generation is still a distinct version -> different data generations
+PASS 05: same numeric fields, different bucket -> different object names or buckets
+PASS 06: same numeric fields, different name -> different object names or buckets
+PASS 07: adjacent large decimal strings remain distinct -> different data generations
+PASS 08: same key but revision changed -> metadata revision mismatch
+PASS 09: same key but state changed -> state observation mismatch
+PASS 10: soft-deleted state not interchangeable with noncurrent -> state observation mismatch
+PASS 11: restore creates new generation in worksheet -> data identity mismatch
+PASS 12: identity and state do not establish byte integrity -> identifier and state agreement; bytes not checked
+12/12 known-answer classifications passed

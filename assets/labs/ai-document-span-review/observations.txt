@@ -1,0 +1,15 @@
+Q01: exact source span; interpretation pending
+Q02: source unresolved
+Q03: outside approved review
+Q04: revision mismatch
+Q05: digest mismatch
+Q06: digest mismatch
+Q07: coordinate unit unsupported
+Q08: range invalid
+Q09: byte range cuts encoded character
+Q10: quotation mismatch
+Q11: quotation mismatch
+Q12: exact source span; interpretation pending
+Q13: range invalid
+Q14: range invalid
+14/14 known-answer checks passed

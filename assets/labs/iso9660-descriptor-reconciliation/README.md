@@ -1,0 +1,3 @@
+# Closed ISO 9660 descriptor-field exercise, v1.0
+
+CPython 3.12.16, standard library only. Run `sha256sum -c SHA256SUMS` before executing `python3 -I lab.py` in a disposable working directory, after inspecting the script. Compare stdout with `observations.txt`. The script creates deliberately incomplete descriptor-shaped byte sequences in memory only, accepts no input files or device paths, has no network access, and writes nothing. It is not an ISO image generator, parser or conformance checker. There are no real optical media, images, boot records, directories, files, additional sessions, error correction, Rock Ridge, Joliet or UDF tests. See the linked article for limitations and ECMA-119 reference.

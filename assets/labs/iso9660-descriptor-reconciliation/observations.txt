@@ -1,0 +1,14 @@
+Closed descriptor fragment exercise; no image mounted
+base sha256=a26dff5d36efdcac32285db5573ac1423f6dd6901a62e1da2ed7e92edde5507a
+PASS equal declared extent specimen: selected-fields-agree
+PASS 32-bit second copy disagrees: both-order-disagreement
+PASS 16-bit second copy disagrees: both-order-disagreement
+PASS alternate unit, equal byte extent: selected-fields-agree
+PASS zero count: unsupported-dimension
+PASS declared extent longer: declared-volume-exceeds-specimen
+PASS declared extent shorter: specimen-extends-beyond-declared-volume
+PASS primary magic changed: primary-not-at-fixture-offset
+PASS primary sector truncated: descriptor-sector-truncated
+PASS terminator sector truncated: terminator-sector-truncated
+PASS terminator magic missing: fixture-terminator-missing
+11/11 known-answer checks passed
