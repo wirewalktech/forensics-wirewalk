@@ -1,0 +1,21 @@
+$ python3 review_graph.py > /tmp/wirewalk-graph-run1.txt
+$ cat /tmp/wirewalk-graph-run1.txt
+complete: Catalog=eligible, Database=eligible, Identity=eligible, Orders=eligible
+missing-catalog: Catalog=local-evidence-missing, Database=dependency-hold, Identity=eligible, Orders=dependency-hold
+database-failed: Catalog=eligible, Database=local-failure, Identity=eligible, Orders=dependency-hold
+unknown-identity: Catalog=eligible, Database=dependency-hold, Identity=local-evidence-missing, Orders=dependency-hold
+invented-service: graph=unknown-dependency
+missing-node: graph=inventory-mismatch
+omitted-approved-edge: graph=dependency-set-mismatch
+cycle: graph=dependency-cycle
+duplicate-edge: graph=duplicate-dependency
+invented-status: graph=invalid-evidence-status
+extra-evidence: graph=unexpected-evidence
+CPython 3.12.16 Linux
+PASS: 11 known-answer graph cases
+$ python3 review_graph.py > /tmp/wirewalk-graph-run2.txt
+$ cmp /tmp/wirewalk-graph-run1.txt /tmp/wirewalk-graph-run2.txt
+cmp exit: 0; byte-identical output
+$ sha256sum review_graph.py README.md
+6a4751775b851647f5e8670e8f122202e098d6dc9d85f261f4b4fd44bbd5c94c  review_graph.py
+78e6a430a4a013b82e1efe168da22d4282b898f4c5292d96b04f6adc8107d737  README.md

@@ -1,0 +1,9 @@
+Python 3.12.16
+unique: unique; SHA-256=b431771f1f04af99b404f7931571c38ffe88c4c808980bff1c24ae921d4c1bcc
+repeated: duplicate:label; SHA-256=9504027286bca845409fbc329844ab4e60ebf3eca809f631dcce70d3fbf2c0d0
+nested: duplicate:label; SHA-256=1f72af7dd6bbe91ae113d1020c255e90beeafce65a8aa97f762470e91e88e275
+same-value: duplicate:label; SHA-256=8ba7f377f3da023e58ea2f4f9da5453e8f365f2b12d1db93c00c5470e2c2e9a1
+escaped-name: duplicate:label; SHA-256=6c89966ae023df947b1fa0c7d7922505a5ed0d575c315a291886a9dadbe0ce37
+separate-objects: unique; SHA-256=2bd026e5be4e608cdc99d06ff02ba8e45c361f4cbf2b38ed3dba4c10ed9a07ff
+array-values: unique; SHA-256=bafc569a5b899b054670fa84d7ede6c93fb96b965b1194581b453831617dc6c1
+10 known-answer assertions passed.
