@@ -1,0 +1,16 @@
+page SHA256 4ed9e33f254e920c2b4bc0ab866f8529b2e3c391b35b836bca7c066377ee5a5f
+crop SHA256 16091ed3966e879b8cb846b28cabce0bb0903d3a8dba6c4e8fe5a383fc734d52
+page TSV SHA256 c049e35a10a632d67ad098026a3e0e0ddb388d028d9ec1a2191c730bb136cd0d
+crop TSV SHA256 feaf7a92f6d300e5c45a116ebe906225fda95289f7b6ae4c704238f5336cc841
+page word rows [('ALPHA', (101, 72, 195, 44)), ('BRAVO', (106, 221, 196, 46))]
+crop word rows [('BRAVO', (46, 41, 196, 46))]
+full text inventory: PASS
+crop text inventory: PASS
+distinct raster identities: PASS
+all full words inside page: PASS
+crop word inside crop: PASS
+mapped word belongs to crop region: PASS
+mapped words [('BRAVO', (106, 221, 196, 46))]
+mapped BRAVO below page midpoint: PASS
+unmapped crop coordinates would refer to upper page: PASS
+PASS 8 synthetic-image/TSV checks; no AI model, case, or production OCR

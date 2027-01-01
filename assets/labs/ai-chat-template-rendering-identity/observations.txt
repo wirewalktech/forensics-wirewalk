@@ -1,0 +1,14 @@
+compact: b'user=A|assistant=B'
+lines: b'user=A\nassistant=B'
+new-record: b'user=A|assistant=B|assistant='
+reverse: b'assistant=B|user=A'
+same-input digest: True
+newlines change rendered digest: True
+new-record option changes digest: True
+ordering changes digest: True
+same settings reproduce bytes: True
+compact byte count: 18
+continuation is not modeled: True
+unknown setting rejected
+unknown setting rejected
+PASS 13 inert framing checks; no tokenizer or model

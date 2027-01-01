@@ -1,0 +1,12 @@
+balanced observed 4/5 expected 1/2 kappa 3/5
+skewed observed 4/5 expected 41/50 kappa -1/9
+perfect observed 1 expected 1/2 kappa 1
+opposite observed 0 expected 1/2 kappa -1
+single-label observed 1 expected 1 kappa None
+one-sided observed 1/2 expected 1/2 kappa 0
+swapped observed 4/5 expected 41/50 kappa -1/9
+ineligible pair-set rejected
+ineligible pair-set rejected
+ineligible pair-set rejected
+ineligible pair-set rejected
+PASS 25 exact checks; synthetic paired labels only

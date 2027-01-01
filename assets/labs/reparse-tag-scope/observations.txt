@@ -1,0 +1,11 @@
+PASS attribute absent: ('attribute-absent', (), True)
+PASS missing tag: ('tag-missing', (), False)
+PASS signed value rejected: ('tag-invalid', (), False)
+PASS overflow rejected: ('tag-invalid', (), False)
+PASS Microsoft flag: ('tag-only', ('microsoft',), False)
+PASS surrogate not content: ('tag-and-blob', ('microsoft', 'name-surrogate'), False)
+PASS directory flag: ('tag-and-blob', ('microsoft', 'directory'), False)
+PASS flag conflict: ('flag-conflict', ('microsoft', 'name-surrogate', 'directory'), True)
+PASS body separate: ('tag-and-blob', ('microsoft', 'name-surrogate'), True)
+PASS application type still unknown: ('tag-and-blob', (), False)
+10 known-answer checks; no Windows I/O, path traversal or tag assignment

@@ -1,0 +1,15 @@
+case 01: covered:41424344
+case 02: covered:45464748
+case 03: covered:4b4c4d
+case 04: covered:494a4b4c4d4e4f50
+case 05: out-of-bounds
+case 06: out-of-bounds
+case 07: empty-review
+case 08: invalid-extent
+case 09: invalid-extent
+case 10: unresolved-extent
+case 11: unresolved-extent
+case 12: not-approved
+case 13: missing
+case 14: file-digest-mismatch
+PASS 14 closed inventory checks; no ONNX parser or model

@@ -1,0 +1,12 @@
+outer media type: multipart/report
+report type: delivery-status
+machine-readable block count: 4
+reporting MTA: dns; relay.example.invalid
+envelope ID: specimen-01
+recipient count: 3
+status classes: ('4', '4', '2')
+actions: ('delayed', 'failed', 'delivered')
+same status, different action: True
+absent optional field: None
+final-recipient differs: True
+PASS 11 known-answer checks

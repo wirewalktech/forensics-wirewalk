@@ -1,0 +1,15 @@
+SQLite runtime: 3.55.0
+journal mode: wal
+synthetic WAL exists: True
+writer view before commit: [(1, 'committed'), (2, 'uncommitted')]
+separate reader view: [(1, 'committed')]
+backup logical rows: [(1, 'committed')]
+backup quick check: ok
+source supplementary exists: [('not in main',)]
+target tables: [('specimen',)]
+source after commit: [(1, 'committed'), (2, 'uncommitted')]
+older backup unchanged: [(1, 'committed')]
+closed backup remains present: True
+reopened copy rows: [(1, 'committed')]
+reopened copy integrity: [('ok',)]
+PASS 13 native SQLite checks

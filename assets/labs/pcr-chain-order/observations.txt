@@ -1,0 +1,10 @@
+PASS reference matches: match
+PASS order changed: mismatch
+PASS missing second: mismatch
+PASS extra duplicate: mismatch
+PASS wrong initial state: mismatch
+PASS wrong operand width: unsupported-width
+PASS wrong target width: unsupported-width
+PASS zero events stay at supplied base: 0000000000000000000000000000000000000000000000000000000000000000
+PASS explicit replay value: db95f97f45c8a891c1b5f6eec6bab9129ca936a41132537f62910d6aae86f672
+9 known-answer checks; no TPM, event log, quote, PCR read or boot measured

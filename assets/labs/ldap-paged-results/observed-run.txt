@@ -1,0 +1,15 @@
+no receipts: no-receipts
+expected chain: terminal-receipt-chain
+estimate not count: terminal-receipt-chain
+one complete page: terminal-receipt-chain
+nonempty final cookie: open-chain
+wrong cookie: chain-mismatch
+wrong request scope: chain-mismatch
+missing first receipt: chain-mismatch
+server error final: error
+missing response control: control-missing
+abandon receipt: abandoned
+duplicate identity: terminal-with-duplicates
+extra terminal receipt: extra-after-terminal
+changed page size: terminal-receipt-chain
+PASS 14 known-answer checks

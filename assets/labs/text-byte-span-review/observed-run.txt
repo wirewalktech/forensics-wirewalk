@@ -1,0 +1,15 @@
+CPython 3.12.16
+source byte length: 12
+literal code point count: 11
+normalized code point count: 10
+native line ending byte sequences: '410d0a20636166c3a90d420a'
+literal byte span (4,9): 'café'
+literal text index: 4
+normalized text index: 3
+wrong byte span derived from text indices: b' caf'
+source digest differs from normalized derivative: True
+target digest matches independently encoded excerpt: True
+split multibyte sequence rejected: True
+source SHA-256: 3e269944b0dcfd12f4f30aa674a8400d6aef6480ec1892620c45cba647ca45ca
+normalized derivative SHA-256: 372b0dc22af8e9a0cecbb62125dc48d63da304a420f3ac4462484f010eed0652
+PASS 11/11 known-answer assertions
