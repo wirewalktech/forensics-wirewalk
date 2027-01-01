@@ -1,0 +1,25 @@
+{
+  "scope": "invented metadata; integer seconds in an arbitrary common reference frame, not packet bytes or host state",
+  "cases": [
+    {"id":"finite-before", "check":"deadline", "field":"router", "seconds":30, "send_lower":100, "send_upper":103, "query":125, "expected":"130..133:before-all"},
+    {"id":"finite-boundary-ambiguous", "check":"deadline", "field":"router", "seconds":30, "send_lower":100, "send_upper":103, "query":130, "expected":"130..133:order-unresolved"},
+    {"id":"finite-after", "check":"deadline", "field":"router", "seconds":30, "send_lower":100, "send_upper":103, "query":133, "expected":"130..133:at-or-after-all"},
+    {"id":"exact-deadline", "check":"deadline", "field":"prefix", "seconds":8, "send_lower":100, "send_upper":100, "query":108, "expected":"108..108:at-or-after-all"},
+    {"id":"zero-router", "check":"deadline", "field":"router", "seconds":0, "expected":"zero-advertised-interval"},
+    {"id":"zero-prefix", "check":"deadline", "field":"prefix", "seconds":0, "expected":"zero-advertised-interval"},
+    {"id":"infinite-prefix", "check":"deadline", "field":"prefix", "seconds":4294967295, "expected":"no-finite-advertised-deadline"},
+    {"id":"max-width-router-is-finite", "check":"deadline", "field":"router", "seconds":65535, "send_lower":0, "send_upper":0, "query":65535, "expected":"65535..65535:at-or-after-all"},
+    {"id":"missing-field", "check":"deadline", "field":"prefix", "seconds":null, "expected":"unknown-field"},
+    {"id":"missing-send-bound", "check":"deadline", "field":"router", "seconds":30, "send_lower":null, "send_upper":103, "query":125, "expected":"unknown-time"},
+    {"id":"negative-value", "check":"deadline", "field":"router", "seconds":-1, "expected":"invalid-field"},
+    {"id":"oversized-prefix", "check":"deadline", "field":"prefix", "seconds":4294967296, "expected":"invalid-field"},
+    {"id":"boolean-not-integer", "check":"deadline", "field":"router", "seconds":true, "expected":"invalid-field"},
+    {"id":"reversed-time-bounds", "check":"deadline", "field":"prefix", "seconds":30, "send_lower":103, "send_upper":100, "query":125, "expected":"invalid-time"},
+    {"id":"finite-pair-order", "check":"prefix-order", "preferred":40, "valid":60, "expected":"pair-order-consistent"},
+    {"id":"equal-pair-order", "check":"prefix-order", "preferred":60, "valid":60, "expected":"pair-order-consistent"},
+    {"id":"preferred-larger", "check":"prefix-order", "preferred":61, "valid":60, "expected":"preferred-exceeds-valid"},
+    {"id":"infinite-valid", "check":"prefix-order", "preferred":100, "valid":4294967295, "expected":"pair-order-consistent"},
+    {"id":"infinite-preferred-finite-valid", "check":"prefix-order", "preferred":4294967295, "valid":100, "expected":"preferred-exceeds-valid"},
+    {"id":"missing-pair-component", "check":"prefix-order", "preferred":null, "valid":100, "expected":"pair-unresolved"}
+  ]
+}

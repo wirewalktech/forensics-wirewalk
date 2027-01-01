@@ -1,0 +1,19 @@
+Python 3.12.16; SQLite 3.55.0
+label stored retained counted excluded unknown latestUTC_us status
+A 2 4 2 2 0 1767225600000004 consistent
+B 0 1 0 1 0 1767225600000005 consistent
+C 0 0 0 0 0 None consistent
+D 1 2 2 0 0 1767225600000006 mismatch
+E 1 1 0 0 1 1767225600000007 unqualified
+PASS all visit rows: 9
+PASS A count exclusion: (2, 4, 2, 2, 0, 1767225600000004, 'consistent')
+PASS B zero counted, reload retained: (0, 1, 0, 1, 0, 1767225600000005, 'consistent')
+PASS C bookmark only: ((0, 0, 0, 0, 0, None, 'consistent'), 1)
+PASS D mismatch: (1, 2, 2, 0, 0, 1767225600000006, 'mismatch')
+PASS E unknown transition: (1, 1, 0, 0, 1, 1767225600000007, 'unqualified')
+PASS unmatched visit: [(91, 99)]
+PASS dangling predecessor: [(21, 999)]
+PASS equal timestamp, two records: 2
+PASS integer microsecond UTC conversion: ('2026-01-01T00:00:00.000002+00:00', '2026-01-01T00:00:00.000003+00:00')
+PASS max across retained kinds vs counted kinds: (1767225600000004, 1767225600000004, 1767225600000002)
+11 closed checks passed; no Firefox instance or profile exercised.

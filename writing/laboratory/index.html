@@ -6,22 +6,31 @@ description: Find downloadable controlled forensic exercises with actual executi
 permalink: /writing/laboratory/
 editorial: true
 doc_id: WW-F-PUB-007
-version: '1.1'
+version: '1.2'
 issued: '2027-01-01'
 revised: '2027-01-01'
 last_modified_at: '2027-01-01'
-content_sha256: 7e853423bc91df8cdb9f9f59a96512b291cd72c06c73460c83195dc1ea1ab257
+content_sha256: e5ca74dec334a882b3ef1ba98e0b8ba357322cbfc42ea8ed2757f3d6fb499484
 ---
 <span class="pub-kicker">Research laboratory</span>
 <h1>Digital forensics research laboratory</h1>
 <p class="lede">Repeat a limited experiment before trusting a broader method.</p>
 <p>These exercises use generated fixtures or fictional records. The catalog below includes published references with reproducible exercises, whether code is supplied inline or through downloadable laboratory files, and companion references with worksheet files. The execution statement comes from each article; it does not establish that every command in the article was run, or that a named platform, vendor tool or device was tested. For the exact scripts, recorded output, prerequisites and source references, follow the companion article. Copy inline exercises or download only the article’s designated files into an isolated training directory; inspect code and fixtures before running them.</p>
-<div class="pub-links"><a href="#executed">Reproducible exercises</a><a href="#worksheets">Companion worksheets</a><a href="/learn/">Learning paths</a></div>
+<div class="pub-links"><a href="#executed">Reproducible exercises</a><a href="#worksheets">Companion worksheets</a><a href="#fixture-preflight">Fixture verification utility</a><a href="/learn/">Learning paths</a></div>
 <div class="pub-grid">
 <section class="pub-panel"><h2>Integrity and reproducibility</h2><p>Begin with <a href="/writing/sha256-file-manifest-verification/">manifest membership and SHA-256 verification</a>, then repeat the <a href="/writing/gpt-header-array-crc-evidence/">GPT checksum scope exercise</a>. Compare a known complete representation with a deliberately incomplete one.</p><p><b>Pass condition:</b> record the actual input, expected and observed result, version and exact scope of the check.</p></section>
 <section class="pub-panel"><h2>Interpretation and coverage</h2><p>Compare the <a href="/writing/normalize-timestamps-without-inventing-a-timeline/">timestamp normalization lab</a>, <a href="/writing/pcap-packet-length-timestamp-coverage/">packet record lab</a> and <a href="/writing/sqlite-wal-evidence-scope/">SQLite bundle lab</a>. Explain which observations are no longer available after an incomplete export.</p><p><b>Pass condition:</b> account for every source record, quarantine uncertainty, and do not interpret unavailable data as proof of absence.</p></section>
 <section class="pub-panel"><h2>Human review of AI-assisted findings</h2><p>Compare <a href="/writing/validate-ai-security-log-summaries/">log-summary validation</a> and <a href="/writing/ai-holdout-test-evidence-integrity/">holdout evidence integrity</a>. These controlled exercises test specific review decisions on manufactured inputs, not the accuracy of deployed AI systems.</p><p><b>Pass condition:</b> independently resolve the evidence supporting each decision and retain negative controls.</p></section>
 </div>
+<section class="pub-topic" id="fixture-preflight">
+<h2>Defensive classroom utility: downloaded fixture preflight</h2>
+<p><b>WW-F-UTIL-001 · version 1.0.</b> Before executing a published synthetic lab, verify its downloaded bytes and distinguish a listed-file check from exact directory membership. The standalone Python utility reads only a static, trusted, disposable classroom download directory, reports JSON to stdout, and does not execute any member, modify it, recurse or send requests. It is not a forensic acquisition tool; do not use it on client evidence, actual systems, hostile or concurrently changing directories, or arbitrary archives.</p>
+<ul><li><a href="/assets/labs/fixture-preflight/verify_fixture.py" download>Download read-only verifier (Python)</a></li><li><a href="/assets/labs/fixture-preflight/README.md" download>Usage, scope and known limitations</a></li><li><a href="/assets/labs/fixture-preflight/test_verify_fixture.py" download>Download closed self-tests (Python)</a></li><li><a href="/assets/labs/fixture-preflight/observations.txt" download>Recorded test output (TXT)</a> and <a href="/assets/labs/fixture-preflight/SHA256SUMS" download>SHA-256 file digest list</a></li></ul>
+<div class="pub-grid"><section class="pub-panel"><h3>Use before the lab</h3><ol><li>Read the lesson's instructions. In a separate disposable folder when the lesson supplies SHA256SUMS, save that manifest and its listed members only; leave the verifier and any output report outside that folder.</li><li>Inspect the script, then run it locally against the folder; examine every listed member and the extra-entry list. The utility does not use a website upload form.</li><li>Retain the manifest and report. Resolve missing, changed, unsupported and extra members separately; do not silently remove a member merely to obtain a pass.</li></ol></section>
+<section class="pub-panel"><h3>Interpret the result</h3><p><b>0:</b> listed SHA-256 digests and exact observed membership matched. <b>1:</b> unqualified; examine the reason, which can include an extra explanatory file even when all listed digests match. <b>2:</b> incorrect invocation. A successful comparison confirms neither upstream authenticity nor actual status of a native tool. The manifest is a comparator, not a trust anchor.</p><p><b>Validation:</b> 24 closed synthetic checks independently repeated on CPython 3.12.16/Linux; symbolic-link, syntax, absent, extra, changed-member and other negative cases. No cross-platform, performance or concurrent-write test. Refer to the complete output and limitations before repeating.</p></section></div>
+<p>Read the <a href="/writing/sha256-file-manifest-verification/">SHA-256 manifest methodology</a> and <a href="/writing/forensic-finding-reproduction-record/">finding-level reproduction guide</a> before interpreting a check. The narrower syntax and byte/entry bounds are intentionally specified in the usage notes.</p>
+</section>
+
 <section class="pub-topic" id="executed"><h2>Companion references with reproducible exercises</h2>
 <p>Read the execution boundary alongside the tool and version scope. A synthetic known-answer test is not a native-tool performance benchmark. If a run fails or an output differs, preserve the disagreement and stop before generalizing.</p>
 <ul class="pub-lab-list">

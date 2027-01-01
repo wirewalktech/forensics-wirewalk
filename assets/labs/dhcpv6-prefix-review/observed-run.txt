@@ -1,0 +1,16 @@
+preferred: WITHIN_PREFERRED_PREFIX_CANDIDATE
+preferred-boundary: WITHIN_DEPRECATED_PREFIX_CANDIDATE
+last-valid-second: WITHIN_DEPRECATED_PREFIX_CANDIDATE
+expired-boundary: OUTSIDE_VALID_INTERVAL
+before-receipt: OUTSIDE_VALID_INTERVAL
+wrong-domain: DOMAIN_MISMATCH
+wrong-association: NOT_PREFIX_ASSOCIATION
+not-a-grant: NOT_DELEGATION_EVIDENCE
+invalid-lifetime: LIFETIME_UNSUPPORTED
+infinite: INFINITE_LIFETIME_REVIEW
+unknown-intervening: INTERVENING_STATE_UNKNOWN
+missing-receipt-time: RECEPTION_TIME_UNRESOLVED
+outside: ADDRESS_OUTSIDE_PREFIX
+missing-iaid: IDENTITY_CONTEXT_INCOMPLETE
+zero-valid: OUTSIDE_VALID_INTERVAL
+PASS 15/15 known-answer classifications; no native DHCPv6 implementation tested.

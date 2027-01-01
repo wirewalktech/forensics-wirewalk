@@ -1,0 +1,25 @@
+PASS exact two-member directory: qualified-listed-and-exact-membership
+PASS changed bytes: unqualified
+PASS missing member: unqualified
+PASS extra member: unqualified
+PASS extra symbolic link reported only: unqualified
+PASS member symbolic link rejected: unqualified
+PASS member directory rejected: unqualified
+PASS manifest symbolic link rejected: unqualified
+PASS manifest missing: unqualified
+PASS duplicate member: unqualified
+PASS case-fold collision: unqualified
+PASS traversal member: unqualified
+PASS absolute member: unqualified
+PASS reserved member: unqualified
+PASS malformed digest: unqualified
+PASS non-ASCII manifest: unqualified
+PASS empty manifest: unqualified
+PASS over-limit manifest: unqualified
+PASS unsupported binary-marker syntax: unqualified
+PASS control separator rejected: unqualified
+PASS CRLF input: qualified-listed-and-exact-membership
+PASS bare final carriage return rejected: unqualified
+PASS valid unterminated final row accepted: qualified-listed-and-exact-membership
+PASS CLI: 0 exact, 1 unqualified, 2 usage
+24 known-answer checks; controlled temporary training fixtures only

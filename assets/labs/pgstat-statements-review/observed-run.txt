@@ -1,0 +1,18 @@
+compatible: AGGREGATE_DIFFERENCE calls=3 rows=5
+no-increment: AGGREGATE_DIFFERENCE calls=0 rows=0
+different-database: DIFFERENT_ENTRY_SCOPE
+different-role: DIFFERENT_ENTRY_SCOPE
+nested: DIFFERENT_ENTRY_SCOPE
+major-upgrade: DIFFERENT_ENTRY_SCOPE
+different-instance: DIFFERENT_ENTRY_SCOPE
+entry-epoch: EPOCH_OR_CONFIGURATION_CHANGED
+global-reset: EPOCH_OR_CONFIGURATION_CHANGED
+config-changed: EPOCH_OR_CONFIGURATION_CHANGED
+provider-changed: EPOCH_OR_CONFIGURATION_CHANGED
+dealloc-increased: DEALLOCATION_REVIEW
+counter-regression: COUNTER_REGRESSION
+time-uncertain: SNAPSHOT_ORDER_UNRESOLVED
+unavailable-id: CONTEXT_INCOMPLETE
+invalid-count: COUNTER_INVALID
+no-after-row: MISSING_SNAPSHOT_ROW
+PASS 17/17 known-answer comparisons; no native PostgreSQL execution.

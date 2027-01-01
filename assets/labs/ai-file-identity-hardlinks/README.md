@@ -1,0 +1,5 @@
+# File identities and aliases: controlled fixture
+
+This exercise creates only invented text data, hard links, and relative symbolic links inside a new temporary directory; Python cleans up that directory when it exits. It accepts no arguments, reads no existing evidence and makes no network requests. No root privileges are needed. Use a dedicated local directory and inspect the source before execution. Requires Python 3.12 and a local filesystem that supports hard links and symbolic links; the native result is not a guarantee about another OS or filesystem. Do not adapt it to modify evidence directories.
+
+Run `sha256sum -c SHA256SUMS` in the download directory, then `python3 -I lab.py`. In the author environment CPython 3.12.16 on Linux x86_64 used the filesystem type documented in the article. Compare with `observations.txt`; the labels describe actual Boolean assertions, not raw inode identifiers, which vary by run. All 12 were passed twice with identical recorded output. The test does not inspect historical inode reuse, actual acquired filesystem images, person attribution, or an AI model.

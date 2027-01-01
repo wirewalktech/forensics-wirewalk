@@ -1,0 +1,14 @@
+Python 3.12.16
+a: rule_allowed
+b: audit_would_block
+c: enforced_block
+d: rule_allowed
+e: audit_would_block
+f: enforced_block
+g: not_file_decision
+h: not_file_decision
+i: unclassified
+j: unclassified
+k: unclassified
+l: unclassified
+PASS 12/12 fictional classification assertions

@@ -1,0 +1,22 @@
+Runtime: CPython 3.12.16; Linux x86_64
+PASS finite-before: 130..133:before-all
+PASS finite-boundary-ambiguous: 130..133:order-unresolved
+PASS finite-after: 130..133:at-or-after-all
+PASS exact-deadline: 108..108:at-or-after-all
+PASS zero-router: zero-advertised-interval
+PASS zero-prefix: zero-advertised-interval
+PASS infinite-prefix: no-finite-advertised-deadline
+PASS max-width-router-is-finite: 65535..65535:at-or-after-all
+PASS missing-field: unknown-field
+PASS missing-send-bound: unknown-time
+PASS negative-value: invalid-field
+PASS oversized-prefix: invalid-field
+PASS boolean-not-integer: invalid-field
+PASS reversed-time-bounds: invalid-time
+PASS finite-pair-order: pair-order-consistent
+PASS equal-pair-order: pair-order-consistent
+PASS preferred-larger: preferred-exceeds-valid
+PASS infinite-valid: pair-order-consistent
+PASS infinite-preferred-finite-valid: preferred-exceeds-valid
+PASS missing-pair-component: pair-unresolved
+20/20 known-answer metadata checks passed

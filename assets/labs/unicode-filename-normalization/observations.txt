@@ -1,0 +1,20 @@
+Python 3.12.16; UCD 15.0.0
+E01 "Caf\u00e9.txt" utf8=436166c3a92e747874 sha256=5da2e951ab967565d3be071ebe7b08b31d750be4c28aa70501af341355a8eda7
+E02 "Cafe\u0301.txt" utf8=43616665cc812e747874 sha256=9d55a673beb5c72d12f8fd175dcfef633114a919bf9a95d7799571055a399cfa
+E03 "record\u2460.txt" utf8=7265636f7264e291a02e747874 sha256=02d67ef482704da3c733bac8ae6c8c3c192f211927636b0e6200ab761e29f7bd
+E04 "record1.txt" utf8=7265636f7264312e747874 sha256=df277a957aeb28b16264b2248e996b4b5c8913ec2b96663ea96d9751f6f30aa2
+E05 "Photo.txt" utf8=50686f746f2e747874 sha256=62bbb01f3a65411004a76fbdd76ec9b6f6c8ddc4ab0c39c5dd6009e727d7ff6b
+E06 "photo.txt" utf8=70686f746f2e747874 sha256=d929106958c0ddffa9d5933f62ed3e89c14131704f174803dc6d42e7270def9c
+E07 "other.txt" utf8=6f746865722e747874 sha256=94ba3bc39f37c8afef1959b47ab52d7372b426d9f57df615d6c3dd997fae831a
+E08 "other.txt" utf8=6f746865722e747874 sha256=94ba3bc39f37c8afef1959b47ab52d7372b426d9f57df615d6c3dd997fae831a
+PASS distinct UTF-8 hashes for canonical equivalents: true
+PASS NFC equates composed/decomposed: true
+PASS NFD equates composed/decomposed: true
+PASS NFC retains compatibility distinction: true
+PASS NFKC removes chosen compatibility distinction: true
+PASS raw name groups: [["E07", "E08"]]
+PASS NFC groups: [["E01", "E02"], ["E07", "E08"]]
+PASS NFKC groups: [["E01", "E02"], ["E03", "E04"], ["E07", "E08"]]
+PASS NFC plus casefold groups: [["E01", "E02"], ["E05", "E06"], ["E07", "E08"]]
+PASS original representation hashes unchanged: true
+10 known-answer checks complete; 8 distinct exhibit IDs retained

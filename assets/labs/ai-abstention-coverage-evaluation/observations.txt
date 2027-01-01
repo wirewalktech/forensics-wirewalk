@@ -1,0 +1,15 @@
+01: all eight outcome cells reconcile to the 12-row denominator
+02: coverage
+03: conditional accuracy
+04: conditional error
+05: correct automatic fraction
+06: positive precision
+07: covered-positive recall
+08: all-positive automatic capture
+09: deferral and processing-error outcomes remain distinct
+10: perfect conditional score still only half coverage
+11: all deferred yields zero coverage and undefined conditional accuracy
+12: zero denominator is undefined, not a perfect score
+13: no true or predicted positives makes positive metrics undefined
+14: unrecognized result rejected, not silently dropped
+14/14 known-answer metric checks passed

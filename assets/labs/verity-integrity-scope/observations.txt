@@ -1,0 +1,10 @@
+Python 3.12.16
+stable scope: matched_trusted_covered_scope
+covered edit: mismatch
+outside edit: matched_trusted_covered_scope
+changed order: mismatch
+untrusted baseline: consistent_but_untrusted_root
+different covered count: mismatch
+new covered count/root: consistent_but_untrusted_root
+bounds: invalid coverage rejected
+PASS 8/8 toy integrity assertions

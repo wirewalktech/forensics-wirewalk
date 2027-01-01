@@ -1,0 +1,13 @@
+01: nonzero inode in this fixture
+02: hard-link path has the same device/inode
+03: hard-link count equals two
+04: both hard-link names resolve to the same file
+05: byte-identical independent copy has equal digest
+06: equal digest does not imply equal file identity
+07: following symlink yields target identity
+08: not following symlink identifies symlink itself
+09: dangling symlink still has a directory entry
+10: alias modification visible at original
+11: independent copy unchanged
+12: renamed path retains identity while old path resolves no target
+12/12 closed fixture checks passed
