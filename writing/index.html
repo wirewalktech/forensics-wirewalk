@@ -6,17 +6,17 @@ permalink: /writing/
 editorial: true
 search_index: true
 doc_id: WW-F-PUB-001
-version: "1.10"
+version: "1.11"
 issued: 2026-12-23
-revised: 2026-12-31
-last_modified_at: 2026-12-31
-content_sha256: 6d43bb12ece1834d583e2ab16e2c4a75085675f5ed1ee11c6ce241a843a57cbe
+revised: 2027-01-01
+last_modified_at: 2027-01-01
+content_sha256: d614f220dcae2456dcc92929c7ff6b9b1a4ed5f68c71acbfcd3d0af5fe971b72
 ---
 <div class="pub-heading">
   <div><span class="pub-kicker">Wirewalk Forensics publication · {{ site.posts.size }} articles</span><h1>Digital forensics articles and technical guides</h1></div>
   <p class="lede">Technical references, practical preservation methods and reproducible exercises for people responsible for digital evidence.</p>
 </div>
-<div class="pub-links"><a href="{{ '/learn/' | relative_url }}">Start a learning path</a><a href="{{ '/writing/topics/' | relative_url }}">Browse by topic</a><a href="/writing/ai-security/">AI security and AI-assisted security</a><a href="{{ '/writing/matrix/' | relative_url }}">Compare reference coverage</a><a href="{{ '/writing/archive/' | relative_url }}">Complete archive</a><a href="{{ '/feed.xml' | relative_url }}">Follow the feed</a><a href="/writing/#content_type=Security%20%26%20Incident%20Response%20News">Security and standards news</a><a href="/writing/#content_type=Wirewalk%20Forensics%20Analysis">Forensics analysis and opinion</a></div>
+<div class="pub-links"><a href="{{ '/learn/' | relative_url }}">Start a learning path</a><a href="{{ '/writing/topics/' | relative_url }}">Browse by topic</a><a href="/writing/ai-security/">AI security and AI-assisted security</a><a href="{{ '/writing/matrix/' | relative_url }}">Compare reference coverage</a><a href="/writing/laboratory/">Research laboratory</a><a href="/writing/counsel/">Counsel resources</a><a href="{{ '/writing/archive/' | relative_url }}">Complete archive</a><a href="{{ '/feed.xml' | relative_url }}">Follow the feed</a><a href="/writing/#content_type=Security%20%26%20Incident%20Response%20News">Security and standards news</a><a href="/writing/#content_type=Wirewalk%20Forensics%20Analysis">Forensics analysis and opinion</a></div>
 <p class="pub-intro">Start with the question, preserve the source context, and make every conclusion traceable. These public resources distinguish documented behavior, executed lab results and interpretation.</p>
 {% include publication-search.html %}
 <div class="pub-cards" id="publication-list">{% for post in site.posts limit:12 %}{% include publication-card.html post=post %}{% endfor %}</div>

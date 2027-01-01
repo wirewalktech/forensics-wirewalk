@@ -1,0 +1,9 @@
+aligned-but-unconfirmed: pass, hold-confirmation
+confirmed-aligned: pass, human-review
+confirmed-domain-fail: fail, human-review
+untrusted-result: unresolved, hold-confirmation
+contradicted-invoice: pass, hold-escalate
+incomplete-match: pass, hold-confirmation
+partial-technical-record: unresolved, human-review
+transient-result: temperror, hold-confirmation
+PASS: 8 known-answer assertions

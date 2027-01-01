@@ -69,3 +69,10 @@
 "/writing/ai-security/":
   title: AI Security and AI-Assisted Cybersecurity Guides
   schema_type: CollectionPage
+
+"/writing/laboratory/":
+  title: Digital Forensics Research Laboratory and Synthetic Exercises
+  schema_type: CollectionPage
+"/writing/counsel/":
+  title: Digital Evidence Resources for Counsel and Investigators
+  schema_type: CollectionPage

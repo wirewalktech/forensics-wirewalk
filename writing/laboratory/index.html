@@ -1,0 +1,39 @@
+---
+layout: publication
+title: Digital forensics research laboratory and synthetic exercises
+description: Find downloadable controlled forensic exercises with actual execution
+  scope, tool versions, known-answer observations and documentation-only boundaries.
+permalink: /writing/laboratory/
+editorial: true
+doc_id: WW-F-PUB-007
+version: '1.0'
+issued: '2027-01-01'
+revised: '2027-01-01'
+last_modified_at: '2027-01-01'
+content_sha256: 53931508044990c0a31de4fe6ba5abce8d07511eafa30fd6b342c7628d84733a
+---
+<span class="pub-kicker">Research laboratory</span>
+<h1>Digital forensics research laboratory</h1>
+<p class="lede">Repeat a limited experiment before trusting a broader method.</p>
+<p>These exercises use generated fixtures or fictional records. The catalog below includes published references with reproducible exercises, whether code is supplied inline or through downloadable laboratory files, and companion references with worksheet files. The execution statement comes from each article; it does not establish that every command in the article was run, or that a named platform, vendor tool or device was tested. For the exact scripts, recorded output, prerequisites and source references, follow the companion article. Copy inline exercises or download only the article’s designated files into an isolated training directory; inspect code and fixtures before running them.</p>
+<div class="pub-links"><a href="#executed">Reproducible exercises</a><a href="#worksheets">Companion worksheets</a><a href="/learn/">Learning paths</a></div>
+<div class="pub-grid">
+<section class="pub-panel"><h2>Integrity and reproducibility</h2><p>Begin with <a href="/writing/sha256-file-manifest-verification/">manifest membership and SHA-256 verification</a>, then repeat the <a href="/writing/gpt-header-array-crc-evidence/">GPT checksum scope exercise</a>. Compare a known complete representation with a deliberately incomplete one.</p><p><b>Pass condition:</b> record the actual input, expected and observed result, version and exact scope of the check.</p></section>
+<section class="pub-panel"><h2>Interpretation and coverage</h2><p>Compare the <a href="/writing/normalize-timestamps-without-inventing-a-timeline/">timestamp normalization lab</a>, <a href="/writing/pcap-packet-length-timestamp-coverage/">packet record lab</a> and <a href="/writing/sqlite-wal-evidence-scope/">SQLite bundle lab</a>. Explain which observations are no longer available after an incomplete export.</p><p><b>Pass condition:</b> account for every source record, quarantine uncertainty, and do not interpret unavailable data as proof of absence.</p></section>
+<section class="pub-panel"><h2>Human review of AI-assisted findings</h2><p>Compare <a href="/writing/validate-ai-security-log-summaries/">log-summary validation</a> and <a href="/writing/ai-holdout-test-evidence-integrity/">holdout evidence integrity</a>. These controlled exercises test specific review decisions on manufactured inputs, not the accuracy of deployed AI systems.</p><p><b>Pass condition:</b> independently resolve the evidence supporting each decision and retain negative controls.</p></section>
+</div>
+<section class="pub-topic" id="executed"><h2>Companion references with reproducible exercises</h2>
+<p>Read the execution boundary alongside the tool and version scope. A synthetic known-answer test is not a native-tool performance benchmark. If a run fails or an output differs, preserve the disagreement and stop before generalizing.</p>
+<ul class="pub-lab-list">
+{% for post in site.posts %}{% assign fmt = post.format | downcase %}{% if fmt contains 'reproducible lab' %}
+<li><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p><b>Version scope:</b> {{ post.version_scope | escape }}</p><p><b>Recorded execution:</b> {{ post.execution_status | escape }}</p></li>
+{% endif %}{% endfor %}
+</ul></section>
+<section class="pub-topic" id="worksheets"><h2>Companion references with worksheets or narrowly tested components</h2>
+<p>These references link laboratory files but are not classified as reproducible labs. A worksheet can be completed without accessing any real account or machine. The stated execution limit governs; vendor procedures may be documentation-reviewed only.</p>
+<ul class="pub-lab-list">
+{% for post in site.posts %}{% assign fmt = post.format | downcase %}{% if post.content contains '/assets/labs/' %}{% unless fmt contains 'reproducible lab' %}
+<li><h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3><p><b>Version scope:</b> {{ post.version_scope | escape }}</p><p><b>Recorded execution:</b> {{ post.execution_status | escape }}</p></li>
+{% endunless %}{% endif %}{% endfor %}
+</ul></section>
+<section class="pub-topic"><h2>Review record for every repeat</h2><ol><li>Record the canonical article and revision, fixture and code filenames, local environment and actual tool version.</li><li>Record the question, predeclared expected observations, negative or incomplete inputs and the command executed.</li><li>Preserve stdout and error results, including failed or skipped checks. Compare the original fixture digest before and after the experiment where supported.</li><li>Distinguish fixture behavior, native implementation behavior and untested production assumptions. Keep a new run separate from the original published run.</li></ol><p>Continue through the <a href="/learn/">learning paths</a> or inspect the <a href="/writing/editorial-method/">editorial method</a> for how source and execution status are presented.</p></section>

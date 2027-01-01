@@ -1,0 +1,6 @@
+origin-date dominates: 18 seconds
+prior cache age dominates: 26 seconds
+future date clamped: 6 seconds
+age equals freshness lifetime: 20 seconds
+resident time: 50 seconds
+PASS: 5 known-answer calculations, 2 invalid-input rejections

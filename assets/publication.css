@@ -88,3 +88,9 @@
 
 /* Long version identifiers in editorial validation metadata must wrap on narrow screens. */
 .pub-validation{overflow-wrap:anywhere}
+
+/* Laboratory index displays verbatim version metadata, including long commit IDs. */
+.pub-lab-list{overflow-wrap:anywhere}
+.pub-lab-list li{padding:12px 0;border-bottom:1px solid var(--hairline)}
+.pub-lab-list h3{margin:0 0 8px}
+.pub-lab-list p{margin:6px 0;max-width:90ch}

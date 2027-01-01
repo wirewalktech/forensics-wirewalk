@@ -1,0 +1,9 @@
+complete chain: candidate / [101, 104, 110]
+missing base: withhold / []
+wrong base GUID: withhold / [101]
+partial delta: withhold / [101]
+different dataset: withhold / [101]
+incomplete endpoint: withhold / [101, 104]
+repeated endpoint: withhold / [101, 104]
+direct endpoint: candidate / [101, 110]
+PASS: 8 known-answer chain checks
