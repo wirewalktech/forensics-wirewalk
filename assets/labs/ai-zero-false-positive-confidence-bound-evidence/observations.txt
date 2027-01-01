@@ -1,0 +1,5 @@
+n=  10 zero observed errors upper95=0.258866 (25.887%)
+n=  30 zero observed errors upper95=0.095034 (9.503%)
+n= 100 zero observed errors upper95=0.029513 (2.951%)
+n=1000 zero observed errors upper95=0.002991 (0.299%)
+PASS 15 deterministic arithmetic and input checks

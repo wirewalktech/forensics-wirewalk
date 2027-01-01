@@ -1,0 +1,11 @@
+PASS exact stored descriptors
+PASS different service
+PASS different app id type
+PASS different requirement
+PASS other device
+PASS allow candidate
+PASS restrictive conflict
+PASS unknown installation
+PASS unknown decision
+PASS missing descriptor
+10/10 passed

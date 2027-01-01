@@ -1,0 +1,10 @@
+resolved local-dataset-references-resolved
+dangling unresolved-local-dataset-reference
+wrong-kind dataset-target-kind-mismatch
+self-reference dataset-target-kind-mismatch
+duplicate-id duplicate-local-ref
+duplicate-edge repeated-dataset-reference
+missing-id missing-local-ref
+no-reference no-local-dataset-references
+wrong-model-kind model-unresolved
+PASS 9 synthetic local-graph checks

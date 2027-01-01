@@ -1,0 +1,12 @@
+PASS NR
+PASS N plus T
+PASS temporary only
+PASS invalid flag
+PASS repeat flag
+PASS shared log
+PASS root config
+PASS source tree
+PASS path prefix boundary
+PASS shared home
+PASS reject ambiguous parent traversal
+11/11 passed

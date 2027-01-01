@@ -1,0 +1,11 @@
+no isolation: declared-allowed / unobserved
+ingress denies: declared-not-allowed / unobserved
+egress denies: declared-not-allowed / unobserved
+allow union: declared-allowed / unobserved
+other port: declared-not-allowed / unobserved
+incomplete inventory: undetermined / unobserved
+implementation unknown: undetermined / unobserved
+contradictory observation: declared-not-allowed / success-receipt
+allowed but failed: declared-allowed / failure-receipt
+allowed and observed: declared-allowed / success-receipt
+PASS 10 known-answer checks

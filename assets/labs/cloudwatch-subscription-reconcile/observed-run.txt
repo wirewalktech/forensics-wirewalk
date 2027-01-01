@@ -1,0 +1,11 @@
+match with filtered source: ('inventories-match', (), (), ())
+missing one: ('review-required', (('B', 'item-1'),), (), ())
+unexpected filtered row: ('review-required', (), (('A', 'item-2'),), ())
+repeat destination: ('review-required', (), (), (('A', 'item-1'),))
+equal counts unequal membership: ('review-required', (('B', 'item-1'),), (('A', 'item-2'),), ())
+same label other namespace: ('review-required', (('A', 'item-1'),), (), ())
+partial source: ('scope-incomplete', (), (), ())
+partial destination: ('scope-incomplete', (), (), ())
+ambiguous source key: ('ambiguous-source-identity', (), (), ())
+empty admitted set: ('inventories-match', (), (), ())
+PASS 10 known-answer checks

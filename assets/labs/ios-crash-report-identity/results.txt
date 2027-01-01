@@ -1,0 +1,10 @@
+PASS matching UUID and architecture
+PASS different UUID
+PASS different architecture
+PASS offset-aware interval
+PASS reversed interval
+PASS nonfatal marker
+PASS simulated marker
+PASS ordinary or absent note
+PASS missing offset rejected
+9/9 passed

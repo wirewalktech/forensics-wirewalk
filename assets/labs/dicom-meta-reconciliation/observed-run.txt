@@ -1,0 +1,8 @@
+Python 3.12.16 | six fictional receipt rows; no DICOM parser or files
+a | aligned | aligned | equal recorded whole-file digest
+b | aligned | aligned | different digest
+c | conflict | aligned | different digest
+d | not assessable | not assessable | equal recorded whole-file digest
+e | aligned | conflict | not compared
+f | not assessable | not assessable | not compared
+6/6 known-answer rows passed

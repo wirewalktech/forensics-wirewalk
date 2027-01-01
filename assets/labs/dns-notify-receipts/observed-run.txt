@@ -1,0 +1,12 @@
+notice alone: notice-receipt-observed / target-serial-unobserved
+source mismatch: response-unmatched / copy-status-unobserved
+NOTIMP: response-error / copy-status-unobserved
+missing response: response-unobserved / matching-served-soa-observed
+older secondary: notice-receipt-observed / nonmatching-served-soa
+conflicting served and install: notice-receipt-observed / nonmatching-served-soa
+completed transfer: notice-receipt-observed / transfer-complete-only
+installed only: notice-receipt-observed / matching-install-observed-only
+matching service: notice-receipt-observed / matching-served-soa-observed
+failed transfer: notice-receipt-observed / transfer-failure-observed
+equal zero serial: notice-receipt-observed / matching-served-soa-observed
+PASS 11 known-answer checks

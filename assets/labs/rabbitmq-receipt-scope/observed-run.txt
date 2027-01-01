@@ -1,0 +1,12 @@
+publish-only: positive-confirm / unobserved / unobserved
+return-and-confirm: unroutable-return-observed+positive-confirm / unobserved / unobserved
+consumer-only: unobserved / positive-ack / unobserved
+separate-effect: positive-confirm / positive-ack / commit-receipt
+wrong-epoch: unobserved / ack-not-correlated / unobserved
+wrong-single-tag: unobserved / ack-not-correlated / unobserved
+covered-range: unobserved / positive-ack / unobserved
+range-below-delivery: unobserved / ack-not-correlated / unobserved
+already-settled: unobserved / ack-not-correlated / unobserved
+negative-requeue: unobserved / negative-requeue / unobserved
+effect-without-ack: unobserved / unobserved / commit-receipt
+PASS 11 known-answer checks

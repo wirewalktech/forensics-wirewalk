@@ -1,0 +1,13 @@
+PASS non-staged
+PASS staged ready
+PASS staged applied
+PASS staged failed
+PASS uncommitted
+PASS pending verification
+PASS contradictory outcome
+PASS missing outcome
+PASS preapproval success
+PASS callback scope missing
+PASS commit success
+PASS pending user action
+12/12 passed

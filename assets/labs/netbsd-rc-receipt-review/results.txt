@@ -1,0 +1,11 @@
+PASS default enabled
+PASS local override
+PASS service override
+PASS missing value
+PASS unknown token
+PASS no PID record
+PASS no process inventory
+PASS different process
+PASS missing process
+PASS candidate
+10/10 passed

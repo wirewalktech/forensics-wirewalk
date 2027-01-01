@@ -1,0 +1,11 @@
+ike-only: ike-observed / rekey-request-unobserved / unobserved
+proposal: ike-observed / proposal-only / unobserved
+unmatched exchange: ike-observed / lineage-uncertain / unobserved
+same instance label: ike-observed / lineage-uncertain / unobserved
+unidentified predecessor: ike-observed / lineage-uncertain / unobserved
+negotiated only: ike-observed / negotiated-install-uncertain / unobserved
+local only: ike-observed / negotiated-install-uncertain / unobserved
+both installed: ike-observed / both-installs-old-delete-unobserved / unobserved
+retirement: ike-observed / both-installs-old-delete-observed / unobserved
+traffic apart: ike-observed / both-installs-old-delete-observed / bounded-traffic-receipt
+PASS 10 known-answer checks

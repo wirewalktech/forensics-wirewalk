@@ -1,0 +1,12 @@
+match declared-receipts-match
+alias-reassigned alias-version-mismatch
+loaded-old-version worker-version-mismatch
+same-version-different-bytes worker-byte-receipt-mismatch
+different-registry registry-mismatch
+different-model model-mismatch
+wrong-alias alias-mismatch
+later-observation decision-scope-mismatch
+missing-bytes incomplete
+boolean-version invalid-version
+zero-version invalid-version
+PASS 11 closed registry-receipt checks

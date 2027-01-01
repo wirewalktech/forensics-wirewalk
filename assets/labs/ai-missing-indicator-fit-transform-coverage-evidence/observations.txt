@@ -1,0 +1,6 @@
+strict missing-only: new missing feature rejected
+permissive features [0] mask [[0], [1]]
+all features [0, 1, 2] mask [[0, 1, 0], [1, 0, 0]]
+later missing counts [1, 1, 0]
+versions 1.8.0 2.3.5
+PASS 10 native MissingIndicator known-answer checks
