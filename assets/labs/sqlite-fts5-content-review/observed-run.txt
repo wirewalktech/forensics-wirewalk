@@ -1,0 +1,22 @@
+Python 3.12.16; SQLite 3.55.0
+base rows: [(10, 'violet folder'), (20, 'amber booklet')]
+unqualified virtual scan: [(10, 'violet folder'), (20, 'amber booklet')]
+empty index query: []
+index-only integrity: 'accepted'
+content-aware integrity: 'SQLITE_CORRUPT_VTAB'
+seeded index hit: [(10, 'violet folder')]
+unindexed existing row: []
+old token retrieves current text: [(10, 'indigo folder')]
+new source token unindexed: []
+current source: [('indigo folder',)]
+index-only after drift: 'accepted'
+content-aware after drift: 'SQLITE_CORRUPT_VTAB'
+orphan rowid-only index hit: [(99,)]
+orphan requested content: ('error', 'SQLITE_CORRUPT_VTAB', "fts5: missing row 99 from content table 'main'.'records'")
+orphan content lookup: []
+rebuild current token: [(10, 'indigo folder')]
+rebuild other source row: [(20, 'amber booklet')]
+rebuild old token: []
+rebuild orphan token: []
+content-aware after rebuild: 'accepted'
+PASS 20 explicit native SQLite checks

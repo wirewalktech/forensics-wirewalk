@@ -1,0 +1,3 @@
+# Closed gzip member-boundary exercise (v1)
+
+Run `python3 check_members.py` using Python 3.12 (stdlib only). It constructs tiny invented ASCII records entirely in memory; it accepts no filenames or external inputs and never extracts an archive. `execution.txt` is the actual recorded run. Check `SHA256SUMS` for companion integrity, using a trusted independently retained copy of the manifest. An empty byte buffer returns an empty inventory, not a validated gzip object. The classroom strict suffix/128-byte output policy is intentionally narrow, not a general evidence parser. Real artifacts require an approved isolated analyst environment, bounded parsing, independent tooling and preservation of the original.

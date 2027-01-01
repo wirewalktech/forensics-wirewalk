@@ -1,0 +1,14 @@
+Python 3.12.16; fixed invented log rows
+full fictional history A: [((0, 'a'), 'blue'), ((0, 'c'), 'black')]
+full fictional history B: [((0, 'a'), 'blue'), ((0, 'c'), 'black')]
+retained rows with tombstone: [((0, 'a'), 'blue'), ((0, 'c'), 'black')]
+retained rows after tombstone expiry: [((0, 'a'), 'blue'), ((0, 'c'), 'black')]
+earlier histories differ: True
+retained offsets with gaps: [12, 14]
+same key other partition: [((0, 'a'), 'blue'), ((0, 'c'), 'black'), ((1, 'a'), 'gold')]
+order within partition: [((0, 'a'), 'blue'), ((0, 'c'), 'black')]
+partial slice missing newest row: [((0, 'a'), 'red'), ((0, 'b'), 'yellow')]
+tombstone without earlier row: []
+absent key without tombstone: []
+duplicate position: rejected
+PASS 12 known-answer checks

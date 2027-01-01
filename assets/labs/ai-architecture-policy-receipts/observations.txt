@@ -1,0 +1,13 @@
+matched revisions: scoped-receipts-consistent
+one missing: missing-edge
+wrong revision: wrong-revision
+empty route: invalid-path
+unconnected unit: invalid-path
+repeated route node: invalid-path
+duplicate receipt: ambiguous-edge
+wrong policy owner: missing-policy-owner
+explicit denial: denied
+configuration only: unconfirmed
+pending receipt: unconfirmed
+another declared path: missing-edge
+PASS 12 known-answer classifications (invented records only)

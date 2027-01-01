@@ -1,0 +1,16 @@
+high true positives: 900
+high false positives: 90
+high precision: 10/11
+low true positives: 9
+low false positives: 999/10
+low precision: 10/121
+low expected queue: 1089/10
+high conservation: 10000
+low conservation: 10000
+undefined precision with no alerts: None
+all positives expected precision: 1
+all negatives expected precision: 0
+negative prevalence refused: True
+out-of-range rate refused: True
+zero population refused: True
+PASS 15 known-answer checks (hypothetical expectations, no model)

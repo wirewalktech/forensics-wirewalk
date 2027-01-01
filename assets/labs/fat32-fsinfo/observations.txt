@@ -1,0 +1,14 @@
+Python 3.12.16 synthetic FAT32-entry worksheet
+PASS zero count retained: ('fields-readable', 0, 2)
+PASS unknown sentinels: ('fields-readable', None, None)
+PASS out-of-range count: ('fields-readable', None, 3)
+PASS hint below data range: ('fields-readable', 4, None)
+PASS hint above data range: ('fields-readable', 4, None)
+PASS bad signature: ('bad-signature', None, None)
+PASS truncated sector: ('incomplete', None, None)
+PASS count complete selected FAT: 69997
+PASS incomplete FAT refused: None
+PASS valid stale advisory differs: True
+PASS hint may point at allocated word: True
+PASS reserved high bits not allocation state: 0
+12 known-answer checks; no native image or filesystem examined

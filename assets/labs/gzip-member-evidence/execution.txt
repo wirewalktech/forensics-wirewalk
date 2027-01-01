@@ -1,0 +1,16 @@
+Python 3.12.16 zlib runtime 1.4
+extent [0,29) expanded=9 sha256=2def3e57b06d03e5857d1f0348bcce9411203d2b56031f5e44f6745f52cb535d
+extent [29,58) expanded=9 sha256=6d169695be562d1481d7bbfb3cc8dd3e9a36dd6b04d5bd0038f79f6e6ee9a635
+PASS two members
+PASS first extent exact
+PASS second extent exact
+PASS payload reconstruction
+PASS gzip aggregate output
+PASS one-shot zlib first member only
+PASS same derivative different container
+PASS second member CRC error
+PASS second member size error
+PASS second member truncated
+PASS suffix rejected by strict exercise
+PASS empty valid member retained
+12/12 assertions

@@ -1,0 +1,11 @@
+Python 3.12.16 on Linux 6.18.64
+PASS dense logical size
+PASS sparse logical size
+PASS dense complete byte stream
+PASS sparse complete byte stream
+PASS logical SHA-256 equality
+PASS distinct file object identities
+logical SHA-256 d6198c1f2ec35534bae2f0be7b97e9d0c32b48aef72cb3e35e9d5fdd40351aad
+dense st_blocks 2048 offset report {'SEEK_DATA': 0, 'SEEK_HOLE': 1048576}
+sparse st_blocks 16 offset report {'SEEK_DATA': 0, 'SEEK_HOLE': 4096}
+6 known-answer checks; allocation observations are not assertions

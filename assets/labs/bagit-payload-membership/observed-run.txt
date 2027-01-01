@@ -1,0 +1,13 @@
+Python 3.12.16; fixed in-memory fixture
+Tuple: (oxum_match, payload_membership, listed_payload_hashes, tag_coverage, listed_tag_hashes)
+original: (True, True, True, True, True)
+same-size changed payload: (True, True, False, True, True)
+renamed payload file: (True, False, False, True, True)
+missing payload: (False, False, False, True, True)
+extra empty payload: (False, False, True, True, True)
+changed tag metadata: (True, True, True, True, False)
+missing tag file: (True, True, True, False, False)
+omitted payload manifest in tag manifest: (True, True, True, False, True)
+incorrect octet count: (False, True, True, True, True)
+additional unlisted arbitrary tag: (True, True, True, True, True)
+PASS 10 known-answer checks

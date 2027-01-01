@@ -1,0 +1,22 @@
+Python 3.12.16; fixed in-memory fixture
+empty: empty
+ordered: complete-coverage
+reverse order: complete-coverage
+same overlap: complete-coverage
+duplicate identical: complete-coverage
+single half: partial-coverage
+hole: partial-coverage
+missing first byte: partial-coverage
+weak tag: validator-unproven
+absent tag: validator-unproven
+changed tag: representation-mismatch
+changed resource: representation-mismatch
+changed coding: representation-mismatch
+unknown total: unsupported-range
+unknown unit: unsupported-range
+short body: invalid-extent
+extent beyond total: invalid-extent
+different total: inconsistent-length
+conflicting overlap: overlap-conflict
+combined synthetic bytes SHA-256: 9c56cc51b374c3ba189210d5b6d4bf57790d351c96c47c02190ecf1e430635ab
+PASS 19 known-answer cases
