@@ -1,0 +1,12 @@
+3.12.16
+PASS CE listing in stated available context
+PASS pre-unlock CE is not empty evidence
+PASS unknown profile access state
+PASS DE scope before first unlock
+PASS DE receipt cannot substitute for CE
+PASS profile separation
+PASS distinct boot context
+PASS authorization failure not empty
+PASS error not absence
+PASS bounded empty receipt after stated availability
+10 closed synthetic scope checks; no Android device or credentials

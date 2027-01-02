@@ -1,0 +1,14 @@
+CPython 3.12.16
+all-fields: ('decoded-prefix', 16, (2412, 128), -42, 3)
+signal-only: ('decoded-prefix', None, None, -67, 0)
+zero-signal: ('decoded-prefix', None, None, 0, 0)
+no-fields: ('decoded-prefix', None, None, None, 0)
+short-base: ('header-short',)
+cut-header: ('header-length-review',)
+underdeclared-header: ('header-length-review',)
+field-past-declared-end: ('field-beyond-header',)
+extended-bitmap: ('unsupported-present-layout',)
+unknown-present-bit: ('unsupported-present-layout',)
+different-version: ('unsupported-version',)
+unexplained-tail: ('unexplained-header-tail',)
+PASS 12 known-answer prefix checks

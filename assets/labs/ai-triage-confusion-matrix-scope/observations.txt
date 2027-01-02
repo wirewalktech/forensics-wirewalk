@@ -1,0 +1,15 @@
+scikit-learn=1.8.0 numpy=2.3.5
+explicit_order: [[2, 1, 1], [1, 2, 0], [0, 1, 2]]
+full_scope: 10
+truth_denominator: [4, 3, 3]
+predicted_denominator: [3, 4, 3]
+default_sorted_order: [[2, 1, 1], [0, 2, 1], [1, 0, 2]]
+selected_matrix: [[2, 1], [1, 2]]
+selected_denominator: 6
+row_normalization: [[0.5, 0.25, 0.25], [0.333333, 0.666667, 0.0], [0.0, 0.333333, 0.666667]]
+column_normalization: [[0.666667, 0.25, 0.333333], [0.333333, 0.5, 0.0], [0.0, 0.25, 0.666667]]
+absent_class_zero_row: [0.0, 0.0, 0.0, 0.0]
+absent_class_raw_support: 0
+weighted_total: 14
+weighted_escalate_diagonal: 6
+13 known-answer checks passed.

@@ -1,0 +1,13 @@
+3.12.16
+PASS both expected compressed receipts
+PASS missing expected ZFS section
+PASS kernel-only scope not mislabeled incomplete
+PASS missing configuration receipt
+PASS same number different image
+PASS same image different capture
+PASS duplicate compressed row
+PASS derivative is not extra section
+PASS derivative alone does not establish original receipt
+PASS derivative claimed for unlisted section
+PASS distinct synthetic byte representations have distinct digests
+11 closed receipt checks; no Solaris dump obtained or processed

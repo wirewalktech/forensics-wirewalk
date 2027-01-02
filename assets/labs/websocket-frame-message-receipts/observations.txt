@@ -1,0 +1,15 @@
+CPython 3.12.16
+single: ('bounded-complete', (7,), 0)
+fragmented: ('bounded-complete', (9,), 0)
+ping-between: ('bounded-complete', (7,), 1)
+two-messages: ('bounded-complete', (2, 6), 0)
+zero-size-message: ('bounded-complete', (0,), 0)
+trailing-fragment: ('incomplete-message-receipt', (2,), 0)
+gap: ('receipt-gap-or-order-review',)
+unknown-extension: ('unsupported-coverage',)
+unverified-coverage: ('unsupported-coverage',)
+no-start: ('continuation-without-start',)
+second-start: ('data-interleave-review',)
+control-review: ('control-receipt-review',)
+close-review: ('close-boundary-review',)
+PASS 13 known-answer normalized receipt checks

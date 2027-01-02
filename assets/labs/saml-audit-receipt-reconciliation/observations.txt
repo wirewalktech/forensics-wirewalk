@@ -1,0 +1,13 @@
+CPython 3.12.16
+linked-reported-accept: receipt-linked-accepted
+linked-reported-reject: receipt-linked-rejected
+linked-outcome-absent: receipt-linked-unspecified
+different-issuer: issuer-or-id-different
+different-id: issuer-or-id-different
+different-party: recorded-party-different
+unknown-map: party-map-unestablished
+missing-id: id-fields-incomplete
+issuer-coverage-gap: receipt-coverage-incomplete
+unmapped-status: unknown-outcome-label
+missing-parties: party-label-incomplete
+PASS 11 known-answer audit receipt checks

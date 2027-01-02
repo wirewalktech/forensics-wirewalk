@@ -1,0 +1,12 @@
+Python 3.12.16; Pillow 13.0.0
+stored dimensions: (48, 24) PASS
+stored orientation: 6 PASS
+display dimensions: (24, 48) PASS
+derivative orientation absent: None PASS
+source object retains orientation: 6 PASS
+stored left/right: ['red', 'blue'] PASS
+display top/bottom: ['red', 'blue'] PASS
+derivative reopened dimensions: (24, 48) PASS
+PNG digest equals original: False PASS
+original unchanged: True PASS
+10 checks passed; generated JPEG and PNG in memory only

@@ -1,0 +1,12 @@
+3.12.16
+PASS order-independent same membership
+PASS default stream alone omits named bytes
+PASS zero-length stream still member
+PASS same length named content mismatch
+PASS error not an exhaustion receipt
+PASS unsupported not an empty listing
+PASS duplicate receipt cannot silently collapse
+PASS equal named stream bytes under different name
+PASS empty scoped listing may agree
+PASS empty error receipt is not empty success
+10 closed synthetic receipt checks; no NTFS access

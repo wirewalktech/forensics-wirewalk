@@ -1,0 +1,12 @@
+CPython 3.12.16
+mirrored: mirrored-id-and-reported-state
+status-change: mirrored-id-state-different
+confirmed-both: mirrored-id-and-reported-state
+fork-tag: tag-pair-different
+case-different: different-call-id
+not-mirrored: tag-pair-different
+missing-tag: dialog-identity-incomplete
+missing-id: dialog-identity-incomplete
+same-side: same-observation-side-review
+uncorrelated-pair: endpoint-pair-unestablished
+PASS 10 known-answer receipt checks

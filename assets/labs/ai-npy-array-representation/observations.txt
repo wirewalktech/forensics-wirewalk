@@ -1,0 +1,21 @@
+numpy=2.3.5
+format_version: (1, 0)
+little_c_header: ((2, 3), False, '<i2', 12)
+little_c_values_equal: True
+format_version: (1, 0)
+little_f_header: ((2, 3), True, '<i2', 12)
+little_f_values_equal: True
+format_version: (1, 0)
+big_c_header: ((2, 3), False, '>i2', 12)
+big_c_values_equal: True
+format_version: (1, 0)
+flat_c_header: ((6,), False, '<i2', 12)
+flat_c_values_equal: False
+format_version: (1, 0)
+wide_c_header: ((2, 3), False, '<i4', 24)
+wide_c_values_equal: True
+five_distinct_file_digests: 5
+appended_read_values: True
+remaining_bytes: b'extra'
+trailing_digest_differs: True
+19 known-answer checks passed.

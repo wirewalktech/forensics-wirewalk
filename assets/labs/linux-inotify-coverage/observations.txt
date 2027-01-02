@@ -1,0 +1,12 @@
+Python 3.12.16 Linux 6.18.64
+PASS two directory watch descriptors
+PASS creation visible inside watched directory
+PASS three writes produce fewer unread MODIFY notifications
+PASS nested child excluded from nonrecursive watch
+PASS paired cross-directory rename events present
+PASS rename pair has matching nonzero cookie
+PASS FROM precedes TO in one event queue
+PASS renamed object's content independently matches
+PASS old pathname absent after rename in local fixture
+PASS same queue drained
+10 native checks; no external directory watched

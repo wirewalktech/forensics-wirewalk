@@ -1,0 +1,14 @@
+scikit-learn=1.8.0 numpy=2.3.5
+strict_categories: ['audit', 'pending', 'review']
+strict_unknown: rejected
+ignore_rows: [[1, 0, 0], [0, 1, 0], [0, 0, 1], [0, 0, 0]]
+ignore_inverse: ['audit', 'pending', 'review', None]
+infrequent_categories: ['pending']
+group_columns: ['kind_audit', 'kind_review', 'kind_infrequent_sklearn']
+group_rows: [[1, 0, 0], [0, 0, 1], [0, 1, 0], [0, 0, 1]]
+group_inverse: ['audit', 'infrequent_sklearn', 'review', 'infrequent_sklearn']
+dropped_rows: [[0, 0], [1, 0], [0, 1], [0, 0]]
+warning_emitted: True
+dropped_inverse: ['audit', 'pending', 'review', 'audit']
+dropped_index: [np.int64(0)]
+12 known-answer checks passed.

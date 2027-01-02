@@ -1,0 +1,13 @@
+scikit-learn=1.8.0 numpy=2.3.5
+expanding_1: ([0, 1, 2, 3], [6, 7])
+expanding_2: ([0, 1, 2, 3, 4, 5], [8, 9])
+expanding_3: ([0, 1, 2, 3, 4, 5, 6, 7], [10, 11])
+bounded_1: ([1, 2, 3], [6, 7])
+bounded_2: ([3, 4, 5], [8, 9])
+bounded_3: ([5, 6, 7], [10, 11])
+uniform_test_spans: [10, 10, 10]
+irregular_test_spans: [1, 38, 199]
+gap_rows: [2, 2, 2]
+irregular_train_test_separation: [30, 12, 40]
+late_training_label_ids: [[3], [], []]
+11 known-answer checks passed.

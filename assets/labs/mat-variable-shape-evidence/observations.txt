@@ -1,0 +1,12 @@
+Python 3.12.16; NumPy 2.3.5; SciPy 1.17.0
+inventory: [('col', (3, 1), 'int16'), ('flag', (1, 1), 'logical'), ('row', (1, 3), 'int16')] PASS
+default row shape: (1, 3) PASS
+default column shape: (3, 1) PASS
+default flag shape: (1, 1) PASS
+squeezed row shape: (3,) PASS
+squeezed column shape: (3,) PASS
+squeezed values compare equally: True PASS
+selected variable names: ['row'] PASS
+selection does not remove source col: True PASS
+preserved byte identity: True PASS
+10 checks passed; no MATLAB installation or external data used

@@ -1,0 +1,16 @@
+CPython 3.12.16
+same-repeatable-transaction: same-transaction-stable-view
+same-serializable-transaction: same-transaction-stable-view
+read-committed-two-queries: separate-statement-view
+snapshot-disagreement: stable-snapshot-receipt-disagrees
+separate-tx-same-label: separate-transaction-view-unestablished
+documented-import: documented-shared-snapshot
+inconsistent-import-label: separate-transaction-view-unestablished
+db-different: database-scope-different
+own-write-unknown: own-write-scope-review
+query-failed: query-completion-unestablished
+isolation-mismatch: isolation-disagreement
+same-query: same-statement-receipt
+same-query-isolation-mismatch: isolation-disagreement
+same-query-snapshot-disagreement: same-statement-snapshot-receipt-disagrees
+PASS 14 known-answer worksheet checks

@@ -1,0 +1,13 @@
+jsonschema=4.26.0
+check_schema: accepted
+documented_address: (True, True)
+not_address: (True, False)
+not_string: (False, False)
+missing_source: (False, False)
+extra_field: (False, False)
+unknown_format_accepted: True
+draft_2020_12_vs_7_pair: (True, False)
+draft_2020_12_vs_7_reversed: (False, False)
+draft_2020_12_vs_7_empty: (True, True)
+draft_2020_12_vs_7_extra: (False, False)
+11 known-answer checks passed.

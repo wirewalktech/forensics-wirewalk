@@ -1,0 +1,13 @@
+3.12.16
+PASS little-endian fields and high physical bits
+PASS half-open logical coverage
+PASS clip coverage to requested logical end
+PASS 32768 is initialized
+PASS maximum unwritten encoded length
+PASS zero encoded length rejected
+PASS overlapping extent intervals rejected
+PASS internal node cannot be interpreted as leaf
+PASS entry count beyond inline capacity rejected
+PASS logical block overflow rejected
+PASS short inline buffer rejected
+11 generated-byte checks; no disk image opened

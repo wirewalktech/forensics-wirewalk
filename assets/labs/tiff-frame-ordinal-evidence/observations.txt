@@ -1,0 +1,13 @@
+Python 3.12.16; Pillow 13.0.0
+format: 'TIFF' PASS
+Pillow frame count: 3 PASS
+initial zero-origin ordinal: 0 PASS
+initial pixel sample: 17 PASS
+ordered inventory: [(0, (12, 9), 'L', 17), (1, (12, 9), 'L', 105), (2, (12, 9), 'L', 221)] PASS
+out-of-range ordinal raises EOFError: True PASS
+derivative frame count: 1 PASS
+derivative source ordinal sample: 105 PASS
+derivative starts at zero: 0 PASS
+source digest unchanged: True PASS
+derivative digest equals source: False PASS
+11 checks passed; no external TIFF opened
