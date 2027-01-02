@@ -1,0 +1,22 @@
+---
+layout: publication
+title: "Event sequence gap audit"
+description: "Find internal gaps, duplicate IDs and out-of-order adjacent valid records in an offline integer sequence export."
+permalink: /utilities/sequence-gap-audit/
+editorial: true
+doc_id: WW-F-UTIL-3
+version: "1.0"
+issued: 2027-01-02
+revised: 2027-01-02
+last_modified_at: 2027-01-02
+content_sha256: 70f59e81b0b49bad889613bb1296e64290dcc3103ea2361d50988ee288d9e3bf
+---
+<p><a href="/utilities/">All utilities</a> · Log and export review</p>
+<h1>Event sequence gap audit</h1>
+<p class="lede">Find internal gaps, duplicate IDs and out-of-order adjacent valid records in an offline integer sequence export.</p>
+<p>Version 0.1.0 · Python 3.12.16 local test · offline command-line utility</p>
+<section class="pub-topic"><h2>Download and verify</h2><ul><li><a href="/assets/utilities/v0.1.0/sequence_gap.py" download>sequence_gap.py</a></li><li><a href="/assets/utilities/v0.1.0/sample.txt" download>sample.txt</a></li><li><a href="/assets/utilities/v0.1.0/test_bootstrap.py" download>test_bootstrap.py</a></li><li><a href="/assets/utilities/v0.1.0/jsonl_audit.py" download>jsonl_audit.py</a></li><li><a href="/assets/utilities/v0.1.0/SHA256SUMS">SHA-256 checksums</a></li></ul>
+<p>Download the listed files into an empty working directory. Verify each downloaded file against its corresponding SHA-256 entry before execution. Use only authorized synthetic or local stable copies.</p></section>
+<section class="pub-topic"><h2>Run the synthetic example</h2><pre><code>python3 sequence_gap.py sample.txt</code></pre><p>4 valid rows, 3 distinct IDs, one duplicate, one descending adjacent pair, one unobserved internal ID (3). Exit status 0.</p></section>
+<section class="pub-topic"><h2>Limitations</h2><p>One canonical nonnegative decimal integer per line, within signed 63-bit range. Do not combine event streams, resets or wraparound epochs. Gaps do not establish deletion, tampering or lost events; records outside observed bounds are unknown. 2 MiB total, 100,000 rows. Output includes ID ranges; treat as potentially sensitive. Inputs are read-only, no network calls or file writes. Use stable regular files in a trusted directory; the symlink check is not a filesystem sandbox. This is an educational reference, not a validated forensic product.</p></section>
+<section class="pub-topic"><h2>Reproduce the tests</h2><pre><code>python3 -m unittest -v test_bootstrap.py</code></pre><p>Review the code and repeat the tests in your own authorized local environment before relying on results. For context, see <a href="/writing/">technical articles and evidence methods</a>.</p></section>
