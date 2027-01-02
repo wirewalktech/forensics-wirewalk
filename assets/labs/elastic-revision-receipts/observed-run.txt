@@ -1,0 +1,9 @@
+same pair: same-revision-pair
+higher seq: different-revision-pair
+term differs: different-revision-pair
+missing term: not-assessable
+different cluster: different-scope
+recreated index: different-scope
+different route: different-scope
+different document: different-scope
+PASS 8 known-answer checks

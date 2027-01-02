@@ -1,0 +1,13 @@
+PASS plain container length: 60
+PASS annotated container length: 72
+PASS plain chunks: [('fmt ', 20, 36, 36), ('data', 44, 60, 60)]
+PASS annotated chunks: [('JUNK', 20, 23, 24), ('fmt ', 32, 48, 48), ('data', 56, 72, 72)]
+PASS declared format and frame count: (1, 2, 8000, 8)
+PASS decoded results equal: True
+PASS read byte count: 16
+PASS whole-file hashes differ: True
+PASS sample-byte hashes match: True
+PASS truncated header-reported frame count: 8
+PASS truncated bytes actually read: 14
+PASS strict extent failure: RIFF extent disagrees with supplied byte length
+12 known-answer checks passed

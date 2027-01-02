@@ -1,0 +1,10 @@
+PASS step interval reconciliation: reconciles
+PASS missing interval: coverage-unestablished
+PASS recording unknown: interval-policy-unestablished
+PASS different measure: measure-or-scope-unestablished
+PASS unexplained mismatch: arithmetic-conflict
+PASS job total not doubled: 52
+PASS job scope differs: scope-unestablished
+PASS step missing: coverage-unestablished
+PASS complete but unequal: arithmetic-conflict
+9 known-answer checks; dimensionless numbers only

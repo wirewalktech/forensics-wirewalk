@@ -1,0 +1,8 @@
+CPython 3.12.16
+formatting: file digest differs, extracted cell tuples match
+source_changed: source differs, stored count and output match
+output_changed: source and count match, output differs
+reordered: per-ID tuples match, cell order differs
+baseline: stored counts 7,3; not a verified execution history
+duplicate: rejected by scoped ID check
+10 known-answer checks passed. No notebook runtime or code executed.

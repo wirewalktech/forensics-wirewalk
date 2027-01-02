@@ -1,0 +1,13 @@
+CPython 3.12.16
+older-import: worksheet-consistent
+version-gap: worksheet-consistent
+new-schema: worksheet-consistent
+wrong-schema: binding-receipt-conflict
+other-domain: worksheet-consistent
+missing-domain: missing-import
+unknown-schema: schema-not-in-inventory
+too-early: no-compatible-schema-in-inventory
+duplicate-domain: duplicate-import
+missing-receipt: receipt-coverage-mismatch
+boolean-version: invalid-version
+11 known-answer checks passed. Fictional schema inventory only.

@@ -1,0 +1,9 @@
+node-a historical start: [270]
+node-b historical start: [301]
+manager A swarm update: [302]
+worker A swarm update: []
+manager B swarm update: [302]
+suffix length A: 256
+suffix first A: 45
+earlier start omitted: False
+PASS 8 known-answer checks

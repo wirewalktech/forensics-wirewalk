@@ -1,0 +1,9 @@
+Python 3.12.16 NumPy 2.3.5 scikit-learn 1.8.0
+A: exact_sets=2/4 label_errors=2/16
+B: exact_sets=3/4 label_errors=2/16
+all-zero: exact_sets=0/4 label_errors=6/16
+exact: exact_sets=4/4 label_errors=0/16
+A custody label TN FP FN TP: [2, 0, 2, 0]
+B custody label TN FP FN TP: [2, 0, 1, 1]
+B review label TN FP FN TP: [2, 1, 0, 1]
+12 known-answer checks passed.

@@ -1,0 +1,10 @@
+PASS Wednesday depends on Monday: receipt-complete
+PASS Tuesday chain: receipt-complete
+PASS missing volume: volume-mismatch
+PASS duplicate position: volume-mismatch
+PASS unknown predecessor: missing-predecessor
+PASS same-level parent: level-conflict
+PASS name only: listing-only
+PASS receipt present: content-receipt
+PASS omitted listing: not-established
+9 known-answer checks; no dump or restore execution

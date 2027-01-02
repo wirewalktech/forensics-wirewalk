@@ -1,0 +1,10 @@
+PASS exact interval: bounded-complete
+PASS missing tail: gap
+PASS overlap: overlap
+PASS out of scope: invalid-range
+PASS inherited data: data-receipt
+PASS missing base: dependency-unverified
+PASS optimized zero: known-zero-receipt
+PASS data and zero: known-zero-receipt
+PASS neither flag: not-established
+9 known-answer checks; no disk images opened

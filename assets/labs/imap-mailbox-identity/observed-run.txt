@@ -1,0 +1,11 @@
+position changed: same-scoped-identifier
+same position different UID: uid-differs
+generation changed: generation-differs
+different mailbox: mailbox-scope-differs
+different server: mailbox-scope-differs
+missing generation: identity-not-assessable
+missing UID: identity-not-assessable
+remove position 2: [11, 41, 44]
+remove new position 2: [11, 44]
+out-of-range position: rejected
+PASS 10 known-answer checks

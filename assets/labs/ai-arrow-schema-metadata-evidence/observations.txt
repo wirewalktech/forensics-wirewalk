@@ -1,0 +1,10 @@
+Python 3.12.16 PyArrow 25.0.1
+metadata_changed schema_default/schema_strict/table_default/table_strict: 1 0 1 0
+metadata_removed schema_default/schema_strict/table_default/table_strict: 1 0 1 0
+field_metadata_changed schema_default/schema_strict/table_default/table_strict: 1 0 1 0
+value_changed schema_default/schema_strict/table_default/table_strict: 1 1 0 0
+row_order_changed schema_default/schema_strict/table_default/table_strict: 1 1 0 0
+serialized stream hashes differ
+baseline IPC roundtrip strict equality=1
+changed IPC roundtrip retains metadata rev-B
+8 known-answer checks passed (5 four-flag comparisons plus 3 assertions).

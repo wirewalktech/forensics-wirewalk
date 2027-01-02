@@ -1,0 +1,9 @@
+PASS active guest: policy-excludes
+PASS automatic user: policy-excludes
+PASS small selected stack: retained-observation-stipulated
+PASS small unrelated: scope-not-established
+PASS complete firmware: firmware-not-established
+PASS complete missing page: location-unavailable
+PASS wrong crash: identity-unresolved
+PASS unknown type: class-unresolved
+8 known-answer checks; fictional receipts only

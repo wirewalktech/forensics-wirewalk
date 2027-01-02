@@ -1,0 +1,12 @@
+regular: listed-set-verified
+start: listed-set-verified
+empty: empty-listed-delivery-set
+unsigned: signature-unresolved
+bad signature: signature-failure
+missing predecessor: chain-unresolved
+bad predecessor: chain-failure
+missing log: listed-log-unavailable
+wrong hash: listed-log-hash-failure
+unknown hash: listed-log-unresolved
+backfill: backfill-listed-set-verified
+PASS 11 known-answer checks

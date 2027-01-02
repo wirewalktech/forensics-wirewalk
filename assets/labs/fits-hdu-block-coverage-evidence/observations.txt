@@ -1,0 +1,12 @@
+PASS primary extent: 5760
+PASS multiple HDU extent: 11520
+PASS primary only: [(0, 2880, 2883, 5760, '010203')]
+PASS multi-HDU inventory: [(0, 2880, 2883, 5760, '010203'), (5760, 8640, 8642, 11520, '0405')]
+PASS first HDU bytes identical: True
+PASS whole files differ: True
+PASS extension data differs: True
+PASS aligned primary prefix can be parsed: True
+PASS partial block: not integral blocks
+PASS missing extension data: missing declared data block
+PASS nonblank header fill: missing END or nonblank header fill
+11 known-answer checks passed

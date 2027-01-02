@@ -6,11 +6,11 @@ description: Find downloadable controlled forensic exercises with actual executi
 permalink: /writing/laboratory/
 editorial: true
 doc_id: WW-F-PUB-007
-version: '1.2'
+version: '1.3'
 issued: '2027-01-01'
 revised: '2027-01-01'
-last_modified_at: '2027-01-01'
-content_sha256: e5ca74dec334a882b3ef1ba98e0b8ba357322cbfc42ea8ed2757f3d6fb499484
+last_modified_at: '2027-01-01T19:07:00-05:00'
+content_sha256: e9c7f433be9513d0e41c5a8628c1a333ce3a5fd574a4fde909192c14ba020843
 ---
 <span class="pub-kicker">Research laboratory</span>
 <h1>Digital forensics research laboratory</h1>
@@ -31,6 +31,10 @@ content_sha256: e5ca74dec334a882b3ef1ba98e0b8ba357322cbfc42ea8ed2757f3d6fb499484
 <p>Read the <a href="/writing/sha256-file-manifest-verification/">SHA-256 manifest methodology</a> and <a href="/writing/forensic-finding-reproduction-record/">finding-level reproduction guide</a> before interpreting a check. The narrower syntax and byte/entry bounds are intentionally specified in the usage notes.</p>
 </section>
 
+<section class="pub-topic" id="manifest-coverage-review"><h2>Resolve a manifest-coverage discrepancy before executing</h2>
+<p>Distinguish the manifest's declared set from the observed local folder. Some older companion sets intentionally listed data and code rather than every explanatory document. For instance, the original <a href="/writing/ai-assisted-forensic-triage-evidence-review/">AI triage source-pointer lesson</a> companion <a href="/assets/labs/ai-triage-review/SHA256SUMS" download>digest list</a> identifies five members; its separate <a href="/assets/labs/ai-triage-review/README.md" download>README</a> is not listed. A listed-file check and an exact-membership check therefore answer different questions. This historical manifest remains unchanged; it does not identify the README bytes.</p>
+<table class="pub-matrix" tabindex="0" aria-label="Classroom manifest discrepancy dispositions"><caption>Preserve discrepancies rather than forcing a pass</caption><thead><tr><th scope="col">Observed state</th><th scope="col">Record and disposition</th><th scope="col">What remains unknown</th></tr></thead><tbody><tr><td>All listed hashes match and no extra member</td><td>Record manifest and exact membership as scoped observations; inspect code before execution</td><td>Upstream authenticity and implementation behavior</td></tr><tr><td>Hashes match but explanatory file is extra</td><td>Record the extra file separately; check published coverage and preserve the historical comparator. Do not silently delete or rewrite it.</td><td>Integrity of the unlisted file relative to the old comparator</td></tr><tr><td>Listed member missing or changed</td><td>Stop; preserve the discrepancy and obtain the designated classroom download if appropriate; repeat from a clean training folder.</td><td>Why comparison failed; no assumption of tampering</td></tr><tr><td>Unexpected executable or link</td><td>Do not execute or follow it; treat the bundle as unqualified and check the stated source and isolation conditions.</td><td>Provenance, behavior and safety</td></tr></tbody></table>
+<p>For an exact-membership assessment of a static intended training download, use the existing <a href="#fixture-preflight">fixture preflight</a> with the verifier outside the assessed folder. Retain any extra-member report even if all listed hashes agree. Do not use this teaching flow for actual evidence or hostile inputs.</p></section>
 <section class="pub-topic" id="executed"><h2>Companion references with reproducible exercises</h2>
 <p>Read the execution boundary alongside the tool and version scope. A synthetic known-answer test is not a native-tool performance benchmark. If a run fails or an output differs, preserve the disagreement and stop before generalizing.</p>
 <ul class="pub-lab-list">

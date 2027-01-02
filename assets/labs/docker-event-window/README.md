@@ -1,0 +1,3 @@
+# Docker event evidence: distinguish a retained daemon suffix from a complete lifecycle history
+
+Synthetic offline training, fixture version 1.0. No network requests, real data, services, keys, accounts or external package dependencies. Save all four bundle files in an empty classroom directory. Inspect `check_receipts.py`, verify the three listed hashes with `sha256sum --check SHA256SUMS`, and run `python3 check_receipts.py`. The transcript is actual output captured twice with Python 3.12.16. Matching output verifies only the specified known-answer cases, not native protocol or product behavior. No arbitrary input is accepted; the fixtures are fixed in memory. Remove the disposable copy when done. The manifest checks transferred bytes, not authority or origin.

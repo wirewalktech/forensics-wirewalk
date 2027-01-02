@@ -1,0 +1,10 @@
+PASS no historical state: producer-state-unestablished
+PASS event not selected: producer-scope-gap
+PASS missing segment: retention-unestablished
+PASS backend receipt absent: backend-unestablished
+PASS filtered report: report-scope-gap
+PASS tail not supplied: tail-unestablished
+PASS tail supplied: tail-receipt
+PASS two receipt views: 2
+PASS unlinked repeat: correlation-unresolved
+9 known-answer checks; no AIX I/O

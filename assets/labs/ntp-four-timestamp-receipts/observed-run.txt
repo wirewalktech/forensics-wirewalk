@@ -1,0 +1,11 @@
+symmetric positive: 100/60 ms (offset/delay)
+symmetric negative: -100/60 ms (offset/delay)
+asymmetric: 80/60 ms (offset/delay)
+half unit: 17/2/3 ms (offset/delay)
+missing: unavailable
+unmatched: unavailable
+server order: inconsistent-local-order
+client order: inconsistent-local-order
+negative residual: negative-residual-review
+zero residual: 10/0 ms (offset/delay)
+PASS 10 known-answer checks
