@@ -82,5 +82,8 @@ Preserve its noindex, Do Not Track and Global Privacy Control exclusions.
 Further labels require explicit owner approval and coordinated shared Worker
 allowlist/privacy review. Do not send artificial event POSTs during validation.
 Public GET totals are page loads, not people, sessions or confirmed human
-visits; new groups have no historical coverage before activation. Do not publish
+visits; new groups have no historical coverage before activation. Owner-approved
+January 2 audience-quality labels supplement, never replace, the raw loads.
+See the central Wirewalk traffic privacy notice and private traffic runbook for
+classification, foreground engagement, QA, activation and limitation semantics. Do not publish
 private audience or enquiry data in the site repository.
