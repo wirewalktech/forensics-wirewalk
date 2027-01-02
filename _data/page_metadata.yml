@@ -76,3 +76,7 @@
 "/writing/counsel/":
   title: Digital Evidence Resources for Counsel and Investigators
   schema_type: CollectionPage
+
+"/utilities/":
+  title: Digital Forensics Toolkit
+  schema_type: CollectionPage

@@ -1,0 +1,22 @@
+---
+layout: publication
+title: "JSON Lines export audit"
+description: "Count malformed JSON, duplicate object keys, non-object records, blank lines, invalid UTF-8 and oversized lines without printing payload contents."
+permalink: /utilities/jsonl-audit/
+editorial: true
+doc_id: WW-F-UTIL-2
+version: "1.0"
+issued: 2027-01-02
+revised: 2027-01-02
+last_modified_at: 2027-01-02
+content_sha256: aee1a2ce112275cd6fee70208e3c18e640153dcc5b5046204aa61eed33b94c13
+---
+<p><a href="/utilities/">All utilities</a> · Log and export review</p>
+<h1>JSON Lines export audit</h1>
+<p class="lede">Count malformed JSON, duplicate object keys, non-object records, blank lines, invalid UTF-8 and oversized lines without printing payload contents.</p>
+<p>Version 0.1.0 · Python 3.12.16 local test · offline command-line utility</p>
+<section class="pub-topic"><h2>Download and verify</h2><ul><li><a href="/assets/utilities/v0.1.0/jsonl_audit.py" download>jsonl_audit.py</a></li><li><a href="/assets/utilities/v0.1.0/sample.jsonl" download>sample.jsonl</a></li><li><a href="/assets/utilities/v0.1.0/test_bootstrap.py" download>test_bootstrap.py</a></li><li><a href="/assets/utilities/v0.1.0/sequence_gap.py" download>sequence_gap.py</a></li><li><a href="/assets/utilities/v0.1.0/SHA256SUMS">SHA-256 checksums</a></li></ul>
+<p>Download the listed files into an empty working directory. Verify each downloaded file against its corresponding SHA-256 entry before execution. Use only authorized synthetic or local stable copies.</p></section>
+<section class="pub-topic"><h2>Run the synthetic example</h2><pre><code>python3 jsonl_audit.py sample.jsonl</code></pre><p>4 lines: 1 valid object, 1 duplicate-key line, 1 non-object and 1 blank. Exit status 1.</p></section>
+<section class="pub-topic"><h2>Limitations</h2><p>JSON objects only, one per LF-delimited line; CRLF accepted. Invalid JSON constants rejected. Counts classify by the first detected error, not every possible error. Valid shape does not prove authenticity, semantic correctness or completeness. 4 MiB total, 256 KiB per line, 100,000 lines. Empty input is reported as zero, not proof of a valid evidence collection. Inputs are read-only, no network calls or file writes. Use stable regular files in a trusted directory; the symlink check is not a filesystem sandbox. This is an educational reference, not a validated forensic product.</p></section>
+<section class="pub-topic"><h2>Reproduce the tests</h2><pre><code>python3 -m unittest -v test_bootstrap.py</code></pre><p>Review the code and repeat the tests in your own authorized local environment before relying on results. For context, see <a href="/writing/">technical articles and evidence methods</a>.</p></section>

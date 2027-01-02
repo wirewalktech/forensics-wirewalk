@@ -1,0 +1,22 @@
+---
+layout: publication
+title: "CSV inventory reconciliation"
+description: "Compare two CSV exports by stable record key; report added, absent and changed records and schema drift."
+permalink: /utilities/csv-inventory-reconcile/
+editorial: true
+doc_id: WW-F-UTIL-1
+version: "1.0"
+issued: 2027-01-02
+revised: 2027-01-02
+last_modified_at: 2027-01-02
+content_sha256: b9a1ab6fb1cbfedd9e6847a5387e86f6044b222557df0771511b2eae03b46c9d
+---
+<p><a href="/utilities/">All utilities</a> · Evidence inventories</p>
+<h1>CSV inventory reconciliation</h1>
+<p class="lede">Compare two CSV exports by stable record key; report added, absent and changed records and schema drift.</p>
+<p>Version 0.1.0 · Python 3.12.16 local test · offline command-line utility</p>
+<section class="pub-topic"><h2>Download and verify</h2><ul><li><a href="/assets/utilities/v0.1.0/csv_inventory_reconcile.py" download>csv_inventory_reconcile.py</a></li><li><a href="/assets/utilities/v0.1.0/before.csv" download>before.csv</a></li><li><a href="/assets/utilities/v0.1.0/after.csv" download>after.csv</a></li><li><a href="/assets/utilities/v0.1.0/test_csv_inventory_reconcile.py" download>test_csv_inventory_reconcile.py</a></li><li><a href="/assets/utilities/v0.1.0/SHA256SUMS">SHA-256 checksums</a></li></ul>
+<p>Download the listed files into an empty working directory. Verify each downloaded file against its corresponding SHA-256 entry before execution. Use only authorized synthetic or local stable copies.</p></section>
+<section class="pub-topic"><h2>Run the synthetic example</h2><pre><code>python3 csv_inventory_reconcile.py before.csv after.csv --key id</code></pre><p>3 records in each export; 1 added, 1 absent, 1 changed, 1 unchanged on shared columns.</p></section>
+<section class="pub-topic"><h2>Limitations</h2><p>Compare only like-for-like, stable-key inventories. An absent record is not proof of deletion; shared-column equality is not full record equality if schema differs. Exact strings, no trimming. UTF-8, 8 MiB per file, 100,000 rows, 256 columns. Optional --details reveals record keys, so keep output private. Inputs are read-only, no network calls or file writes. Use stable regular files in a trusted directory; the symlink check is not a filesystem sandbox. This is an educational reference, not a validated forensic product.</p></section>
+<section class="pub-topic"><h2>Reproduce the tests</h2><pre><code>python3 -m unittest -v test_csv_inventory_reconcile.py</code></pre><p>Review the code and repeat the tests in your own authorized local environment before relying on results. For context, see <a href="/writing/">technical articles and evidence methods</a>.</p></section>

@@ -1,6 +1,6 @@
 ---
 layout: default
-content_sha256: 816926b62b046458c364bcc425d5733f60cefdee75095d8e1926444915141df4
+content_sha256: 1ba5babe892d3cde636d8280bf0236330d22cb8c179d56cb8ee0ffb71d81e718
 ---
 <div class="publication">
   <nav class="pub-nav" aria-label="Publication navigation">
@@ -9,6 +9,7 @@ content_sha256: 816926b62b046458c364bcc425d5733f60cefdee75095d8e1926444915141df4
     <a href="{{ '/writing/topics/' | relative_url }}"{% if page.url == '/writing/topics/' %} aria-current="page"{% endif %}>Topic collections</a>
     <a href="/writing/ai-security/"{% if page.url == '/writing/ai-security/' %} aria-current="page"{% endif %}>AI security</a>
     <a href="{{ '/learn/' | relative_url }}"{% if page.url == '/learn/' %} aria-current="page"{% endif %}>Learning paths</a>
+    <a href="{{ '/utilities/' | relative_url }}"{% if page.url == '/utilities/' %} aria-current="page"{% elsif page.url contains '/utilities/' %} aria-current="true"{% endif %}>Toolkit</a>
     <a href="{{ '/writing/matrix/' | relative_url }}"{% if page.url == '/writing/matrix/' %} aria-current="page"{% endif %}>Reference matrix</a>
     <a href="/writing/laboratory/"{% if page.url == '/writing/laboratory/' %} aria-current="page"{% endif %}>Laboratory</a>
     <a href="/writing/counsel/"{% if page.url == '/writing/counsel/' %} aria-current="page"{% endif %}>Counsel resources</a>

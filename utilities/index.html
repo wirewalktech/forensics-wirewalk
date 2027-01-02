@@ -1,0 +1,23 @@
+---
+layout: publication
+title: "Digital Forensics Toolkit"
+description: "Download original offline utilities for evidence inventories, JSON Lines exports and event sequence review, with source code and reproducible synthetic tests."
+permalink: /utilities/
+editorial: true
+doc_id: WW-F-TOOLKIT-HUB
+version: "1.0"
+issued: 2027-01-02
+revised: 2027-01-02
+last_modified_at: 2027-01-02
+content_sha256: 838605f385acfce3271f57ecb5d88f33c03e28712afd9ccd54b0fd20949103ec
+---
+<div class="pub-heading"><div><h1>Digital Forensics Toolkit</h1></div><p class="lede">Original offline utilities for examining, validating and documenting authorized digital evidence.</p></div>
+<p class="pub-intro">Download the source, reproduce the tests with synthetic examples and read the limitations before use. The tools run locally; the directory does not upload your evidence.</p>
+<div id="toolkit-controls" hidden><label for="toolkit-search">Search utilities</label> <input type="search" id="toolkit-search" autocomplete="off"> <label for="toolkit-category">Category</label> <select id="toolkit-category"><option value="">All categories</option><option>Evidence inventories</option><option>Log and export review</option></select><p id="toolkit-status" role="status" aria-live="polite"></p></div>
+<div class="pub-grid" id="toolkit-list">
+<section class="pub-panel" data-utility data-category="Evidence inventories"><p class="pub-kicker">Evidence inventories · CLI</p><h2><a href="/utilities/csv-inventory-reconcile/">CSV inventory reconciliation</a></h2><p>Compare two CSV exports by stable record key; report added, absent and changed records and schema drift.</p><p>Python · v0.1.0</p><a href="/assets/utilities/v0.1.0/csv_inventory_reconcile.py" download>Download source</a></section>
+<section class="pub-panel" data-utility data-category="Log and export review"><p class="pub-kicker">Log and export review · CLI</p><h2><a href="/utilities/jsonl-audit/">JSON Lines export audit</a></h2><p>Count malformed JSON, duplicate object keys, non-object records, blank lines, invalid UTF-8 and oversized lines without printing payload contents.</p><p>Python · v0.1.0</p><a href="/assets/utilities/v0.1.0/jsonl_audit.py" download>Download source</a></section>
+<section class="pub-panel" data-utility data-category="Log and export review"><p class="pub-kicker">Log and export review · CLI</p><h2><a href="/utilities/sequence-gap-audit/">Event sequence gap audit</a></h2><p>Find internal gaps, duplicate IDs and out-of-order adjacent valid records in an offline integer sequence export.</p><p>Python · v0.1.0</p><a href="/assets/utilities/v0.1.0/sequence_gap.py" download>Download source</a></section>
+</div>
+<p>See also <a href="/writing/">technical guides</a>, <a href="/learn/">learning paths</a> and <a href="/writing/laboratory/">reproducible research laboratory</a>.</p>
+<script src="/assets/js/toolkit-filter.js" defer></script>
