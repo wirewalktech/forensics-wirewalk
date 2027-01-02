@@ -1,0 +1,15 @@
+CPython 3.12.16; tar (GNU tar) 1.35
+PASS base captures first state
+PASS source reaches intended second state
+PASS delta alone contains changed file
+PASS delta alone contains added file
+PASS delta alone is missing inherited unchanged file
+PASS delta alone is not complete second state
+PASS base plus delta equals second-state file inventory and content
+PASS incremental restore removed old self-created file
+PASS unchanged file comes from base
+PASS changed file is second version
+Base names: change.txt, keep.txt, old.txt
+Delta-only names: change.txt, new.txt
+Chain names: change.txt, keep.txt, new.txt
+PASS 10/10 known answers

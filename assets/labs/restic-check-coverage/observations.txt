@@ -1,0 +1,15 @@
+CPython 3.12.16; fixed fictional coverage receipts
+PASS structural only: structural only
+PASS one identified part: bounded partial pack-read coverage (2/5)
+PASS two identified parts: bounded partial pack-read coverage (4/5)
+PASS all identified parts: bounded complete pack-read coverage, restore untested
+PASS repeated random subset: bounded partial pack-read coverage (2/5)
+PASS whole read: bounded complete pack-read coverage, restore untested
+PASS short full receipt: contradictory full-read receipt
+PASS changed view: scope mismatch
+PASS other repository: scope mismatch
+PASS failed part: failed or incomplete check
+PASS unknown pack: inventory mismatch
+PASS structural mode with claimed pack reads: contradictory mode and pack receipts
+PASS absent structural result: structural result unresolved
+PASS 13/13 known answers

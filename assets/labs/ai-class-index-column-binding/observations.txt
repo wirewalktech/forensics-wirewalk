@@ -1,0 +1,14 @@
+Python 3.12.16, NumPy 2.3.5, scikit-learn 1.8.0
+old class axis: ['benign', 'review', 'urgent']
+encode urgent, benign, review: [2, 0, 1]
+decode 2, 0, 1: ['urgent', 'benign', 'review']
+new class axis: ['benign', 'hold', 'review', 'urgent']
+same urgent label has new code: [3]
+old code 2 decoded by new mapping: ['review']
+correct urgent receipt: 0.7
+permuted same-width axis changes binding: 0.1
+new-width map rejected: 'UNRESOLVED'
+duplicate label rejected: 'UNRESOLVED'
+absent target rejected: 'UNRESOLVED'
+native encoder rejects unknown class: True
+PASS 12 fixed known-answer checks

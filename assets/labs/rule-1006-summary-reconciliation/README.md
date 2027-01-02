@@ -1,0 +1,3 @@
+# Closed educational fixture
+
+This folder contains a fixed in-memory generated specimen, Python lab source and actual observed run text. No real records, devices, network, credentials or arbitrary file input are used. Read the script before running; execute from a disposable local Python environment with the version and libraries printed in observations.txt. Verify the supplied manifest first, then run `python lab.py` and compare the observations. A different local library version may require separate revalidation. The manifest authenticates neither a producer nor an acquisition; it lists the intended bundle bytes for comparison. No production tool qualification, security or recovery guarantee is made.

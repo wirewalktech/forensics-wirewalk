@@ -1,0 +1,19 @@
+Python 3.12.16
+source JSON SHA-256: 7c6d086427e319ba285f9a16af004f68da72d180273f67ee7ce66b47a07be4a4
+selected cell totals in cents: {'A': 2000, 'B': 3000}
+cell source IDs: {'A': ['R01', 'R02'], 'B': ['R04', 'R06']}
+excluded rows: [('R03', 'reversed'), ('R05', 'pending')]
+naive projected dedup cents: 4000
+all-status cents: 6500
+PASS source identity count
+PASS selection count
+PASS exclusion receipt
+PASS partition
+PASS summary A
+PASS summary B
+PASS summary cell mapping
+PASS no duplicated selected IDs
+PASS total exact
+PASS projection dedup loses row
+PASS all statuses change the question
+PASS 11/11 known-answer checks

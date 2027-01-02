@@ -6,11 +6,11 @@ description: Modular digital evidence learning paths for Windows, macOS, Linux, 
 permalink: /learn/
 editorial: true
 doc_id: WW-F-PUB-004
-version: '1.24'
+version: '1.25'
 issued: 2026-12-23
 revised: '2027-01-01'
-last_modified_at: '2027-01-02T01:07:00Z'
-content_sha256: be3d970ffaede316b9718f63e30e3788197d47e02969e9413036b4a2e2711509
+last_modified_at: '2027-01-02T02:07:00Z'
+content_sha256: 230324b5b781bab969aa174de3d7a8d5c77a718070fe5451e1374605d6e62d73
 ---
 <span class="pub-kicker">Learning paths</span><h1>Digital evidence learning paths</h1>
 <p class="lede">Build a record someone else can examine.</p>
@@ -157,5 +157,12 @@ content_sha256: be3d970ffaede316b9718f63e30e3788197d47e02969e9413036b4a2e2711509
 <section class="pub-panel"><h3>Scientific variable selection and dimensions</h3><p>Repeat the <a href="/writing/mat-variable-shape-evidence/">MAT v5 variable inventory and shape exercise</a>. Identify the source variables, original dimensions and the observed shapes after singleton-dimension removal. Reconcile the selected output against the original inventory.</p><p>Deliver an inventory-to-output mapping with missing variables separately identified as unselected, plus the decoder version and options; leave units and axis meanings unknown when no producer evidence supports them.</p></section></div>
 <div class="pub-grid"><section class="pub-panel"><h3>Acceptance questions</h3><ol><li>Which stored pixels map to the two JPEG display coordinates?</li><li>Does TIFF derivative index 0 identify the first source frame?</li><li>Can equal squeezed arrays prove equal original axis semantics, or a selected load prove complete inventory?</li></ol></section><section class="pub-panel"><h3>Answer key</h3><ol><li>Stored (12, 12) maps to display (11, 12), and (36, 12) to display (11, 36), for this 48 × 24 orientation-6 fixture.</li><li>No. In the exercise derivative index 0 maps to source index 1.</li><li>No. Original row and column have different shapes; the selected load omits other inventory members. No units or axis meanings are independently supplied.</li></ol></section></div>
 <p><b>Advance when:</b> a second learner reproduces the three known answers and follows the exact mapping without seeing any real evidence. Keep test scope and failed comparisons visible in the <a href="/writing/laboratory/">repeat-review record</a>.</p></section>
+<section class="pub-topic" id="coverage-reconstruction-review"><h2>33. Source coverage and logical reconstruction</h2>
+<p><b>Level:</b> Intermediate. <b>Prerequisites:</b> preservation foundations, basic file inventory, and an isolated environment meeting each lab's documented version scope. Complete the fixed exercises only. Record preserved source object, positively observed membership, unresolved coverage and derived output independently.</p>
+<div class="pub-grid">
+<section class="pub-panel"><h3>Archive and backup chain</h3><ol><li>Run the <a href="/writing/gnu-tar-incremental-restore-chain-evidence/">GNU tar incremental exercise</a> in its disposable directory. Compare base, delta-only and ordered-chain inventories.</li><li>Complete the <a href="/writing/restic-repository-check-coverage-evidence/">restic coverage receipt worksheet</a>; compare overlapping random pack reads with a compatible complete pack set.</li></ol><p><b>Deliverable:</b> an ordered dependency and coverage receipt. Do not equate archive readability or pack verification with application restoration.</p></section>
+<section class="pub-panel"><h3>Metadata and representation scope</h3><ol><li>Compare native <a href="/writing/apple-plist-binary-xml-representation-evidence/">plist typed representations</a> and the <a href="/writing/xml-canonicalization-representation-evidence/">XML normalization controls</a>.</li><li>Use the <a href="/writing/zos-gdg-relative-absolute-generation-evidence/">z/OS relative-generation worksheet</a> to bind names to an independently established catalog receipt.</li></ol><p><b>Deliverable:</b> source identities, comparison settings, explicit unmatched values and an explanation of what logical equality does not prove.</p></section></div>
+<div class="pub-grid"><section class="pub-panel"><h3>Acceptance questions</h3><ol><li>Why does a delta-only restore omit keep.txt?</li><li>Why do repeated random pack reads not imply full coverage?</li><li>What changes when XML comments are included?</li></ol></section><section class="pub-panel"><h3>Answer key</h3><ol><li>The unchanged file was inherited from the base; the latest delta alone is not the second-state directory.</li><li>The same pack IDs may recur; compare the union to a compatible independently established denominator, and do not equate it with restore acceptance.</li><li>A and B no longer produce equal canonical output when their differing comment content is retained. The raw digests remain distinct under either comparison.</li></ol></section></div>
+<p><b>Advance when:</b> another learner can reproduce the observations and compare exact source and derived identities without accessing any real device, account or repository.</p></section>
 <p class="small">Look up a particular platform, tool or artifact in the <a href="/writing/matrix/">reference matrix</a>. New material is added only after source and editorial review.</p>
 {% include practice-context.html %}

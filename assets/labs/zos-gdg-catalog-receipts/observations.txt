@@ -1,0 +1,15 @@
+T1 current: DEMO.ARCHIVE.G0003V00
+T1 prior skips absent number: DEMO.ARCHIVE.G0001V00
+T2 current: DEMO.ARCHIVE.G0004V00
+T2 previous now same absolute name as T1 current: DEMO.ARCHIVE.G0003V00
+older generation outside T2 receipt: not represented in receipt
+incomplete ordered export: scope unresolved
+duplicate rows: duplicate receipt row
+base mismatch: different base
+foreign member: invalid membership
+allocation request excluded: outside retrospective model
+qualified name but conflicting digest: byte identity not established
+same absolute suffix in different catalog: different catalog context
+same generation number different version: different absolute generation name
+same qualified identity and represented digest: same stipulated digest and qualified name
+PASS 14 known-answer checks (fictional catalog and identity receipts only)

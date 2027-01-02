@@ -1,0 +1,14 @@
+Python 3.12.16, NumPy 2.3.5, scikit-learn 1.8.0
+cosine scores in declared row order: [0.707107, 1.0, -1.0, 0.0, 0.0, 1.0]
+raw inner products in declared row order: [5.0, 2.0, -2.0, 0.0, 0.0, 4.0]
+raw score ranks: ['large-diagonal', 'large-aligned', 'small-aligned', 'orthogonal', 'zero', 'opposite']
+cosine ranks with lexical tie break: ['large-aligned', 'small-aligned', 'large-diagonal', 'orthogonal', 'zero', 'opposite']
+normed linear kernel equals cosine: True
+zero remains zero after normalization: [0.0, 0.0]
+zero row and nonzero orthogonal share numeric score: True
+zero and orthogonal are different input states: True
+positive scaling preserves aligned cosine: True
+positive scaling changes aligned inner product: 2.0
+permuted result differs against old row slots: True
+reconcile permuted row identity: [0.707107, 1.0, -1.0, 0.0, 0.0, 1.0]
+PASS 12 fixed known-answer checks

@@ -1,0 +1,16 @@
+first block total bytes: 17
+first block spans: [(8, 2), (14, 3)]
+block count: 2
+second block payload: [(25, 1, b'Q')]
+RDW-only payload spans: [(4, 2), (10, 3), (17, 1)]
+ordered payloads agree: [b'AB', b'XYZ', b'Q']
+RDW-only payloads agree: [b'AB', b'XYZ', b'Q']
+representations have distinct byte digest: True
+payload-only serialization loses boundaries: True
+truncated block: invalid BDW length
+RDW extends past block: invalid RDW length
+spanned flags outside model: unsupported RDW flags
+short descriptor: short RDW header
+record undersize: invalid RDW length
+unknown export representation: representation unresolved
+PASS 15 known-answer checks (generated ordinary descriptors only)

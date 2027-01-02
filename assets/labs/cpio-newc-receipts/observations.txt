@@ -1,0 +1,15 @@
+header plus name data offset: 116
+data bytes exclude padding: 3
+data digest: ade099751d2ea9f3393f0f32d20c6b980dd5d3b0989dea599b966ae0d3cd5a1e
+optional trailer in bounded input: 0
+same name different segments: [(0, 'ab'), (1, 'ab')]
+additional name terminators: 120
+additive sum ignores order: True
+data digests discriminate order: True
+same hardlink candidate tuple: True
+zero data field distinct from inode content: [('first', 0), ('second', 1)]
+short final record: short-name-or-data
+bad checksum: data-sum-mismatch
+nonzero data padding: nonzero-padding
+nonempty trailer: nonempty-trailer
+PASS 14 known-answer checks (generated CPIO bytes only)

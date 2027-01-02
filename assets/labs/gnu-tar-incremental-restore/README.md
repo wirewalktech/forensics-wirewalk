@@ -1,0 +1,5 @@
+# Closed educational fixture
+
+This lab creates and restores only its own tiny fixed plain-text files and archives in a unique temporary directory. Requires GNU tar 1.35 and CPython 3.12.16 for exact reproduction. It executes GNU tar locally, strips inherited TAR_OPTIONS, uses no external archive inputs, and deletes only files within its self-created temporary tree, including during incremental extraction. Run as a nonprivileged user. Never change the target or pass in actual archive or evidence paths. No production, application, metadata fidelity or recovery performance testing.
+
+Read lab.py before running in a disposable local Python environment. Keep the four companion downloads together, verify the digest manifest with `sha256sum -c SHA256SUMS` (or another locally validated SHA-256 verifier), then run `python3 lab.py` and compare the output to observations.txt. Do not modify the script to take external paths or specimens. The supplied manifest lists the intended bundle bytes; it does not authenticate a producer or an acquisition. No production security or recovery assurance is made.

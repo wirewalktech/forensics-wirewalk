@@ -1,0 +1,19 @@
+CPython 3.12.16; plistlib generated-byte fixtures
+PASS XML header
+PASS binary header
+PASS different source bytes
+PASS different source SHA-256
+PASS same type-tagged common logical values
+PASS dictionary order changes bytes
+PASS dictionary order does not change bounded projection
+PASS boolean tag retained
+PASS integer tag retained
+PASS Python equality alone conflates true and 1
+PASS opaque bytes retained as bytes
+PASS date decoded without explicit tzinfo in this 3.12 fixture
+PASS UID and integer remain distinct
+PASS documented ignored XML element observed
+PASS array order changes bounded projection
+XML SHA-256: 428acc7ad8c0a9fe3dcf579325a79ffea1c4849d2133fef2afb81723b778b28e
+Binary SHA-256: 5526a7395ab01e16468642d15148200836e8e1fd3c19f297efe99c5eecbdf486
+PASS 15/15 known answers

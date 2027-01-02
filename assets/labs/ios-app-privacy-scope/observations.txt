@@ -1,0 +1,15 @@
+CPython 3.12.16; fixed synthetic scope receipts
+PASS sensor access: reported access, not transfer
+PASS app-domain receipt: reported domain, not initiator or payload
+PASS website-context receipt: reported website-context domain, not person
+PASS private browser network: documented network exclusion
+PASS unknown category: coverage unresolved
+PASS not activated yet: outside confirmed window
+PASS after export: outside confirmed window
+PASS unknown activation: coverage unresolved
+PASS wrong device: scope mismatch
+PASS old cleared epoch: scope mismatch
+PASS unavailable display: unavailable, not empty
+PASS successful empty: no rows returned in bounded receipt
+PASS error receipt: outcome unresolved
+PASS 13/13 known answers

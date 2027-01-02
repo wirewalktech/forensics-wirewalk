@@ -1,0 +1,15 @@
+A RSS PSS union KiB: (Fraction(8, 1), Fraction(6, 1), Fraction(8, 1))
+B RSS PSS union KiB: (Fraction(8, 1), Fraction(6, 1), Fraction(8, 1))
+A+B RSS PSS union KiB: (Fraction(16, 1), Fraction(12, 1), Fraction(12, 1))
+unobserved participant: (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))
+outside mapper remains denominator: (Fraction(8, 1), Fraction(8, 3), Fraction(4, 1))
+all three mappers: (Fraction(12, 1), Fraction(4, 1), Fraction(4, 1))
+duplicate page: rejected
+multiple same-process mapping outside model: rejected
+no records: no records
+same scope subtotal: 12
+duplicate mapping row: duplicate mapping
+different sampling epoch: incomparable
+different process source: incomparable
+different field: incomparable
+PASS 14 known-answer checks (closed page accounting and receipt model)

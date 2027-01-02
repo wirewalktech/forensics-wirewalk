@@ -1,0 +1,15 @@
+Python 3.12.16
+A raw SHA-256: 502a8046071cf697a07acf0cf0de66826f615e75a033aba15dc2f5281add63ff
+B raw SHA-256: cbf56e853b9e6685a3a98cd420c3326dda93518e0dffa2a9475f1de7cc4dd54d
+A/B default normalized SHA-256: a55430878db8bf92f5e3a24cf6f3e55f345c390e6a3dc7e347182690c4dc8751 a55430878db8bf92f5e3a24cf6f3e55f345c390e6a3dc7e347182690c4dc8751
+PASS original bytes differ
+PASS canonical defaults reconcile A/B
+PASS comment-inclusive comparison differs
+PASS comment not present in default
+PASS prefix difference remains by default
+PASS prefix rewrite reconciles B/C
+PASS text whitespace preserved by default
+PASS strip_text reconciles B/D
+PASS changed text still differs
+PASS namespace URI still differs
+PASS 10/10 known-answer checks

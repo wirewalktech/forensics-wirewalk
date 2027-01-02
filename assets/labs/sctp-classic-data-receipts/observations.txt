@@ -1,0 +1,15 @@
+Python 3.12.16
+two fragments one message: {('A', 'out', 1, 7): 10}
+reversed observation order: {('A', 'out', 1, 7): 10}
+identical repeated metadata counted separately: ({('A', 'out', 1, 7): 10}, 1, 0)
+stream sequence value does not identify other stream: {('A', 'out', 1, 7): 10, ('A', 'out', 2, 7): 3}
+missing final flag receipt: {('A', 'out', 1, 7): 'INCOMPLETE'}
+missing beginning coverage: {('A', 'out', 1, 7): 'INCOMPLETE'}
+nonconsecutive fragment TSNs: {('A', 'out', 1, 7): 'INCOMPLETE'}
+contradictory metadata for same TSN: ({('A', 'out', 1, 7): 'CONFLICT'}, 0, 1)
+conflicting stream placement affects both groups: {('A', 'out', 1, 7): 'CONFLICT', ('A', 'out', 2, 7): 'CONFLICT'}
+same TSN in other association: {('A', 'out', 1, 7): 10, ('B', 'out', 1, 7): 2}
+same TSN in opposite direction: {('A', 'in', 1, 7): 8, ('A', 'out', 1, 7): 10}
+single B/E receipt: {('A', 'out', 2, 7): 3}
+two complete receipts on reused SSN unresolved: {('A', 'out', 2, 7): 'INCOMPLETE'}
+PASS 13 fixed known-answer checks
